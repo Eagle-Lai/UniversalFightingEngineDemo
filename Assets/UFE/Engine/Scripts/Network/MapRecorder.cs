@@ -70,6 +70,8 @@ public class MapRecorder : MonoBehaviour
             character = Instantiate(Resources.Load<GameObject>(currentCharacterInfo.prefabResourcePath));
         }
         character.transform.position = new Vector3(0, 0, 0);
+        // HitBoxesScript rotates the recorded +X facing into the live 3D facing.
+        character.transform.rotation = currentCharacterInfo.initialRotation.ToQuaternion();
         character.transform.localScale = currentCharacterInfo.initialScale.ToVector();
 
         loadedMoveSets.Clear();
