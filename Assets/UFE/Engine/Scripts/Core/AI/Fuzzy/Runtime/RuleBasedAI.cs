@@ -485,6 +485,15 @@ public class RuleBasedAI : RandomAI
         UFE.OnGameBegin += this.OnGameBegin;
 
         this.Initialize(this.inputReferences);
+
+        // A human player can switch to CPU after the game-begin event has fired.
+        // Keep the original input timings when the AI changes behaviour mid-round.
+        if (ai != null && this.idleSimulatedInput == null && UFE.gameRunning)
+        {
+            ControlsScript self = UFE.GetControlsScript(this.player);
+            if (self != null && self.MoveSet != null)
+                PrepareSimulatedInputs(self);
+        }
     }
     #endregion
 
@@ -1427,8 +1436,11 @@ public class RuleBasedAI : RandomAI
 
     protected virtual void OnGameBegin(ControlsScript player1, ControlsScript player2, StageOptions stage)
     {
-        ControlsScript self = UFE.GetControlsScript(this.player);
-        //this.movesSimulatedInput.Clear();
+        PrepareSimulatedInputs(UFE.GetControlsScript(this.player));
+    }
+
+    private void PrepareSimulatedInputs(ControlsScript self)
+    {
 
         if (self != null)
         {
