@@ -1,0 +1,346 @@
+[
+  {
+    "owner": "acb4d7a241211504aa0fee49b458dbd4",
+    "slot": "meterSettings[0]",
+    "title": "Assist_Call",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "9248942738b045444ac31f453cf4f4c9",
+    "slot": "meterSettings[0]",
+    "title": "Assist_Call_Super2_DF4",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "4ff8210b96b80eb49a738f5ec697bc1a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "d4bd5e580de9ab840aae07e0b7f055a7",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a320b3894d27c7140a5cca16ec987e8d",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8c1f520baa592954a9d9f02af4a2c46a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b15991d4951e91b488417c315b33356a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_F3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "069844d353e0db9498fc08cfd2a8fad2",
+    "slot": "meterSettings[0]",
+    "title": "Stand_FDF3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6cfa48615d6100d4290c3f5d2fca0895",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "eb94b041344f1f742b76d44a04b3893e",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N22",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "73b0ef5d2134fcb46979206907fd2e34",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "meterSettings[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "d8c6f26a92c1051468eb9f2e5e54fb1e",
+    "slot": "meterSettings[0]",
+    "title": "HouyokuSen",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a1dcede3ea039844a952770ab0eb3427",
+    "slot": "meterSettings[0]",
+    "title": "Hyakuretsukyaku",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "39b2646b1ec5cbf41ac71a8cf5e80697",
+    "slot": "meterSettings[0]",
+    "title": "SpinningOrb",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b27d4e6a2973c1a47a13969a087e1eff",
+    "slot": "meterSettings[0]",
+    "title": "DragonPunchHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "fc9a298c598c2444a8c17295d747ee8f",
+    "slot": "meterSettings[0]",
+    "title": "DragonPunchLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "f19a4a004a16491468eae2f9f9f88a94",
+    "slot": "meterSettings[0]",
+    "title": "DragonPunchMedium",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "cccdfa34dc64a614193a8ff42a3fc2c8",
+    "slot": "meterSettings[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6713053791658224b9ba2423839bb21e",
+    "slot": "meterSettings[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "5444367db5d545d47868869e1a091fcd",
+    "slot": "meterSettings[0]",
+    "title": "FireBallMedium",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8c986580fbdc05e41b5171055f8baf72",
+    "slot": "meterSettings[0]",
+    "title": "MetsuShoryuken",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8c36bc67aa9f6a34da526ae64c16569d",
+    "slot": "meterSettings[0]",
+    "title": "ShinkuHadoken",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a1c40a7517d836b45ad094cf9a454b8a",
+    "slot": "meterSettings[0]",
+    "title": "Shinryuken",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "74dbc0b5bb182b84980cb5441a1b901f",
+    "slot": "meterSettings[0]",
+    "title": "Shouryuu-ReppaStart",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "44d4c4fbbdc1ca74384ec8d2d4d10b81",
+    "slot": "meterSettings[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "61605bd8baf05b041a05edd5c2b6c2a3",
+    "slot": "meterSettings[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "323c6b97238aecf4183ea690a681635a",
+    "slot": "meterSettings[0]",
+    "title": "Focus Cancel",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ad8e56a260bd08b41865c65791498d28",
+    "slot": "meterSettings[0]",
+    "title": "PowerHit",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "0969ff37bc7b1a949aeccdb96b1a982e",
+    "slot": "meterSettings[0]",
+    "title": "FireBall",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "bbe75bfd1568b384fb97670376096378",
+    "slot": "meterSettings[0]",
+    "title": "Assist_Call",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "97a41f10cbb8c4049b6fc07a6795b66b",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "54d0f33ae41fdde47baa3163a49c78e9",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "48db3ae4582a11547909b59d8e41bd02",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "37186c0d25230c347935d97c22690566",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "2e6c65b73b53e2f4fa47ae1578775800",
+    "slot": "meterSettings[0]",
+    "title": "Stand_F3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8165544af1cdc744b866ef35fe6c2548",
+    "slot": "meterSettings[0]",
+    "title": "Stand_FDF3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ea906ecc8aacb6d4a9bf5cc6290a34ad",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "9305647139b30a649af3f344de7ddb8c",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N22",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b7cb0f24c0b1f8a4bb8edcc929e53e5a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "7650b9de3fc799149a362115ad435c3e",
+    "slot": "meterSettings[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "5401bdd6e2ed45c459f17a12787badd1",
+    "slot": "meterSettings[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "aec7d37e93b33d3488040e4a7e8c3e75",
+    "slot": "meterSettings[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "owner": "9248942738b045444ac31f453cf4f4c9",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "Assist_Call_Super2_DF4",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge2",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "Stand_Super_E12",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "d8c6f26a92c1051468eb9f2e5e54fb1e",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "HouyokuSen",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "39b2646b1ec5cbf41ac71a8cf5e80697",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "SpinningOrb",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "8c986580fbdc05e41b5171055f8baf72",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MetsuShoryuken",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "8c36bc67aa9f6a34da526ae64c16569d",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShinkuHadoken",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "a1c40a7517d836b45ad094cf9a454b8a",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "Shinryuken",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "74dbc0b5bb182b84980cb5441a1b901f",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "Shouryuu-ReppaStart",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "323c6b97238aecf4183ea690a681635a",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "Focus Cancel",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "ad8e56a260bd08b41865c65791498d28",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "PowerHit",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "7650b9de3fc799149a362115ad435c3e",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "Stand_Super_E12",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "9317150f211ce4241ae352da2eb875d6",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "PowerHit",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Percentage",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  }
+]

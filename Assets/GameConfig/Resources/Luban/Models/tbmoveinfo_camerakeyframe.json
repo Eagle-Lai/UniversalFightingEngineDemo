@@ -1,0 +1,56 @@
+[
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "cameraMovements[0].keyFrames[0]",
+    "title": "Stand_Super_E12",
+    "v_position": "0,1,-10",
+    "v_rotation": "0,0,0",
+    "v_fieldOfView": "10",
+    "v_time": "0.2"
+  },
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "cameraMovements[0].keyFrames[1]",
+    "title": "Stand_Super_E12",
+    "v_position": "0,1,-13",
+    "v_rotation": "0,0,0",
+    "v_fieldOfView": "12",
+    "v_time": "0.5"
+  },
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "cameraMovements[0].keyFrames[2]",
+    "title": "Stand_Super_E12",
+    "v_position": "12.46,8,-3.5",
+    "v_rotation": "30.8000011,286.8,-10",
+    "v_fieldOfView": "15",
+    "v_time": "1"
+  },
+  {
+    "owner": "ad8e56a260bd08b41865c65791498d28",
+    "slot": "cameraMovements[0].keyFrames[0]",
+    "title": "PowerHit",
+    "v_position": "0,3,-20",
+    "v_rotation": "6.999997,0,0",
+    "v_fieldOfView": "12",
+    "v_time": "0.116666667"
+  },
+  {
+    "owner": "ad8e56a260bd08b41865c65791498d28",
+    "slot": "cameraMovements[0].keyFrames[1]",
+    "title": "PowerHit",
+    "v_position": "11.82,2.8,-5.1",
+    "v_rotation": "6.999997,295,-2.15046313E-07",
+    "v_fieldOfView": "12",
+    "v_time": "0.565"
+  },
+  {
+    "owner": "ad8e56a260bd08b41865c65791498d28",
+    "slot": "cameraMovements[0].keyFrames[2]",
+    "title": "PowerHit",
+    "v_position": "16,3,-5.14",
+    "v_rotation": "6.999996,287.37,0",
+    "v_fieldOfView": "12",
+    "v_time": "0.957"
+  }
+]

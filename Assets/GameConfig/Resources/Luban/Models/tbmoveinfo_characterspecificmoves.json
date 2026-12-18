@@ -1,0 +1,16 @@
+[
+  {
+    "owner": "74687a7937f1d714094d7b5f00e31ee2",
+    "slot": "opponentOverride[0].characterSpecificMoves[0]",
+    "title": "ThrowConfirm",
+    "v_move": "82fad16bfbc9577478b364215c578f22",
+    "v_characterName": "Mike"
+  },
+  {
+    "owner": "72d5a2a4642c6e44f97fa8a9b3888cf7",
+    "slot": "opponentOverride[0].characterSpecificMoves[0]",
+    "title": "ThrowConfirm",
+    "v_move": "82fad16bfbc9577478b364215c578f22",
+    "v_characterName": "Mike"
+  }
+]

@@ -1,0 +1,3663 @@
+[
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[0]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "141"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[1]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[2]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[3]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "140"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[4]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[5]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[6]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_JumpBack_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[7]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_JumpForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[8]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[9]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallBack_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[10]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[11]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[12]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[13]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[14]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[15]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[16]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[17]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[18]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[19]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[20]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[21]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[22]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[23]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[24]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "9"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[25]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[26]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitStandingHigh_2",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[27]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[28]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[29]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[30]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[31]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[32]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[33]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[34]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "acb4d7a241211504aa0fee49b458dbd4",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[35]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "9248942738b045444ac31f453cf4f4c9",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[36]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "c1dd6bea0e7837841aeed5a5595ea7d3",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[37]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "63a153956c1e624499e1efe7d0f4ccae",
+    "v_animationMaps": "45"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[38]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "401b6d9a922ef694c85657ca82496ba8",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[39]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "b32765269b0a1c34abeff1e3d40ae5d2",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[40]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "50a8644ff0240cf4d815e8f796c80984",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[41]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "8c773daf7b9e0d646ada5da6e90b8169",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[42]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "2f1ea8e7075ad6b46bb43b21a7f4e034",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[43]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "4ff8210b96b80eb49a738f5ec697bc1a",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[44]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "d4bd5e580de9ab840aae07e0b7f055a7",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[45]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "a320b3894d27c7140a5cca16ec987e8d",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[46]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "8c1f520baa592954a9d9f02af4a2c46a",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[47]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "b15991d4951e91b488417c315b33356a",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[48]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "069844d353e0db9498fc08cfd2a8fad2",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[49]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "674695a86138a6a43b665f4ee4057748",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[50]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "6cfa48615d6100d4290c3f5d2fca0895",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[51]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "eb94b041344f1f742b76d44a04b3893e",
+    "v_animationMaps": "42"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[52]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "73b0ef5d2134fcb46979206907fd2e34",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[53]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "2875ba2b82ba4414684bdca9090da7d4",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "animationMaps[54]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "6dbc5d67f9b2a1a48afa536346574b5f",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[0]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_Idle_0",
+    "v_animationMaps": "60"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[1]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_MoveForward_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[2]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[3]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_Crouching_0",
+    "v_animationMaps": "140"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[4]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[5]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_JumpStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[6]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_JumpBack_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[7]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_JumpForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[8]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[9]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallBack_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[10]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[11]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_Landing_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[12]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[13]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[14]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[15]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[16]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[17]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[18]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[19]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[20]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[21]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[22]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[23]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[24]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitCrouching_0",
+    "v_animationMaps": "9"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[25]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitStandingHigh_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[26]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitStandingHigh_2",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[27]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[28]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[29]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[30]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[31]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[32]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[33]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[34]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "acb4d7a241211504aa0fee49b458dbd4",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[35]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "9248942738b045444ac31f453cf4f4c9",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[36]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "b32765269b0a1c34abeff1e3d40ae5d2",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[37]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1511a2791ddf88a43a0e9fb1021a99d6",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[38]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "3a44b38610efbac4a8b7cf1ad2fa1cc4",
+    "v_animationMaps": "45"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[39]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "bd171ff60101d874584023781c0b690f",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[40]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "16aa0397952861847b47395e1c7e5b6e",
+    "v_animationMaps": "25"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[41]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "4086f61543881cf4ea849d252e612c94",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[42]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "ffca4933242fcc64a9bcaf4ed07be3a8",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[43]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "062580b78a2154644b4c76d48e47e5cf",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[44]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "e397868a643497b4c83ae84923636fbf",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[45]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "ad97c43ebb067994584256858dffca47",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[46]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "833448852d2e2594082bd2a8d8031aad",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[47]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "76388a0f0a193cd4da5ea6b39ea3c1fb",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[48]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "b4de87abfc3030c48b8f4c9c13055636",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[49]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "179bf4b059304b846b7f4bf6108d84bb",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[50]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "cac2c2105a366464a84d3dfc62064e98",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[51]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "f7dd31dba77310b43a6c3c844ea9bff2",
+    "v_animationMaps": "42"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[52]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "4cf7bcb066d0efb449f69bf4f3498075",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "animationMaps[53]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "6dbc5d67f9b2a1a48afa536346574b5f",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[0]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "148"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[1]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[2]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[3]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "120"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[4]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_TakeOff_0",
+    "v_animationMaps": "3"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[5]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "3"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[6]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[7]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[8]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[9]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[10]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[11]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[12]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[13]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[14]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[15]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "67"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[16]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "65"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[17]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[18]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingHigh_1",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[19]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingHigh_2",
+    "v_animationMaps": "46"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[20]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingLow_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[21]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingLow_1",
+    "v_animationMaps": "53"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[22]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingLow_2",
+    "v_animationMaps": "66"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[23]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[24]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "21"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[25]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[26]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[27]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[28]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[29]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StandUpDefault_1",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[30]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StandUpDefault_2",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[31]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[32]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StandUpDefault_4",
+    "v_animationMaps": "74"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[33]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0_StandUpFromSweep_0",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[34]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "bdca09a5d2670f942b5a8d8592848ae4",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[35]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "d8c6f26a92c1051468eb9f2e5e54fb1e",
+    "v_animationMaps": "165"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[36]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "a1dcede3ea039844a952770ab0eb3427",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[37]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "39b2646b1ec5cbf41ac71a8cf5e80697",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[38]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "4299973af825880468a12dbb0638e424",
+    "v_animationMaps": "25"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[39]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "54a0354c564f5e14182ad4d158414961",
+    "v_animationMaps": "29"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[40]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "45b37c7ec11226d419c8bd792ae68276",
+    "v_animationMaps": "25"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[41]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "709b9a314dc3f4949aeb580ba9805450",
+    "v_animationMaps": "15"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[42]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "d44a5e3cca20413419dbdc311f27085f",
+    "v_animationMaps": "19"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[43]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "f0a77471119367b42b4c2375dea36ce5",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[44]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "73e74a565e3202b4aae0dfa41fd89589",
+    "v_animationMaps": "19"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[45]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "5ac39a179ba79e54c858bfc1b0f99f00",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[46]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "f5472965b5719af41a37659ad706b6e6",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[47]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "9eccffeb955f71f48a849935777a5910",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[48]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "cc6341b01b5d9444eb24dfdbbb0fd90e",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[49]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "a8eb6fa1cf94378458a2273f1be8a1e6",
+    "v_animationMaps": "25"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[50]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "05ff3182617f65c41b342ebf9e4993c8",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[51]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "618f032560049d843943ce227a2433d2",
+    "v_animationMaps": "25"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[52]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "bdfd93bb315dbe94daf31baf773a2951",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[53]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "10f89971393404e439529a4a8ce56e1a",
+    "v_animationMaps": "15"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[54]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "93c9cc6d3ecc6444b88843ad12442065",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[55]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "8492b50cf14a460419e40836a91345fe",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[56]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "6ce84abc9a49a294d88f6774141d8e68",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[57]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "cb7193b2c1b3e584b9365774fec5c4e5",
+    "v_animationMaps": "16"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[58]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "9da1125128da97b47932ea434a93bdff",
+    "v_animationMaps": "26"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[59]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "94a4d4b8ab5fe574e8e294b5159b86ee",
+    "v_animationMaps": "31"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[60]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "6dbc5d67f9b2a1a48afa536346574b5f",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[61]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "74687a7937f1d714094d7b5f00e31ee2",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[62]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "0dfa710ec70ef42429c2fc269305abc6",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[63]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "1509ed23960c9c14780e2aadcf10d6db",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "animationMaps[64]",
+    "title": "Mecanim_Bot_maps",
+    "v_id": "a61035af151de9e4fa8115d8199e2572",
+    "v_animationMaps": "33"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[0]",
+    "title": "Mike_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[1]",
+    "title": "Mike_maps",
+    "v_id": "0_Idle_1",
+    "v_animationMaps": "88"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[2]",
+    "title": "Mike_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[3]",
+    "title": "Mike_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[4]",
+    "title": "Mike_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[5]",
+    "title": "Mike_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[6]",
+    "title": "Mike_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[7]",
+    "title": "Mike_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "14"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[8]",
+    "title": "Mike_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[9]",
+    "title": "Mike_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "2"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[10]",
+    "title": "Mike_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[11]",
+    "title": "Mike_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "6"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[12]",
+    "title": "Mike_maps",
+    "v_id": "0_BlockingAirPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[13]",
+    "title": "Mike_maps",
+    "v_id": "0_BlockingAirHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[14]",
+    "title": "Mike_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "2"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[15]",
+    "title": "Mike_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "6"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[16]",
+    "title": "Mike_maps",
+    "v_id": "0_ParryAir_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[17]",
+    "title": "Mike_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "14"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[18]",
+    "title": "Mike_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[19]",
+    "title": "Mike_maps",
+    "v_id": "0_FallDownFromGroundBounce_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[20]",
+    "title": "Mike_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[21]",
+    "title": "Mike_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[22]",
+    "title": "Mike_maps",
+    "v_id": "0_HitStandingLow_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[23]",
+    "title": "Mike_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[24]",
+    "title": "Mike_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "14"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[25]",
+    "title": "Mike_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[26]",
+    "title": "Mike_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "14"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[27]",
+    "title": "Mike_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[28]",
+    "title": "Mike_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[29]",
+    "title": "Mike_maps",
+    "v_id": "9cb851c27962c8b43870657dda5df7bd",
+    "v_animationMaps": "112"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[30]",
+    "title": "Mike_maps",
+    "v_id": "0_RoundWon_0",
+    "v_animationMaps": "88"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[31]",
+    "title": "Mike_maps",
+    "v_id": "0_TimeOut_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[32]",
+    "title": "Mike_maps",
+    "v_id": "db8d4bad01e6c7244938c0ca6f7283bb",
+    "v_animationMaps": "88"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[33]",
+    "title": "Mike_maps",
+    "v_id": "bae9635c3cc5d2041b80afe7dc1628a3",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[34]",
+    "title": "Mike_maps",
+    "v_id": "81c326b65dafe2f4d872e527080ac60f",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[35]",
+    "title": "Mike_maps",
+    "v_id": "1aab869987c969a46ac23a0b7b77200d",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[36]",
+    "title": "Mike_maps",
+    "v_id": "b27d4e6a2973c1a47a13969a087e1eff",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[37]",
+    "title": "Mike_maps",
+    "v_id": "fc9a298c598c2444a8c17295d747ee8f",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[38]",
+    "title": "Mike_maps",
+    "v_id": "f19a4a004a16491468eae2f9f9f88a94",
+    "v_animationMaps": "48"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[39]",
+    "title": "Mike_maps",
+    "v_id": "cccdfa34dc64a614193a8ff42a3fc2c8",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[40]",
+    "title": "Mike_maps",
+    "v_id": "6713053791658224b9ba2423839bb21e",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[41]",
+    "title": "Mike_maps",
+    "v_id": "5444367db5d545d47868869e1a091fcd",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[42]",
+    "title": "Mike_maps",
+    "v_id": "f30269e9de637b34fbf45bd2cbd84956",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[43]",
+    "title": "Mike_maps",
+    "v_id": "8dd79d0a977be244c8bd9b676e80ab2b",
+    "v_animationMaps": "16"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[44]",
+    "title": "Mike_maps",
+    "v_id": "26e599fdf78444d4ba781afd2fa8db08",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[45]",
+    "title": "Mike_maps",
+    "v_id": "d3ebd5ef24f1d814597977202f3af354",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[46]",
+    "title": "Mike_maps",
+    "v_id": "335995f662513be4db2a80da321d11bb",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[47]",
+    "title": "Mike_maps",
+    "v_id": "99deee52ff346964d8eb2f2d75f6abc3",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[48]",
+    "title": "Mike_maps",
+    "v_id": "37ef3a67cfb6104478f9ab91b5706804",
+    "v_animationMaps": "33"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[49]",
+    "title": "Mike_maps",
+    "v_id": "46fca648e5ee8d245b899c8d88f1ea65",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[50]",
+    "title": "Mike_maps",
+    "v_id": "dfb09fc449cbab64780b2da4b8545e05",
+    "v_animationMaps": "27"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[51]",
+    "title": "Mike_maps",
+    "v_id": "8c986580fbdc05e41b5171055f8baf72",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[52]",
+    "title": "Mike_maps",
+    "v_id": "a421cbfbf03bd364fa9167deacb5cf15",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[53]",
+    "title": "Mike_maps",
+    "v_id": "4d80ab1cc8febbb4fa580177e6a1370a",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[54]",
+    "title": "Mike_maps",
+    "v_id": "ea6726902b0fe4043a93cb0944fc410e",
+    "v_animationMaps": "16"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[55]",
+    "title": "Mike_maps",
+    "v_id": "6877ee9e773effa4680248b55c2c0963",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[56]",
+    "title": "Mike_maps",
+    "v_id": "5043e374edf5c6a4bbcaeb689edc7834",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[57]",
+    "title": "Mike_maps",
+    "v_id": "6a49f38ab0f4b23428bb0d5a8662904f",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[58]",
+    "title": "Mike_maps",
+    "v_id": "6566a5cb98f31ae429bba765eef44729",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[59]",
+    "title": "Mike_maps",
+    "v_id": "d3f176657e651e543bc4b8dd16c2291e",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[60]",
+    "title": "Mike_maps",
+    "v_id": "2200eb3c44e8d124e95f20d6a4e1a005",
+    "v_animationMaps": "21"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[61]",
+    "title": "Mike_maps",
+    "v_id": "8c36bc67aa9f6a34da526ae64c16569d",
+    "v_animationMaps": "70"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[62]",
+    "title": "Mike_maps",
+    "v_id": "a1c40a7517d836b45ad094cf9a454b8a",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[63]",
+    "title": "Mike_maps",
+    "v_id": "f4b11a0e0262f334aa44afca5b7d6116",
+    "v_animationMaps": "51"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[64]",
+    "title": "Mike_maps",
+    "v_id": "8f83b9159c481184c8fbd5a18c45bff0",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[65]",
+    "title": "Mike_maps",
+    "v_id": "74dbc0b5bb182b84980cb5441a1b901f",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[66]",
+    "title": "Mike_maps",
+    "v_id": "82fad16bfbc9577478b364215c578f22",
+    "v_animationMaps": "70"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "animationMaps[67]",
+    "title": "Mike_maps",
+    "v_id": "db5e9777ab2393e4ba1d2425f2f7f010",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[0]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[1]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Idle_1",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[2]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[3]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[4]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[5]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[6]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[7]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[8]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[9]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[10]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[11]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[12]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[13]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[14]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[15]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[16]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[17]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[18]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[19]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[20]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownFromStanding_0",
+    "v_animationMaps": "51"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[21]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[22]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[23]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[24]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_1",
+    "v_animationMaps": "52"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[25]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_2",
+    "v_animationMaps": "44"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[26]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingLow_0",
+    "v_animationMaps": "43"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[27]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[28]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[29]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[30]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[31]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[32]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[33]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[34]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpFromSweep_0",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[35]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Dizzy_0",
+    "v_animationMaps": "44"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[36]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "44d4c4fbbdc1ca74384ec8d2d4d10b81",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[37]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "ad8e56a260bd08b41865c65791498d28",
+    "v_animationMaps": "108"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[38]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "61605bd8baf05b041a05edd5c2b6c2a3",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[39]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "808b3b857bf898d41a8ead81672776c8",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[40]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "2b4b56608d8720643870bf5279451a68",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[41]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "8667ca4bafc543442a48a19c694ec7cf",
+    "v_animationMaps": "64"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[42]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "304fc07e190e22248901f8df3867899e",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[43]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "3a6b1321720e6ed4e8dd777e899fff59",
+    "v_animationMaps": "80"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[44]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "4b0dbcf91e7567c4aa66c97d4f0f5805",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[45]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "606f9b5f2f9e5314e953190dfab8352c",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[46]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "afaa09e1dbb5b294eaf784105d66e5e7",
+    "v_animationMaps": "47"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[47]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "bafe500d7b7fded49b6d700b41b05fcd",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[48]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "e181327f5f2e27e45abdbd912ae82758",
+    "v_animationMaps": "16"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[49]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "ed8fe64afd430fb40a6208419e3df4f8",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[50]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "5bae5c2d681fa5847a12e18677e8a6c0",
+    "v_animationMaps": "58"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[51]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "67aeb1212cc4a2a49ab0ae2c36977bf9",
+    "v_animationMaps": "13"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[52]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "f178f5162818cb7468ec0586fcc70e7f",
+    "v_animationMaps": "64"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[53]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "4b9d5ea5671119d4880ef55ab362d82f",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[54]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "8d9defa77c9024c439672d309bea025a",
+    "v_animationMaps": "21"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[55]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "50091ccf7790fc041b1348f8f47f9056",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[56]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "5de776f961c4bd44386c4a3132766cfb",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[57]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "9da1125128da97b47932ea434a93bdff",
+    "v_animationMaps": "26"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[58]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "94a4d4b8ab5fe574e8e294b5159b86ee",
+    "v_animationMaps": "31"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[59]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "74687a7937f1d714094d7b5f00e31ee2",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[60]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "e2d55f65ba33fce4eac62f440f5d167d",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[61]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "6cfc554ea6f2528478dfd85323195161",
+    "v_animationMaps": "64"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[62]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "323c6b97238aecf4183ea690a681635a",
+    "v_animationMaps": "47"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[63]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "8ae06852014426949b468a9b05751863",
+    "v_animationMaps": "64"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "animationMaps[64]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "6dbc5d67f9b2a1a48afa536346574b5f",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[0]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[1]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "45"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[2]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "45"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[3]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[4]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[5]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[6]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[7]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[8]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[9]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[10]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[11]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[12]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[13]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[14]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[15]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[16]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[17]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[18]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[19]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[20]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[21]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[22]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_1",
+    "v_animationMaps": "52"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[23]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_2",
+    "v_animationMaps": "44"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[24]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_5",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[25]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_6",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[26]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingLow_0",
+    "v_animationMaps": "43"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[27]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[28]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[29]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[30]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[31]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[32]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[33]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[34]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0969ff37bc7b1a949aeccdb96b1a982e",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[35]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "08a36eaa6abf8274abdd472a99152506",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[36]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "3a8053516c0a0c146805395c6fbccf75",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[37]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "ff01e5d848489ee4fb97ea97a0635f7b",
+    "v_animationMaps": "80"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[38]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "f94a98649bc7242419bb92f095012626",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[39]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "2d701c40286c80a41a1d439f96e591c2",
+    "v_animationMaps": "21"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[40]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "e615ebed3ebb6ce4188b368278862ad4",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[41]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "c5fae89b67a5d1249acffcd327a61b7b",
+    "v_animationMaps": "13"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[42]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "e95c84c0c7f531c46b8fd333bcdeee04",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "animationMaps[43]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "b123aec90cdb91e4d80e2c3bc25a5ab1",
+    "v_animationMaps": "58"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[0]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "141"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[1]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "90"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[2]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[3]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_MoveSideways_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[4]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "140"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[5]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[6]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[7]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_JumpBack_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[8]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_JumpForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[9]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[10]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallBack_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[11]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[12]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[13]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[14]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[15]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[16]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[17]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[18]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[19]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[20]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[21]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[22]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[23]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[24]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[25]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "9"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[26]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[27]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitStandingHigh_2",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[28]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[29]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[30]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[31]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[32]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[33]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[34]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[35]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "bbe75bfd1568b384fb97670376096378",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[36]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0a99a9bc4101bde43ac543f9a218b76c",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[37]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "753da80383f8dc24f893b2ff34498ab0",
+    "v_animationMaps": "45"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[38]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "73bd37a9324f8c043b4c08a0ee978c59",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[39]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "0d85ffba7add2b4429cd670533361a16",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[40]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "f85478028deacca48aeb658e20fbe123",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[41]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "bf4d5ea6f89ba214c87b46bce6e05009",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[42]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "68a07c0baff1e9e41a2bf55152e794c1",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[43]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "7aca7af4aecb2724ba35b1dffd24721e",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[44]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "188fd9b997c1d764ca9758db7a597f2a",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[45]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "97a41f10cbb8c4049b6fc07a6795b66b",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[46]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "54d0f33ae41fdde47baa3163a49c78e9",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[47]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "48db3ae4582a11547909b59d8e41bd02",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[48]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "37186c0d25230c347935d97c22690566",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[49]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "2e6c65b73b53e2f4fa47ae1578775800",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[50]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "8165544af1cdc744b866ef35fe6c2548",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[51]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "c8450fd191fb7c145b353619ef66354f",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[52]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "ea906ecc8aacb6d4a9bf5cc6290a34ad",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[53]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "9305647139b30a649af3f344de7ddb8c",
+    "v_animationMaps": "42"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[54]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "b7cb0f24c0b1f8a4bb8edcc929e53e5a",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[55]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "7650b9de3fc799149a362115ad435c3e",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "animationMaps[56]",
+    "title": "Ethan_Stance_1_maps",
+    "v_id": "86e7904c6bb90e6468d6ede5497e0962",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[0]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_Idle_0",
+    "v_animationMaps": "60"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[1]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_MoveForward_0",
+    "v_animationMaps": "90"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[2]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[3]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_MoveSideways_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[4]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_Crouching_0",
+    "v_animationMaps": "140"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[5]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[6]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_JumpStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[7]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_JumpBack_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[8]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_JumpForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[9]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallStraight_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[10]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallBack_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[11]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallForward_0",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[12]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_Landing_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[13]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[14]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[15]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[16]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[17]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[18]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[19]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[20]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[21]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[22]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[23]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[24]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[25]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitCrouching_0",
+    "v_animationMaps": "9"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[26]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitStandingHigh_0",
+    "v_animationMaps": "10"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[27]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitStandingHigh_2",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[28]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[29]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[30]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[31]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[32]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[33]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[34]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "1_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[35]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "66769d0b5b67203448ead53c152fdd0b",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[36]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "546d40fe7ef3c6c4c9e6a1dfc2984154",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[37]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "560562820cd1a0041bf238449e59797f",
+    "v_animationMaps": "35"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[38]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "c52ebeb1dfebc304c9ba192c3a1d9f2e",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[39]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "df6efc908e395ee419dddee366b9a441",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[40]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "68a07c0baff1e9e41a2bf55152e794c1",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[41]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "b66d23a8f88a5574a9a472d2e0ad3e4e",
+    "v_animationMaps": "25"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[42]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "0d85ffba7add2b4429cd670533361a16",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[43]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "bf4d5ea6f89ba214c87b46bce6e05009",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[44]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "9db696a4d1a427a4891c88a9277339bd",
+    "v_animationMaps": "42"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[45]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "b69a6c0cf2fe492428e9e6aab0d8e2a3",
+    "v_animationMaps": "45"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[46]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "a2b3d97676751ca4785a530ed9fbc906",
+    "v_animationMaps": "36"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[47]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "d2ab9c5a5d5ffa3428f7768ed718bf01",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[48]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "bbe75bfd1568b384fb97670376096378",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[49]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "edc81f223fe28644b8fc3856b70108f5",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[50]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "c045071306a5e204da22ad5c69cb7ba1",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[51]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "06f6a0e6cf41ea34da73a14f1f2e9d7a",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[52]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "21a1e38152b30c647ac66e2805315c06",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[53]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "330c520fe13975e43a312867cb9d6879",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[54]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "4a2bd999b001c8b439fe380230b60d23",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "animationMaps[55]",
+    "title": "Ethan_Stance_2_maps",
+    "v_id": "86e7904c6bb90e6468d6ede5497e0962",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[0]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Idle_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[1]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveForward_0",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[2]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveBack_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[3]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_MoveSideways_0",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[4]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Crouching_0",
+    "v_animationMaps": "72"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[5]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_TakeOff_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[6]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_JumpStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[7]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallStraight_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[8]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_Landing_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[9]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingCrouchingPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[10]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingCrouchingHit_0",
+    "v_animationMaps": "4"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[11]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingHighPose_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[12]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_BlockingHighHit_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[13]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_ParryCrouching_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[14]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_ParryHigh_0",
+    "v_animationMaps": "8"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[15]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageGroundBounce_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[16]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageAirWallBounce_0",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[17]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StageAirWallBounce_1",
+    "v_animationMaps": "32"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[18]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownDefault_0",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[19]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_FallDownFromGroundBounce_0",
+    "v_animationMaps": "22"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[20]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_AirRecovery_0",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[21]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitCrouching_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[22]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_0",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[23]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_1",
+    "v_animationMaps": "52"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[24]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_2",
+    "v_animationMaps": "44"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[25]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_5",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[26]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHigh_6",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[27]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingLow_0",
+    "v_animationMaps": "43"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[28]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitStandingHighKnockdown_0",
+    "v_animationMaps": "92"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[29]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitAirJuggle_0",
+    "v_animationMaps": "11"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[30]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitCrumple_0",
+    "v_animationMaps": "102"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[31]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitKnockBack_0",
+    "v_animationMaps": "5"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[32]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_HitSweep_0",
+    "v_animationMaps": "73"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[33]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpDefault_0",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[34]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "0_StandUpDefault_3",
+    "v_animationMaps": "110"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[35]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "bf4d5ea6f89ba214c87b46bce6e05009",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[36]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "2171904bde388784d8d0d909f4b5c973",
+    "v_animationMaps": "24"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[37]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "68a07c0baff1e9e41a2bf55152e794c1",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[38]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "5401bdd6e2ed45c459f17a12787badd1",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[39]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "aec7d37e93b33d3488040e4a7e8c3e75",
+    "v_animationMaps": "50"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[40]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "3321897cd8945a64885e8d4610d17bb1",
+    "v_animationMaps": "40"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[41]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "6911d28c0b85ae6418772c8bfc6001ab",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[42]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "9af1219f2414c5d40bf9e763179f200e",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[43]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "696b24eeca9743d48a4aa9c262caad85",
+    "v_animationMaps": "28"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[44]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "d7324b644ee5e51418336a77de290d18",
+    "v_animationMaps": "17"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[45]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "11ffaae33260a6042a2df930fecf6197",
+    "v_animationMaps": "80"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[46]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "9317150f211ce4241ae352da2eb875d6",
+    "v_animationMaps": "108"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[47]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "f9a9f94df1ef4a94c8b099673cf22aa5",
+    "v_animationMaps": "20"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[48]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "17cc4a15f75882a45b84bd45cf27f2ee",
+    "v_animationMaps": "12"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[49]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "3146a9dfeeff1e149bf6995023ff832b",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[50]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "307e2e8aa5c571e4ba63c61cb141b212",
+    "v_animationMaps": "21"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[51]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "cdf3993a53b1d414a932fbcf398f3ac9",
+    "v_animationMaps": "30"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[52]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "d481f21fb71e0044898072c47f488e6b",
+    "v_animationMaps": "13"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[53]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "b4dd02980f06e4d40ac31662469d85d7",
+    "v_animationMaps": "18"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[54]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "28c45fb400c0f924c915882bc538214c",
+    "v_animationMaps": "26"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[55]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "72d5a2a4642c6e44f97fa8a9b3888cf7",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[56]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "86e7904c6bb90e6468d6ede5497e0962",
+    "v_animationMaps": "103"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[57]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "583ae5b96719a854a954564d09932083",
+    "v_animationMaps": "31"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "animationMaps[58]",
+    "title": "Robot_Kyle_maps",
+    "v_id": "92097f3fb0fae3b41bccf8ec736a4c93",
+    "v_animationMaps": "58"
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Ellen",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Ellen",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Ellen",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Ethan",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Mecanim_Bot",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Mecanim_Bot",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Mecanim_Bot",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Mike",
+    "v_aiInfo": "50d4630698994bd45b6f19bf649b3a90",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Mike",
+    "v_aiInfo": "0cbb4bf9fc37e2540a4b1900a715cbb1",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Mike",
+    "v_aiInfo": "17d8c9859bca4a548a7621c06d6cfebf",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Robot_Kyle",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Robot_Kyle",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Robot_Kyle",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Suzan",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Suzan",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Suzan",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Robot_KyleArena",
+    "v_aiInfo": "5c7f03bfedfeaca42a91e28c053f9ce0",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Ethan3D",
+    "v_aiInfo": "67e0b6fafa88c46488258f82530ab56a",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Robot_Kyle3D",
+    "v_aiInfo": "791c92735d87af04e9d26344289ea785",
+    "v_behavior": "Aggressive"
+  }
+]

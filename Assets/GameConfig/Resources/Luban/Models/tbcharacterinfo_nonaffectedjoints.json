@@ -1,0 +1,130 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Ellen",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Ellen",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Ethan",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Ethan",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Mecanim_Bot",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Mecanim_Bot",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Robot_Kyle",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Robot_Kyle",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Suzan",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Suzan",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Robot_KyleArena",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Robot_KyleArena",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Ethan3D",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Ethan3D",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "headLook.nonAffectedJoints[0]",
+    "title": "Robot_Kyle3D",
+    "v_joint": "~null",
+    "v_bodyPart": "leftUpperArm",
+    "v_effect": "0.3"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "headLook.nonAffectedJoints[1]",
+    "title": "Robot_Kyle3D",
+    "v_joint": "~null",
+    "v_bodyPart": "rightUpperArm",
+    "v_effect": "0.3"
+  }
+]

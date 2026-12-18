@@ -1,0 +1,110 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "customControls",
+    "title": "Ellen",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "customControls",
+    "title": "Ethan",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "customControls",
+    "title": "Mecanim_Bot",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "customControls",
+    "title": "Mike",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "customControls",
+    "title": "Robot_Kyle",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "customControls",
+    "title": "Suzan",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "customControls",
+    "title": "Robot_KyleArena",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": true,
+    "v_disableJump": false,
+    "v_disableCrouch": true,
+    "v_jumpButton": "Button6",
+    "v_crouchButton": "Button12"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "customControls",
+    "title": "Ethan3D",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": true,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "customControls",
+    "title": "Robot_Kyle3D",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": true,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Button6",
+    "v_crouchButton": "Button3"
+  }
+]

@@ -1,0 +1,36 @@
+﻿namespace UFE3D
+{
+    public enum CombatStances
+    {
+        Stance1,
+        Stance2,
+        Stance3,
+        Stance4,
+        Stance5,
+        Stance6,
+        Stance7,
+        Stance8,
+        Stance9,
+        Stance10,
+        Stance11,
+        Stance12,
+        Stance13,
+        Stance14,
+        Stance15,
+        Stance16,
+        Stance17,
+        Stance18,
+        Stance19,
+        Stance20,
+        Stance21,
+        Stance22,
+        Stance23,
+        Stance24,
+        Stance25,
+        Stance26,
+        Stance27,
+        Stance28,
+        Stance29,
+        Stance30
+    }
+}

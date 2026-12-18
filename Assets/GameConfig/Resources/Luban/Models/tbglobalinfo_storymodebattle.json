@@ -1,0 +1,74 @@
+[
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "storyMode.defaultStory.fightsGroups[0].opponents[0]",
+    "title": "Config_2D_Fighter",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 2,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "storyMode.defaultStory.fightsGroups[0].opponents[1]",
+    "title": "Config_2D_Fighter",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 1,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "storyMode.defaultStory.fightsGroups[0].opponents[2]",
+    "title": "Config_2D_Fighter",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 3,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "storyMode.defaultStory.fightsGroups[1].opponents[0]",
+    "title": "Config_2D_Fighter",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 0,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "6658258e2d94bac4c843b490f9e1492b",
+    "slot": "storyMode.defaultStory.fightsGroups[1].opponents[0]",
+    "title": "Config_3D_Arena",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 0,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "ac4cefb9aebe4804d95758e685976738",
+    "slot": "storyMode.defaultStory.fightsGroups[0].opponents[0]",
+    "title": "Config_3D_Fighter_T1",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 1,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "ac4cefb9aebe4804d95758e685976738",
+    "slot": "storyMode.defaultStory.fightsGroups[1].opponents[0]",
+    "title": "Config_3D_Fighter_T1",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 0,
+    "v_possibleStagesIndexes": "0"
+  },
+  {
+    "owner": "a2ccf44f26f118f4393b4ea73b4ababa",
+    "slot": "storyMode.defaultStory.fightsGroups[1].opponents[0]",
+    "title": "Config_3D_Fighter_T2",
+    "v_conversationBeforeBattle": "9994f2f4c6d0c4bbaadbe0fd864bec81:11400004",
+    "v_conversationAfterBattle": "d9ebcacaabc5e44bba98188d32b0a703:11400004",
+    "v_opponentCharacterIndex": 0,
+    "v_possibleStagesIndexes": "0"
+  }
+]

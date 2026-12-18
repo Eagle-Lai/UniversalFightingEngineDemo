@@ -1,0 +1,20 @@
+[
+  {
+    "owner": "590d7b5e46f84de47a467415f88e68d9",
+    "slot": "$",
+    "title": "SAIB_AlwaysDuck",
+    "v_simpleAIName": "Always Duck",
+    "v_steps": "1",
+    "v_showInInspector": false,
+    "v_showStepsInInspector": false
+  },
+  {
+    "owner": "ab9c96175c3bdd8469e1df776a7192f6",
+    "slot": "$",
+    "title": "SAIB_MoveForwardAndAttack",
+    "v_simpleAIName": "Move Forward and Attack",
+    "v_steps": "4",
+    "v_showInInspector": false,
+    "v_showStepsInInspector": false
+  }
+]

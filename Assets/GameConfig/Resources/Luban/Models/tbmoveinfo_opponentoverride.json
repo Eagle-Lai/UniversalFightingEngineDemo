@@ -1,0 +1,40 @@
+[
+  {
+    "owner": "74687a7937f1d714094d7b5f00e31ee2",
+    "slot": "opponentOverride[0]",
+    "title": "ThrowConfirm",
+    "v_moveToPosition": true,
+    "v__position": "2,0,0",
+    "v_forceGrounded": true,
+    "v_castingFrame": 0,
+    "v_stun": true,
+    "v__stunTime": "180",
+    "v_overrideHitAnimations": true,
+    "v_resetAppliedForces": true,
+    "v_standUpOptions": "DefaultClip",
+    "v_characterSpecific": true,
+    "v_move": "6dbc5d67f9b2a1a48afa536346574b5f",
+    "v_characterSpecificMoves": "1",
+    "v_animationPreview": true,
+    "v_movesToggle": false
+  },
+  {
+    "owner": "72d5a2a4642c6e44f97fa8a9b3888cf7",
+    "slot": "opponentOverride[0]",
+    "title": "ThrowConfirm",
+    "v_moveToPosition": false,
+    "v__position": "3.200000047684,0,0.20000000298",
+    "v_forceGrounded": true,
+    "v_castingFrame": 1,
+    "v_stun": true,
+    "v__stunTime": "180",
+    "v_overrideHitAnimations": true,
+    "v_resetAppliedForces": false,
+    "v_standUpOptions": "DefaultClip",
+    "v_characterSpecific": true,
+    "v_move": "86e7904c6bb90e6468d6ede5497e0962",
+    "v_characterSpecificMoves": "1",
+    "v_animationPreview": true,
+    "v_movesToggle": false
+  }
+]

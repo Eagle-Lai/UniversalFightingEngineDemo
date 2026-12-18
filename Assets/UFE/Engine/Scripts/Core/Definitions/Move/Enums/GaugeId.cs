@@ -1,0 +1,38 @@
+﻿namespace UFE3D
+{
+    public enum GaugeId
+    {
+        Gauge1,
+        Gauge2,
+        Gauge3,
+        Gauge4,
+        Gauge5,
+        Gauge6,
+        Gauge7,
+        Gauge8,
+        Gauge9,
+        Gauge10,
+        Gauge11,
+        Gauge12,
+        Gauge13,
+        Gauge14,
+        Gauge15,
+        Gauge16,
+        Gauge17,
+        Gauge18,
+        Gauge19,
+        Gauge20,
+        Gauge21,
+        Gauge22,
+        Gauge23,
+        Gauge24,
+        Gauge25,
+        Gauge26,
+        Gauge27,
+        Gauge28,
+        Gauge29,
+        Gauge30,
+        Gauge31,
+        Gauge32
+    }
+}

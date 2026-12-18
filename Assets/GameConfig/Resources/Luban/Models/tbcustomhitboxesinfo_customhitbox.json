@@ -1,0 +1,502 @@
+[
+  {
+    "owner": "88261951d9490df4ab05daab0e4568d3",
+    "slot": "customHitBoxes[0]",
+    "title": "AirJuggleReaction_Map",
+    "v_name": "Head",
+    "v_activeFrames": "45",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "88261951d9490df4ab05daab0e4568d3",
+    "slot": "customHitBoxes[1]",
+    "title": "AirJuggleReaction_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "45",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "9ee5bc9eb9a2a104ba76339f6ec326ae",
+    "slot": "customHitBoxes[0]",
+    "title": "Blocking_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "10",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "9ee5bc9eb9a2a104ba76339f6ec326ae",
+    "slot": "customHitBoxes[1]",
+    "title": "Blocking_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "10",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "9ee5bc9eb9a2a104ba76339f6ec326ae",
+    "slot": "customHitBoxes[2]",
+    "title": "Blocking_Map",
+    "v_name": "Throw Collider",
+    "v_activeFrames": "10",
+    "v_shape": "rectangle",
+    "v_collisionType": "throwCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "e986a226755d22d4e98b7836b718464c",
+    "slot": "customHitBoxes[0]",
+    "title": "CrouchFullAnimation_Map",
+    "v_name": "Head",
+    "v_activeFrames": "26",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "e986a226755d22d4e98b7836b718464c",
+    "slot": "customHitBoxes[1]",
+    "title": "CrouchFullAnimation_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "26",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "fc185d1df11272242956b283a9b6e5cd",
+    "slot": "customHitBoxes[0]",
+    "title": "Crouched_Map",
+    "v_name": "Head",
+    "v_activeFrames": "5",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "fc185d1df11272242956b283a9b6e5cd",
+    "slot": "customHitBoxes[1]",
+    "title": "Crouched_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "5",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "ca55e971fecfd2a4ea41e8fb7c175dfe",
+    "slot": "customHitBoxes[0]",
+    "title": "Crouching_Map",
+    "v_name": "Head",
+    "v_activeFrames": "20",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "ca55e971fecfd2a4ea41e8fb7c175dfe",
+    "slot": "customHitBoxes[1]",
+    "title": "Crouching_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "3aaa13eff11f5c4489e5688a86853739",
+    "slot": "customHitBoxes[0]",
+    "title": "Fall_Down_Map",
+    "v_name": "Body",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "4eabec936f318a3459eba62d276b0346",
+    "slot": "customHitBoxes[0]",
+    "title": "Fall_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "75",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "4eabec936f318a3459eba62d276b0346",
+    "slot": "customHitBoxes[1]",
+    "title": "Fall_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "75",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "b61488e684a7a014d942c7cbf08a0301",
+    "slot": "customHitBoxes[0]",
+    "title": "Idle_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "b61488e684a7a014d942c7cbf08a0301",
+    "slot": "customHitBoxes[1]",
+    "title": "Idle_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "b61488e684a7a014d942c7cbf08a0301",
+    "slot": "customHitBoxes[2]",
+    "title": "Idle_Map",
+    "v_name": "Throw Collider",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "throwCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "8f6ad842351b8534da19ace23b43083e",
+    "slot": "customHitBoxes[0]",
+    "title": "Jump_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "30",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "8f6ad842351b8534da19ace23b43083e",
+    "slot": "customHitBoxes[1]",
+    "title": "Jump_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "30",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "71b0fbb9e5a6c9348ba70677beb9357f",
+    "slot": "customHitBoxes[0]",
+    "title": "Land_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "71b0fbb9e5a6c9348ba70677beb9357f",
+    "slot": "customHitBoxes[1]",
+    "title": "Land_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "4260ea87c271b6b4a9be202fbe653e65",
+    "slot": "customHitBoxes[0]",
+    "title": "StandHitReaction_Map",
+    "v_name": "Head",
+    "v_activeFrames": "20",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "4260ea87c271b6b4a9be202fbe653e65",
+    "slot": "customHitBoxes[1]",
+    "title": "StandHitReaction_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "722689945ccf0eb4e82d46cba761fed0",
+    "slot": "customHitBoxes[0]",
+    "title": "StandUpFromDown_Map",
+    "v_name": "Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "898778ff1c5812747a37a19b89a240f2",
+    "slot": "customHitBoxes[0]",
+    "title": "Stand_N1_Map",
+    "v_name": "Head",
+    "v_activeFrames": "20",
+    "v_shape": "circle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "898778ff1c5812747a37a19b89a240f2",
+    "slot": "customHitBoxes[1]",
+    "title": "Stand_N1_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "898778ff1c5812747a37a19b89a240f2",
+    "slot": "customHitBoxes[2]",
+    "title": "Stand_N1_Map",
+    "v_name": "Legs",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "898778ff1c5812747a37a19b89a240f2",
+    "slot": "customHitBoxes[3]",
+    "title": "Stand_N1_Map",
+    "v_name": "Attack HitBox",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "hitCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "898778ff1c5812747a37a19b89a240f2",
+    "slot": "customHitBoxes[4]",
+    "title": "Stand_N1_Map",
+    "v_name": "Attack HurtBox",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "noCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "898778ff1c5812747a37a19b89a240f2",
+    "slot": "customHitBoxes[5]",
+    "title": "Stand_N1_Map",
+    "v_name": "Block Area",
+    "v_activeFrames": "20",
+    "v_shape": "rectangle",
+    "v_collisionType": "noCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "5194edae764540d44946fd8d24a986b3",
+    "slot": "customHitBoxes[0]",
+    "title": "Stand_N2_Map",
+    "v_name": "Head",
+    "v_activeFrames": "11",
+    "v_shape": "circle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "5194edae764540d44946fd8d24a986b3",
+    "slot": "customHitBoxes[1]",
+    "title": "Stand_N2_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "11",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "5194edae764540d44946fd8d24a986b3",
+    "slot": "customHitBoxes[2]",
+    "title": "Stand_N2_Map",
+    "v_name": "Legs",
+    "v_activeFrames": "11",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "5194edae764540d44946fd8d24a986b3",
+    "slot": "customHitBoxes[3]",
+    "title": "Stand_N2_Map",
+    "v_name": "Attack HitBox",
+    "v_activeFrames": "11",
+    "v_shape": "rectangle",
+    "v_collisionType": "hitCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "5194edae764540d44946fd8d24a986b3",
+    "slot": "customHitBoxes[4]",
+    "title": "Stand_N2_Map",
+    "v_name": "Attack HurtBox",
+    "v_activeFrames": "11",
+    "v_shape": "rectangle",
+    "v_collisionType": "noCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "5194edae764540d44946fd8d24a986b3",
+    "slot": "customHitBoxes[5]",
+    "title": "Stand_N2_Map",
+    "v_name": "Block Area",
+    "v_activeFrames": "11",
+    "v_shape": "rectangle",
+    "v_collisionType": "noCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "3b14b16d8ee36b349acc5bce6b92b6a2",
+    "slot": "customHitBoxes[0]",
+    "title": "StandingUpFromCrouch_Map",
+    "v_name": "Head",
+    "v_activeFrames": "6",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "3b14b16d8ee36b349acc5bce6b92b6a2",
+    "slot": "customHitBoxes[1]",
+    "title": "StandingUpFromCrouch_Map",
+    "v_name": "Torso",
+    "v_activeFrames": "6",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "86c31eda61bdb8d49bec6a601450d694",
+    "slot": "customHitBoxes[0]",
+    "title": "Walk_Back_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "86c31eda61bdb8d49bec6a601450d694",
+    "slot": "customHitBoxes[1]",
+    "title": "Walk_Back_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "86c31eda61bdb8d49bec6a601450d694",
+    "slot": "customHitBoxes[2]",
+    "title": "Walk_Back_Map",
+    "v_name": "Throw Collider",
+    "v_activeFrames": "60",
+    "v_shape": "rectangle",
+    "v_collisionType": "throwCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "887231b72b1891542a8d1be0bd947747",
+    "slot": "customHitBoxes[0]",
+    "title": "Walk_Forward_Map",
+    "v_name": "Upper Body",
+    "v_activeFrames": "44",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "887231b72b1891542a8d1be0bd947747",
+    "slot": "customHitBoxes[1]",
+    "title": "Walk_Forward_Map",
+    "v_name": "Lower Body",
+    "v_activeFrames": "44",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "887231b72b1891542a8d1be0bd947747",
+    "slot": "customHitBoxes[2]",
+    "title": "Walk_Forward_Map",
+    "v_name": "Throw Collider",
+    "v_activeFrames": "44",
+    "v_shape": "rectangle",
+    "v_collisionType": "throwCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "05c9a4af53957e847828a141193242fc",
+    "slot": "customHitBoxes[0]",
+    "title": "Crouch_Map",
+    "v_name": "Head",
+    "v_activeFrames": "72",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "05c9a4af53957e847828a141193242fc",
+    "slot": "customHitBoxes[1]",
+    "title": "Crouch_Map",
+    "v_name": "Body",
+    "v_activeFrames": "72",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "af61bdabbd88c3849b7f485aa93a2306",
+    "slot": "customHitBoxes[0]",
+    "title": "Idle_Map",
+    "v_name": "Head",
+    "v_activeFrames": "72",
+    "v_shape": "circle",
+    "v_collisionType": "projectileInvincibleCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "af61bdabbd88c3849b7f485aa93a2306",
+    "slot": "customHitBoxes[1]",
+    "title": "Idle_Map",
+    "v_name": "Upper Torso",
+    "v_activeFrames": "72",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "high"
+  },
+  {
+    "owner": "af61bdabbd88c3849b7f485aa93a2306",
+    "slot": "customHitBoxes[2]",
+    "title": "Idle_Map",
+    "v_name": "Lower Torso",
+    "v_activeFrames": "72",
+    "v_shape": "rectangle",
+    "v_collisionType": "bodyCollider",
+    "v_hitBoxType": "low"
+  },
+  {
+    "owner": "af61bdabbd88c3849b7f485aa93a2306",
+    "slot": "customHitBoxes[3]",
+    "title": "Idle_Map",
+    "v_name": "Throw Box",
+    "v_activeFrames": "72",
+    "v_shape": "rectangle",
+    "v_collisionType": "throwCollider",
+    "v_hitBoxType": "high"
+  }
+]

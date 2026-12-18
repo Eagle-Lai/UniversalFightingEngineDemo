@@ -1,0 +1,42 @@
+[
+  {
+    "owner": "590d7b5e46f84de47a467415f88e68d9",
+    "slot": "steps[0]",
+    "title": "SAIB_AlwaysDuck",
+    "v_buttons": "Down",
+    "v_frames": 1,
+    "v_showInInspector": true
+  },
+  {
+    "owner": "ab9c96175c3bdd8469e1df776a7192f6",
+    "slot": "steps[0]",
+    "title": "SAIB_MoveForwardAndAttack",
+    "v_buttons": "Forward",
+    "v_frames": 40,
+    "v_showInInspector": true
+  },
+  {
+    "owner": "ab9c96175c3bdd8469e1df776a7192f6",
+    "slot": "steps[1]",
+    "title": "SAIB_MoveForwardAndAttack",
+    "v_buttons": "~none",
+    "v_frames": 40,
+    "v_showInInspector": true
+  },
+  {
+    "owner": "ab9c96175c3bdd8469e1df776a7192f6",
+    "slot": "steps[2]",
+    "title": "SAIB_MoveForwardAndAttack",
+    "v_buttons": "Button2",
+    "v_frames": 1,
+    "v_showInInspector": true
+  },
+  {
+    "owner": "ab9c96175c3bdd8469e1df776a7192f6",
+    "slot": "steps[3]",
+    "title": "SAIB_MoveForwardAndAttack",
+    "v_buttons": "~none",
+    "v_frames": 60,
+    "v_showInInspector": true
+  }
+]

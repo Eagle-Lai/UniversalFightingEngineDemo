@@ -1,0 +1,128 @@
+[
+  {
+    "owner": "8c773daf7b9e0d646ada5da6e90b8169",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "Jump_N1",
+    "v_castingFrame": 1,
+    "v__speed": "2"
+  },
+  {
+    "owner": "8c773daf7b9e0d646ada5da6e90b8169",
+    "slot": "animSpeedKeyFrame[1]",
+    "title": "Jump_N1",
+    "v_castingFrame": 7,
+    "v__speed": "0.300000011921"
+  },
+  {
+    "owner": "2f1ea8e7075ad6b46bb43b21a7f4e034",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "Jump_N3",
+    "v_castingFrame": 0,
+    "v__speed": "2"
+  },
+  {
+    "owner": "2f1ea8e7075ad6b46bb43b21a7f4e034",
+    "slot": "animSpeedKeyFrame[1]",
+    "title": "Jump_N3",
+    "v_castingFrame": 6,
+    "v__speed": "0.20000000298"
+  },
+  {
+    "owner": "ffca4933242fcc64a9bcaf4ed07be3a8",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "S_Jump_N3",
+    "v_castingFrame": 0,
+    "v__speed": "2"
+  },
+  {
+    "owner": "ffca4933242fcc64a9bcaf4ed07be3a8",
+    "slot": "animSpeedKeyFrame[1]",
+    "title": "S_Jump_N3",
+    "v_castingFrame": 6,
+    "v__speed": "0.20000000298"
+  },
+  {
+    "owner": "b4de87abfc3030c48b8f4c9c13055636",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "S_Stand_FDF3",
+    "v_castingFrame": 25,
+    "v__speed": "0.40000000596"
+  },
+  {
+    "owner": "069844d353e0db9498fc08cfd2a8fad2",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "Stand_FDF3",
+    "v_castingFrame": 25,
+    "v__speed": "0.40000000596"
+  },
+  {
+    "owner": "b27d4e6a2973c1a47a13969a087e1eff",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "DragonPunchHeavy",
+    "v_castingFrame": 0,
+    "v__speed": "1.5"
+  },
+  {
+    "owner": "b27d4e6a2973c1a47a13969a087e1eff",
+    "slot": "animSpeedKeyFrame[1]",
+    "title": "DragonPunchHeavy",
+    "v_castingFrame": 8,
+    "v__speed": "0.699999988079"
+  },
+  {
+    "owner": "606f9b5f2f9e5314e953190dfab8352c",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "KickJumpingLight",
+    "v_castingFrame": 1,
+    "v__speed": "2"
+  },
+  {
+    "owner": "606f9b5f2f9e5314e953190dfab8352c",
+    "slot": "animSpeedKeyFrame[1]",
+    "title": "KickJumpingLight",
+    "v_castingFrame": 8,
+    "v__speed": "0.300000011921"
+  },
+  {
+    "owner": "8d9defa77c9024c439672d309bea025a",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 0,
+    "v__speed": "1"
+  },
+  {
+    "owner": "8d9defa77c9024c439672d309bea025a",
+    "slot": "animSpeedKeyFrame[1]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 7,
+    "v__speed": "0.300000011921"
+  },
+  {
+    "owner": "188fd9b997c1d764ca9758db7a597f2a",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "Jump_N3",
+    "v_castingFrame": 13,
+    "v__speed": "0.20000000298"
+  },
+  {
+    "owner": "21a1e38152b30c647ac66e2805315c06",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "S_Jump_N3",
+    "v_castingFrame": 13,
+    "v__speed": "0.20000000298"
+  },
+  {
+    "owner": "66769d0b5b67203448ead53c152fdd0b",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "S_Stand_FDF3",
+    "v_castingFrame": 25,
+    "v__speed": "0.40000000596"
+  },
+  {
+    "owner": "8165544af1cdc744b866ef35fe6c2548",
+    "slot": "animSpeedKeyFrame[0]",
+    "title": "Stand_FDF3",
+    "v_castingFrame": 25,
+    "v__speed": "0.40000000596"
+  }
+]

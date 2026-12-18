@@ -1,0 +1,56 @@
+[
+  {
+    "owner": "0b878c3574ad09e41899d8b7d74f2f97",
+    "slot": "_2DFighter/MoveSets/Ethan_Stance_1_maps",
+    "title": "Ethan_Stance_1_maps",
+    "v_animationMaps": "55"
+  },
+  {
+    "owner": "b6a8c2404f168674c96c90db941303b5",
+    "slot": "_2DFighter/MoveSets/Ethan_Stance_2_maps",
+    "title": "Ethan_Stance_2_maps",
+    "v_animationMaps": "54"
+  },
+  {
+    "owner": "e4034949d0b7c3e459fc1ceb99494c00",
+    "slot": "_2DFighter/MoveSets/Mecanim_Bot_maps",
+    "title": "Mecanim_Bot_maps",
+    "v_animationMaps": "65"
+  },
+  {
+    "owner": "82f91364312fe04448bd6518b3cc12f7",
+    "slot": "_2DFighter/MoveSets/Mike_maps",
+    "title": "Mike_maps",
+    "v_animationMaps": "68"
+  },
+  {
+    "owner": "6e03c2e8efbb0fb46aaf10369a837926",
+    "slot": "_2DFighter/MoveSets/Robot_Kyle_maps",
+    "title": "Robot_Kyle_maps",
+    "v_animationMaps": "65"
+  },
+  {
+    "owner": "9bf83e1e97fd5814e9d90b855b9f2e72",
+    "slot": "_3DArena/MoveSets/Robot_Kyle_maps",
+    "title": "Robot_Kyle_maps",
+    "v_animationMaps": "44"
+  },
+  {
+    "owner": "f5b070e4fc1523e43a6d5d2420c1363b",
+    "slot": "_3DFighter/MoveSets/Ethan_Stance_1_maps",
+    "title": "Ethan_Stance_1_maps",
+    "v_animationMaps": "57"
+  },
+  {
+    "owner": "2557ec3780b73134f88fd19dee55ebb2",
+    "slot": "_3DFighter/MoveSets/Ethan_Stance_2_maps",
+    "title": "Ethan_Stance_2_maps",
+    "v_animationMaps": "56"
+  },
+  {
+    "owner": "b6476c452d9ba514ebabd07a525e58c3",
+    "slot": "_3DFighter/MoveSets/Robot_Kyle_maps",
+    "title": "Robot_Kyle_maps",
+    "v_animationMaps": "59"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "stanceChanges[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "7650b9de3fc799149a362115ad435c3e",
+    "slot": "stanceChanges[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_newStance": "Stance2"
+  }
+]

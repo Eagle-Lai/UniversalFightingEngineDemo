@@ -1,0 +1,26 @@
+[
+  {
+    "owner": "76f06be464c4abe4481ca1c83aa8a675",
+    "slot": "sortOrder[0]",
+    "title": "Fireball_DF2",
+    "v_castingFrame": 0,
+    "v_value": 201,
+    "v_editorToggle": false
+  },
+  {
+    "owner": "1b703d0a49b01f244a8999f925ee7a57",
+    "slot": "sortOrder[0]",
+    "title": "Stand_N1",
+    "v_castingFrame": 0,
+    "v_value": 201,
+    "v_editorToggle": false
+  },
+  {
+    "owner": "12e6dfcaa24064744b647750078f2dc8",
+    "slot": "sortOrder[0]",
+    "title": "Stand_N2",
+    "v_castingFrame": 0,
+    "v_value": 201,
+    "v_editorToggle": false
+  }
+]

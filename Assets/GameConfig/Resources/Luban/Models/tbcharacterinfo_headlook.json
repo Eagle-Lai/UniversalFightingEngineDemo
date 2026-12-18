@@ -1,0 +1,110 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "headLook",
+    "title": "Ellen",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "headLook",
+    "title": "Ethan",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "0.8",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "headLook",
+    "title": "Mecanim_Bot",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "headLook",
+    "title": "Mike",
+    "v_enabled": false,
+    "v_segments": "0",
+    "v_nonAffectedJoints": "0",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "headLook",
+    "title": "Robot_Kyle",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "headLook",
+    "title": "Suzan",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "headLook",
+    "title": "Robot_KyleArena",
+    "v_enabled": true,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "headLook",
+    "title": "Ethan3D",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "0.8",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "headLook",
+    "title": "Robot_Kyle3D",
+    "v_enabled": true,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  }
+]

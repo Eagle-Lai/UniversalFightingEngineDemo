@@ -1,0 +1,90 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "moveSetReferences[0]",
+    "title": "Ellen",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CEllen"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "moveSetReferences[0]",
+    "title": "Ethan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CEthan_Stance_1"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "moveSetReferences[1]",
+    "title": "Ethan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CEthan_Stance_2"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "moveSetReferences[0]",
+    "title": "Mecanim_Bot",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CMecanim_Bot"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "moveSetReferences[0]",
+    "title": "Mike",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CMike"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "moveSetReferences[0]",
+    "title": "Robot_Kyle",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CRobot_Kyle"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "moveSetReferences[0]",
+    "title": "Suzan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CMecanim_Bot"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "moveSetReferences[0]",
+    "title": "Robot_KyleArena",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DArena%5CMoveSets%5CRobot_Kyle"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "moveSetReferences[0]",
+    "title": "Ethan3D",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DFighter%5CMoveSets%5CEthan_Stance_1"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "moveSetReferences[1]",
+    "title": "Ethan3D",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DFighter%5CMoveSets%5CEthan_Stance_2"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "moveSetReferences[0]",
+    "title": "Robot_Kyle3D",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DFighter%5CMoveSets%5CRobot_Kyle"
+  }
+]
