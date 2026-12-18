@@ -1,0 +1,20 @@
+* text=auto
+*.bat text eol=crlf
+
+# Config/Export.ps1 verifies these generated files by hash.
+Assets/GameConfig/Generated/**/*.cs -text
+Assets/GameConfig/Resources/Luban/**/*.json -text
+
+# Unity assets and source workbooks
+*.[fF][bB][xX] binary
+*.png binary
+*.psd binary
+*.tga binary
+*.wav binary
+*.unitypackage binary
+*.xlsx binary
+*.dll binary
+*.[tT][tT][fF] binary
+*.otf binary
+*.pdf binary
+*.zip binary

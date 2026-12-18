@@ -1,0 +1,37 @@
+# Unity caches, local settings and build output
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/sysinfo.txt
+/CrashReports/
+
+# Generated editor and IDE files
+/.vs/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.unityproj
+/*.opendb
+/*.VC.db
+/*.DotSettings.user
+
+# Local signing keys and temporary files
+*.keystore
+*.jks
+*.pfx
+*.p12
+~$*.xlsx
+.DS_Store
+Thumbs.db
