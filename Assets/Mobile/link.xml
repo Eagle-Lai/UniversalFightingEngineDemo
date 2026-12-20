@@ -1,0 +1,6 @@
+<linker>
+  <!-- UFE.SearchClass and SetFuzzyAI locate this controller and its entry point by name. -->
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="RuleBasedAI" preserve="all" />
+  </assembly>
+</linker>

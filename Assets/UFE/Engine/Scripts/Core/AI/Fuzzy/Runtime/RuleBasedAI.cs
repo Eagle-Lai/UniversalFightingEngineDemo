@@ -8,6 +8,12 @@ using UnityEngine;
 
 public class RuleBasedAI : RandomAI
 {
+    private void OnDestroy()
+    {
+        UFE.OnRoundBegins -= OnRoundBegins;
+        UFE.OnGameBegin -= OnGameBegin;
+    }
+
     #region auxiliar classes definitions
     protected class MovementInfo
     {
@@ -93,6 +99,7 @@ public class RuleBasedAI : RandomAI
     // Information retrieved during the last decision process
     Dictionary<string, float> aiOutput = null;
     InferenceSystemThread inferenceEngine = null;
+    internal bool HasInstructions => ai != null && inferenceEngine != null;
 
     // Cached information to improve performance
     protected ButtonPress[] noButtonsPressed = new ButtonPress[0];
