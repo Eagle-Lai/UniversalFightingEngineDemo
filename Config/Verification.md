@@ -5,7 +5,7 @@
 本轮以完成 49 项复核的版本为基线，复查全部 282 条派生，修正 3D Robot Kyle 蹲轻踢的动画映射。以下结论更新了上轮对场地中央落空的判断。文末保留当时的原始记录。
 
 - [逐项结果](Regression/ComboHits.csv) 按场景、角色和架势展开为 390 行。可以按“本项结论”筛选，每行含完整招式 ID、切换步、命中计数、生命值和记录索引。
-- [原始运行记录](Regression/ComboTraces.zip) 包含 Windows x64 对照记录、碰撞采样、输入及防御实测、源文件散列、测试代码与统计脚本。解压后在解压目录执行 `python analyze.py D:\UniversalFightingEngineDemo` 可从记录重算 CSV，并与归档结果逐字节核对。使用本轮版本的工程数据，复算不启动 Unity。
+- [原始运行记录](Regression/ComboTraces.zip) 包含 Windows x64 对照记录、碰撞采样、输入及防御实测、源文件散列、测试代码与统计脚本。解压后在解压目录执行 `python analyze.py D:\U\UniversalFightingEngineDemo` 可从记录重算 CSV，并与归档结果逐字节核对。使用本轮版本的工程数据，复算不启动 Unity。
 
 ### 统计方法与覆盖范围
 
