@@ -35,3 +35,6 @@
 ~$*.xlsx
 .DS_Store
 Thumbs.db
+
+# Per-project Unity MCP authentication token
+/ProjectSettings/McpSettings.json
