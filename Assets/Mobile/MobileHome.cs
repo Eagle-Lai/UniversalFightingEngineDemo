@@ -309,6 +309,9 @@ public sealed partial class MobileHome : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.Escape)) Back();
         else if(focused)
         {
+#if UNITY_EDITOR
+            ReadEditorKeyboard();
+#endif
             ReadPointers();
         }
     }

@@ -14,6 +14,9 @@ public sealed partial class MobileHome
     {
         uint accent=down?K:n==3||n==6?Y:n<3?C:P;
         Art("pad"+n+(down?"1":"0"),x,y,s);
+#if UNITY_EDITOR
+        Keycap(KeyNames[n],x+33*s,y-33*s,s,down);
+#endif
         if(label=="1+2"){ En(label,x,y,30*s,down?K:P);return; }
         string sign=Sign(label);
         Art(sign=="swap"?"iconswap":"sign"+sign+(down?"1":"0"),x,y-12*s,s,0,accent);
@@ -34,6 +37,9 @@ public sealed partial class MobileHome
         }
         var d=down?delta*s*16:Vector2.zero;
         Art(down?"cap1":"cap0",x+d.x,y+d.y,s);
+#if UNITY_EDITOR
+        StickKeycaps(x,y,s,down);
+#endif
     }
     void DrawDeck(Deck d,bool editing=false)
     {
@@ -110,6 +116,9 @@ public sealed partial class MobileHome
         if(!lesson)
         {
             Art("stop",600,136);
+#if UNITY_EDITOR
+            if(Live)Keycap("ESC",679,186,.9f,false);
+#endif
             if(Live)Hot(640-Mathf.Max(72,minTouch)/2,169-Mathf.Max(60,minTouch)/2,
                 Mathf.Max(72,minTouch),Mathf.Max(60,minTouch),Pause);
         }

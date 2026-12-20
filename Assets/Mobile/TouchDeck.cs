@@ -177,6 +177,9 @@ public sealed partial class MobileHome
     }
     void ClearTouches()
     {
+#if UNITY_EDITOR
+        keyboardDirections=0;
+#endif
         fingers.Clear(); Array.Clear(holds,0,8); Array.Clear(flash,0,8);
         changes=0; pending.Clear(); current=sampled=default; delta=default; sector=-1; sentMask=heldMask=0;
         if(!me || !UFE.GetPlayer1Controller()) return;
