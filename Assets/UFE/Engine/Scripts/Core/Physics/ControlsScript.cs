@@ -933,6 +933,7 @@ namespace UFE3D
             if (UFE.MatchManager.lockMovements) return;
 
             FPVector lookDirection = FPVector.zero;
+            int remainingInputs = currentInputs.Count;
             foreach (InputReferences inputRef in currentInputs.Keys)
             {
                 InputEvents ev = currentInputs[inputRef];
@@ -1364,6 +1365,8 @@ namespace UFE3D
                     }
                 }
 #if !UFE_LITE && !UFE_BASIC
+                // Commit the composed XZ vector once after both mobile axes and block were read.
+                if (MobileHome.Active && --remainingInputs > 0) continue;
                 if (UFE.config.gameplayType == GameplayType._3DArena && CanWalk() && lookDirection != FPVector.zero)
                 {
                     FPQuaternion newRotation = FPQuaternion.LookRotation(lookDirection);
@@ -1381,7 +1384,7 @@ namespace UFE3D
                     }
 
                     transform.rotation = worldTransform.rotation.ToQuaternion();
-                    myPhysicsScript.Move(FPMath.Abs(lookDirection.magnitude));
+                    myPhysicsScript.Move(MobileHome.Active && playerNum == 1 ? (Fix64)1 : FPMath.Abs(lookDirection.magnitude));
                 }
 #endif
             }
@@ -5032,7 +5035,7 @@ namespace UFE3D
         {
             float rndX = Random.Range((float)-shakeCameraDensity * .1f, (float)shakeCameraDensity * .1f);
             float rndY = Random.Range((float)-shakeCameraDensity * .1f, (float)shakeCameraDensity * .1f);
-            Camera.main.transform.position += new Vector3(rndX, rndY, 0);
+            Camera.main.transform.position += new Vector3(rndX, rndY, 0) * MobileHome.ShakeScale;
         }
 
         // Shake Character while being hit and in freezing mode
