@@ -55,6 +55,13 @@ namespace UFE3D
             UFEController player1Controller = UFE.GetController(1);
             UFEController player2Controller = UFE.GetController(2);
 
+            // Offline touch snapshots belong to this simulation tick, before UFE consumes them.
+            bool mobile = MobileHome.Active != null;
+            if (mobile)
+            {
+                player1Controller.DoFixedUpdate();
+                player2Controller.DoFixedUpdate();
+            }
             IDictionary<InputReferences, InputEvents> player1PreviousInputs = player1Controller.prevInputs;
             IDictionary<InputReferences, InputEvents> player1CurrentInputs = player1Controller.inputs;
             IDictionary<InputReferences, InputEvents> player2PreviousInputs = player2Controller.prevInputs;
@@ -207,8 +214,11 @@ namespace UFE3D
             //-------------------------------------------------------------------------------------------------------------
             // Update Inputs
             //-------------------------------------------------------------------------------------------------------------
-            player1Controller.DoFixedUpdate();
-            player2Controller.DoFixedUpdate();
+            if (!mobile)
+            {
+                player1Controller.DoFixedUpdate();
+                player2Controller.DoFixedUpdate();
+            }
 
 
             //-------------------------------------------------------------------------------------------------------------

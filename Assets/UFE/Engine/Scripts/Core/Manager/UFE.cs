@@ -952,7 +952,9 @@ public partial class UFE : MonoBehaviour, UFEInterface
     #region MonoBehaviour methods
     protected void Awake()
     {
+        if (MobileHome.Active && !MobileHome.Active.Accept(this)) { enabled = false; return; }
         UFE.config = GameConfig.ModelStore.Clone(UFE_Config, false);
+        if (MobileHome.Active) MobileHome.Active.Configure(config);
         UFE.UFEInstance = this;
 
         UFE.fps = UFE.config.fps;
@@ -1128,7 +1130,7 @@ public partial class UFE : MonoBehaviour, UFEInterface
         GameObject inputManager = new GameObject("Input Manager");
         inputManager.transform.SetParent(this.gameObject.transform);
 
-        if (UFE.config.inputOptions.inputManagerType == InputManagerType.NativeTouchControls && UFE.config.inputOptions.nativeTouchControls != null)
+        if (!MobileHome.Active && UFE.config.inputOptions.inputManagerType == InputManagerType.NativeTouchControls && UFE.config.inputOptions.nativeTouchControls != null)
         {
             GameObject touchControls = Instantiate(UFE.config.inputOptions.nativeTouchControls);
             touchControls.transform.SetParent(inputManager.transform);
@@ -1137,7 +1139,11 @@ public partial class UFE : MonoBehaviour, UFEInterface
         // Player 1
         p1Controller = inputManager.AddComponent<UFEController>();
         p1Controller.player = 1;
-        if (UFE.config.inputOptions.inputManagerType == InputManagerType.ControlFreak)
+        if (MobileHome.Active)
+        {
+            p1Controller.humanController = MobileInput.Bind(inputManager, 1);
+        }
+        else if (UFE.config.inputOptions.inputManagerType == InputManagerType.ControlFreak)
         {
             p1Controller.humanController = inputManager.AddComponent<InputTouchController>();
         }
@@ -1168,7 +1174,11 @@ public partial class UFE : MonoBehaviour, UFEInterface
         // Player 2
         p2Controller = inputManager.AddComponent<UFEController>();
         p2Controller.player = 2;
-        if (UFE.config.inputOptions.inputManagerType == InputManagerType.Rewired)
+        if (MobileHome.Active)
+        {
+            p2Controller.humanController = MobileInput.Bind(inputManager, 2);
+        }
+        else if (UFE.config.inputOptions.inputManagerType == InputManagerType.Rewired)
         {
             p2Controller.humanController = inputManager.AddComponent<RewiredInputController>();
             (p2Controller.humanController as RewiredInputController).rewiredPlayerId = 1;
@@ -1200,6 +1210,7 @@ public partial class UFE : MonoBehaviour, UFEInterface
 
         SetLanguage();
         UFE.InitializeAudioSystem();
+        if (MobileHome.Active) return; // mobile preferences are independent of desktop settings
         UFE.SetAIDifficulty(UFE.config.aiOptions.selectedDifficultyLevel);
         UFE.SetDebugMode(config.debugOptions.debugMode);
 
@@ -1222,6 +1233,13 @@ public partial class UFE : MonoBehaviour, UFEInterface
             UFE.eventSystem = FindFirstObjectByType<EventSystem>();
             if (UFE.eventSystem == null)
                 UFE.eventSystem = gameObject.AddComponent<EventSystem>();
+        }
+
+        if (MobileHome.Active)
+        {
+            try { StartMobileMatch(); }
+            catch (Exception ex) { enabled = false; MobileHome.Active.LoadFailed(ex); }
+            return;
         }
 
         // Load the intro screen or the combat, depending on the UFE Config settings
@@ -1319,6 +1337,7 @@ public partial class UFE : MonoBehaviour, UFEInterface
     //public List<Dictionary<System.Reflection.MemberInfo, System.Object>> dictionaryList = new List<Dictionary<System.Reflection.MemberInfo, System.Object>>();
     protected void Update()
     {
+        if (MobileHome.Active && UFE.IsPaused()) return;
 #if !UFE_LITE && !UFE_BASIC
         if (ReplayMode == null || !ReplayMode.isPlayback)
         {
@@ -1336,6 +1355,7 @@ public partial class UFE : MonoBehaviour, UFEInterface
 
     protected void FixedUpdate()
     {
+        if (MobileHome.Active && UFE.IsPaused()) return;
 #if !UFE_LITE && !UFE_BASIC
         if (ReplayMode == null || !ReplayMode.isPlayback)
         {
@@ -1632,18 +1652,21 @@ public partial class UFE : MonoBehaviour, UFEInterface
 
 
         // Initialize Battle GUI
-        if (UFE.config.gameGUI.battleGUI == null)
+        if (!MobileHome.Active)
         {
-            Debug.LogError("Battle GUI not found! Make sure you have set the prefab correctly in the Global Editor");
-            UFE.battleGUI = new GameObject("BattleGUI").AddComponent<UFEScreen>();
+            if (UFE.config.gameGUI.battleGUI == null)
+            {
+                Debug.LogError("Battle GUI not found! Make sure you have set the prefab correctly in the Global Editor");
+                UFE.battleGUI = new GameObject("BattleGUI").AddComponent<UFEScreen>();
+            }
+            else
+            {
+                UFE.battleGUI = Instantiate(UFE.config.gameGUI.battleGUI);
+            }
+            if (!UFE.battleGUI.hasFadeIn) fadeTime = 0;
+            UFE.battleGUI.transform.SetParent(UFE.canvas != null ? UFE.canvas.transform : null, false);
+            UFE.battleGUI.OnShow();
         }
-        else
-        {
-            UFE.battleGUI = Instantiate(UFE.config.gameGUI.battleGUI);
-        }
-        if (!UFE.battleGUI.hasFadeIn) fadeTime = 0;
-        UFE.battleGUI.transform.SetParent(UFE.canvas != null ? UFE.canvas.transform : null, false);
-        UFE.battleGUI.OnShow();
         UFE.canvasGroup.alpha = 0;
         CameraFade.StartAlphaFade(UFE.config.gameGUI.screenFadeColor, true, fadeTime);
 
@@ -1841,6 +1864,7 @@ public partial class UFE : MonoBehaviour, UFEInterface
         UFE.MatchManager.lockInputs = false;
         UFE.MatchManager.lockMovements = false;
         UFE.PlayTimer();
+        if (MobileHome.Active) MobileHome.Active.FightStarted();
     }
 
     public static void CastInput(InputReferences[] inputReferences, int player)
