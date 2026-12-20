@@ -85,7 +85,7 @@ public class DefaultStageSelectionScreen : StageSelectionScreen
 
             if (this.namePlayer1 != null)
             {
-                this.namePlayer1.text = UFE.config.player1Character.characterName;
+                HarborRoster.Label(this.namePlayer1, UFE.config.player1Character.characterName);
             }
         }
 
@@ -102,7 +102,7 @@ public class DefaultStageSelectionScreen : StageSelectionScreen
 
             if (this.namePlayer2 != null)
             {
-                this.namePlayer2.text = UFE.config.player2Character.characterName;
+                HarborRoster.Label(this.namePlayer2, UFE.config.player2Character.characterName);
             }
         }
 

@@ -378,7 +378,7 @@ public class DefaultBattleGUI : BattleGUI
             msg = msg.Replace("%damage%", FPMath.Floor(controlsScript.opControlsScript.comboDamage).ToString());
         }
         if (character != null)
-            msg = msg.Replace("%character%", character.characterName);
+            msg = msg.Replace("%character%", HarborRoster.Display(character.characterName));
 
         msg = msg.Replace("%round%", UFE.MatchManager.currentRound.ToString());
 
@@ -464,12 +464,12 @@ public class DefaultBattleGUI : BattleGUI
         // Set the character names
         if (this.player1GUI != null && this.player1GUI.name != null)
         {
-            this.player1GUI.name.text = cPlayer1.myInfo.characterName;
+            HarborRoster.Label(this.player1GUI.name, cPlayer1.myInfo.characterName);
         }
 
         if (this.player2GUI != null && this.player2GUI.name != null)
         {
-            this.player2GUI.name.text = cPlayer2.myInfo.characterName;
+            HarborRoster.Label(this.player2GUI.name, cPlayer2.myInfo.characterName);
         }
 
         // Set the character portraits

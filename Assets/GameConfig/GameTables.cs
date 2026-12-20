@@ -25,6 +25,7 @@ namespace GameConfig
             var index = Resources.Load<MediaIndex>("UfeMedia");
             var loaded = ModelStore.Read(tables, LoadJson, index);
             Current = tables;
+            if (Application.isPlaying) HarborRoster.Apply(loaded);
             models = loaded;
         }
 

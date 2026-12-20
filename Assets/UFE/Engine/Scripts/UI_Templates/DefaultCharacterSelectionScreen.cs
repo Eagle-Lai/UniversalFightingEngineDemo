@@ -185,7 +185,7 @@ public class DefaultCharacterSelectionScreen : CharacterSelectionScreen
             {
                 if (this.namePlayer1 != null)
                 {
-                    this.namePlayer1.text = character.characterName;
+                    HarborRoster.Label(this.namePlayer1, character.characterName);
                 }
 
                 if (this.displayMode == DisplayMode.CharacterPortrait)
@@ -274,7 +274,7 @@ public class DefaultCharacterSelectionScreen : CharacterSelectionScreen
             {
                 if (this.namePlayer2 != null)
                 {
-                    this.namePlayer2.text = character.characterName;
+                    HarborRoster.Label(this.namePlayer2, character.characterName);
                 }
 
                 if (this.displayMode == DisplayMode.CharacterPortrait)
