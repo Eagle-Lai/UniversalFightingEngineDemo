@@ -202,5 +202,6 @@ public sealed partial class MobileHome
         {
             log.Add(entry); if(log.Count>4)log.RemoveAt(0);
         }
+        if(down!=0 && stance!=null) ExplainInput(down);
     }
 }

@@ -27,6 +27,7 @@ public sealed partial class MobileHome
             case Page.Guide: GuidePage(); break;
             case Page.Settings: SettingsPage(); break;
             case Page.Layout: LayoutPage(); break;
+            case Page.Moves: MovePage(); break;
             case Page.Pause: PausePage(false); break;
             case Page.Resume: Wash(K,.62f);Art("resume"+Mathf.Clamp(3-(int)elapsed,1,3));break;
             case Page.Dummy: DummyPage(); break;
@@ -147,6 +148,7 @@ public sealed partial class MobileHome
         Wash(K,.62f);Art("pause");
         TextAt(Modes[mode]+"     /     "+(practice?"自由练习":"第 "+round+" 回合"),84,201,21,M,0);
         Button(99,245,373,67,practice?"继续练习":"继续对战",()=>Go(Page.Resume),1,"play");
+        Button(89,329,373,67,"查看招式",OpenMoves,0,"book");
         Button(79,413,373,67,"调整键位",OpenLayout,0,"controls");
         Button(69,497,373,67,practice?"重置练习":"重新对战",()=>Confirm(true),0,"refresh");
         Button(59,581,373,67,"返回首页",()=>Confirm(false),0,"home");

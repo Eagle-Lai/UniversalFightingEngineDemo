@@ -202,6 +202,7 @@ public sealed partial class MobileHome
             if(Input.GetMouseButtonDown(0))Pointer(-2,Input.mousePosition,TouchPhase.Began);
             else if(Input.GetMouseButtonUp(0))Pointer(-2,Input.mousePosition,TouchPhase.Ended);
             else if(Input.GetMouseButton(0))Pointer(-2,Input.mousePosition,TouchPhase.Moved);
+            if(page==Page.Moves)Scroll(-Input.mouseScrollDelta.y*52);
         }
 #endif
     }
