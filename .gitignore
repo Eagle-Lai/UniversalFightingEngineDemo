@@ -38,3 +38,9 @@ Thumbs.db
 
 # Per-project Unity MCP authentication token
 /ProjectSettings/McpSettings.json
+
+# Local Maya preferences, bridge state and Python caches
+/ArtSource/**/__pycache__/
+/ArtSource/**/.dcc-mcp/
+/ArtSource/HarborV3/FiveV2/prefs*/
+/ArtSource/HarborV3/FiveV2/*Prefs/
