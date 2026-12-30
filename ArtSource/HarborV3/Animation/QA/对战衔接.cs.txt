@@ -1,0 +1,103 @@
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using UFE3D;
+using FPLibrary;
+[InitializeOnLoad]
+public static class CombatCheck {
+ static CombatCheck(){EditorApplication.update+=Tick;}
+ public static void Run(){
+  if(!Application.isBatchMode)throw new Exception();
+  EditorSceneManager.OpenScene(HarborMotionImport.scene);SessionState.SetBool("combo",true);EditorApplication.EnterPlaymode();
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool("combo",false)||!EditorApplication.isPlaying||Time.frameCount<4)return;
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  if(d&&d.auditState=="idle"){d.auditState="combo";d.StartCoroutine(Test(d));}
+ }
+ static Transform Bone(GameObject g,string n)=>g.GetComponentsInChildren<Transform>().First(x=>x.name=="J_"+n);
+ static IEnumerator Test(HarborMotionDesk d){
+  var old=UFE.config;UFE.config=new GlobalInfo{detect3D_Hits=false};
+  var dummy=new GameObject("UFE isolated target");dummy.SetActive(false);
+  var cs=dummy.AddComponent<ControlsScript>();cs.Physics=dummy.AddComponent<PhysicsScript>();cs.Physics.controlScript=cs;
+  cs.worldTransform=dummy.AddComponent<FPTransform>();
+  UFE.config.comboOptions=new ComboOptions();UFE.config.selectedStage=new StageOptions();
+  var fixture=new List<string>{"throw,target,side,frame,pose,valid,overlap,eligible,techCandidate,decision"};
+  var legacy=GameConfig.GameTables.Models.Records.OfType<MoveInfo>().Where(x=>x.hits!=null&&x.IsThrow(true)).ToArray();
+  if(legacy.Length==0)throw new Exception("no B3");
+  var moves=d.rows.Where(x=>x.kind?.StartsWith("投")==true).ToDictionary(x=>x.key,x=>new MoveInfo{name=x.key,hits=new[]{new Hit{activeFramesBegin=x.at[0],activeFramesEnds=x.at[0]+2,hitConfirmType=HitConfirmType.Throw,groundHit=true,crouchingHit=true,airHit=false,stunHit=false,downHit=false,techable=true,techMove=new MoveInfo{name=x.unit+"_E"+x.id},throwMove=new MoveInfo{name=x.unit+"_C"+x.id}}}});
+  var custom=new List<string>{"source,target,side,frame,raw,localFallback"};
+  var oldFoes=new Dictionary<string,HitBox[]>();
+  foreach(string n in new[]{"Mike","Suzan"}){
+   var obj=Resources.Load<GameObject>("_2DFighter/Characters/"+n);
+   oldFoes[n]=obj.GetComponentInChildren<HitBoxesScript>(true).hitBoxes.Where(b=>b.collisionType==CollisionType.throwCollider).ToArray();
+  }
+  var log=new List<string>{"key,victim,side,window,hiddenHits,confirm,damageFrame,landingZ,wake,wakeY,break,breakDistance"};
+  foreach(var r in d.rows.Where(x=>x.kind?.StartsWith("投")==true)){
+   for(int i=0;i<6;i++)for(int side=0;side<2;side++){
+    d.opponent=i;d.reverse=side==1;d.Chain(Array.IndexOf(d.rows,r),false);d.manual=true;
+    var body=Bone(d.Mate,"pelvis");var chest=Bone(d.Mate,"chest");
+    var l=Bone(d.Model,"palm_L");var right=Bone(d.Model,"palm_R");
+    var h=moves[r.key].hits[0];
+    for(int offset=-1;offset<=3;offset++){
+     int f=r.at[0]+offset;
+     d.Show(f-1);
+     FPVector ToPlane(Vector3 v)=>new FPVector(v.z,v.y,0);
+     var hb2=new[]{new HitBox{mappedPosition=ToPlane(body.position),_radius=.24,collisionType=CollisionType.throwCollider},new HitBox{mappedPosition=ToPlane(chest.position),_radius=.24,collisionType=CollisionType.throwCollider}};
+     var attack=new[]{new HurtBox{position=ToPlane(l.position),_radius=.15},new HurtBox{position=ToPlane(right.position),_radius=.15}};
+     bool overlap=CollisionManager.TestCollision(hb2,attack,HitConfirmType.Throw,side==1,side==0).Length>0;
+     bool active=f>=h.activeFramesBegin&&f<=h.activeFramesEnds;
+     if(i==0&&active)foreach(var o in oldFoes){
+      var shell=new[]{new HitBox{collisionType=CollisionType.throwCollider,mappedPosition=new FPVector((side==0?1:-1)*.83,1.13,0),_radius=.24}};
+      bool Raw(HitBox[] target)=>CollisionManager.TestCollision(target,attack,HitConfirmType.Throw,side==1,side==0).Length>0;
+      custom.Add($"{r.key},{o.Key},{side},{f},{Raw(o.Value)},{Raw(shell)}");
+     }
+     foreach(string pose in new[]{"stand","crouch","jump","down","stun","walk","guard","techB3","techNew"}){
+      cs.currentState=pose=="jump"?PossibleStates.NeutralJump:pose=="down"?PossibleStates.Down:pose=="crouch"?PossibleStates.Crouch:PossibleStates.Stand;
+      cs.worldTransform.position=new FPVector(0,pose=="jump"?1:0,0);
+      cs.currentSubState=pose=="stun"?SubStates.Stunned:pose=="walk"?SubStates.MovingForward:pose=="guard"?SubStates.Blocking:SubStates.Resting;
+      bool valid=cs.ValidateHit(h);
+      var candidate=pose=="techB3"?legacy[side%legacy.Length]:pose=="techNew"?moves[d.cast[i].name+"_"+r.id]:null;
+      bool tech=h.techable&&candidate!=null&&candidate.IsThrow(true)&&candidate.GetTechMove()!=null;
+      bool ok=valid&&overlap&&active;
+      string choice=ok?(tech?h.techMove.name:h.throwMove.name):"none";
+      if(valid==(pose=="jump"||pose=="down"||pose=="stun")||tech!=pose.StartsWith("tech"))throw new Exception(pose);
+      fixture.Add($"{r.key},{d.cast[i].name},{side},{f},{pose},{valid},{overlap},{ok},{tech},{choice}");
+     }
+    }
+    int blocked=0;string window="";
+    FPVector Map(Vector3 v)=>new FPVector(v.z,v.y,0);
+    for(int j=0;j<3;j++){
+     d.Show(r.at[0]-1+j);
+     var hb=new[]{new HitBox{mappedPosition=Map(body.position),_radius=.24,collisionType=CollisionType.throwCollider},new HitBox{mappedPosition=Map(chest.position),_radius=.24,collisionType=CollisionType.throwCollider}};
+     var attempt=new[]{new HurtBox{position=Map(l.position),_radius=.15},new HurtBox{position=Map(right.position),_radius=.15}};
+     bool Hit()=>CollisionManager.TestCollision(hb,attempt,HitConfirmType.Throw,side==1,side==0).Length>0;
+     window+=Hit()?"1":"0";foreach(var hitbox in hb)hitbox.hide=true;if(Hit())blocked++;
+    }
+    d.Show(r.at[0]-1);d.Advance(1);
+    var c=d.rows[d.current];if(c.id!="C"+r.id)throw new Exception(r.id);
+    for(int j=1;j<c.total;j++)d.Advance(1);
+    float z=body.position.z;
+    d.Advance(1);
+    var wake=d.Mate.GetComponent<Animator>().GetCurrentAnimatorClipInfo(0).Single().clip;
+    for(int j=1;j<Mathf.RoundToInt(wake.length*60);j++)d.Advance(1);
+    float height=body.position.y;
+    d.Chain(Array.IndexOf(d.rows,r),true);d.manual=true;
+    for(int j=0;j<r.at[0];j++)d.Advance(1);
+    var br=d.rows[d.current];if(br.id!="E"+r.id)throw new Exception(br.id);
+    for(int j=1;j<br.total;j++)d.Advance(1);
+    log.Add($"{r.key},{d.cast[i].name},{side},{window},{blocked},{c.id},{c.at[0]},{z},{wake.name},{height},{br.id},{d.Mate.transform.position.z}");
+    yield return null;
+   }
+   File.WriteAllLines(Path.GetFullPath("../ufe/chains.csv"),log);
+  }
+  File.WriteAllLines(Path.GetFullPath("../ufe/eligibility.csv"),fixture);
+  File.WriteAllLines(Path.GetFullPath("../ufe/localboxes.csv"),custom);
+  UFE.config=old;SessionState.SetBool("combo",false);EditorApplication.Exit(0);
+ }
+}

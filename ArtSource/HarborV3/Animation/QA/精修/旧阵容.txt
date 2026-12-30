@@ -1,0 +1,46 @@
+Robot_Kyle body head 0.7 x 0.01795295
+Robot_Kyle body upperTorso 0.9 x 0.001960739
+Robot_Kyle body lowerTorso 0.9 x 0.02710795
+Robot_Kyle throw 1
+Ethan body head 0.5 x 1.219555E-07
+Ethan body upperTorso 0.5 x 6.626436E-08
+Ethan body lowerTorso 0.5 x 4.948387E-07
+Ethan throw 1
+Ellen throw 0
+Mecanim_Bot body head 0.8 x -0.02146302
+Mecanim_Bot body upperTorso 0.9 x -0.003761723
+Mecanim_Bot body lowerTorso 0.9 x 0.01529705
+Mecanim_Bot throw 1
+Mike body head 0.6 x 0.3460077
+Mike body upperTorso 0.7 x -0.07499278
+Mike body lowerTorso 0.7 x -0.01581717
+Mike body leftThigh 0.5 x 0.09373438
+Mike body rightThigh 0.5 x -0.1228124
+Mike body leftCalf 0.5 x 0.3973886
+Mike body rightCalf 0.5 x 0.6068877
+Mike throw 0
+Suzan body head 0.7 x 5.960464E-08
+Suzan body upperTorso 0.9 x 2.980232E-08
+Suzan body lowerTorso 0.9 x 1.490116E-08
+Suzan throw 0
+map AirJuggleReaction_Map 45 
+map Blocking_Map 10 0/1/2/3/4/5/6/7/8/9
+map CrouchFullAnimation_Map 26 
+map Crouched_Map 5 
+map Crouching_Map 20 
+map Fall_Down_Map 20 
+map Fall_Map 75 
+map Idle_Map 60 0/1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16/17/18/19/20/21/22/23/24/25/26/27/28/29/30/31/32/33/34/35/36/37/38/39/40/41/42/43/44/45/46/47/48/49/50/51/52/53/54/55/56/57/58/59
+map Jump_Map 30 
+map Land_Map 60 
+map StandHitReaction_Map 20 
+map StandUpFromDown_Map 60 
+map Stand_N1_Map 20 
+map Stand_N2_Map 11 
+map StandingUpFromCrouch_Map 6 
+map Walk_Back_Map 60 0/1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16/17/18/19/20/21/22/23/24/25/26/27/28/29/30/31/32/33/34/35/36/37/38/39/40/41/42/43/44/45/46/47/48/49/50/51/52/53/54/55/56/57/58/59
+map Walk_Forward_Map 44 0/1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16/17/18/19/20/21/22/23/24/25/26/27/28/29/30/31/32/33/34/35/36/37/38/39/40/41/42/43
+map Crouch_Map 72 
+map Idle_Map 72 0/1/2/3/4/5/6/7/8/9/10/11/12/13/14/15/16/17/18/19/20/21/22/23/24/25/26/27/28/29/30/31/32/33/34/35/36/37/38/39/40/41/42/43/44/45/46/47/48/49/50/51/52/53/54/55/56/57/58/59/60/61/62/63/64/65/66/67/68/69/70/71
+ThrowAttempt Throw Attempt 8-11 tech=True ThrowTech confirm ThrowConfirm boxes 1
+ThrowAttempt Throw Attempt 8-11 tech=True ThrowTech confirm ThrowConfirm boxes 1

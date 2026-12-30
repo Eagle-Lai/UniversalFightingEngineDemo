@@ -1,0 +1,105 @@
+using UnityEditor;
+using UnityEngine;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using System;
+using UnityEditor.SceneManagement;
+[InitializeOnLoad]
+public static class ReviewJob {
+ static ReviewJob(){EditorApplication.update+=Tick;}
+ static string Out=>Environment.GetCommandLineArgs().SkipWhile(x=>x!="-reviewDir").Skip(1).First();
+ public static void Launch(){
+  if(!Application.isBatchMode)throw new Exception();
+  HarborMotionImport.Batch();
+  EditorSceneManager.OpenScene(HarborMotionImport.scene);
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  Directory.CreateDirectory(Out);
+  var states=new List<string>();
+  foreach(var go in d.cast){
+   var a=go.GetComponent<Animator>();var p=PrefabUtility.GetPrefabAssetPathOfNearestInstanceRoot(go);
+   if(string.IsNullOrEmpty(p)||!a.avatar||!a.avatar.isValid)throw new Exception(go.name);
+   var c=(UnityEditor.Animations.AnimatorController)a.runtimeAnimatorController;
+   var all=c.layers[0].stateMachine.stateMachines.SelectMany(g=>g.stateMachine.states).ToArray();
+   foreach(var r in d.rows.Where(x=>x.unit==go.name)){
+    if(all.Single(x=>x.state.name==r.Label).state.motion!=r.clip)throw new Exception(r.key);
+    states.Add($"{r.key},{r.Group},{r.Label},{r.clip.name},{p},{a.avatar.name}");
+   }
+   if(all.Length!=186)throw new Exception(go.name);
+  }
+  File.WriteAllLines(Out+"/states.csv",states);
+  SessionState.SetBool("matrix",true);EditorApplication.EnterPlaymode();
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool("matrix",false)||!EditorApplication.isPlaying||Time.frameCount<4)return;
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  if(d&&d.auditState=="idle"){d.auditState="matrix";d.manual=true;d.StartCoroutine(Run(d));}
+ }
+ static Mesh m;
+ static IEnumerable<Vector3> Cloud(GameObject go,Func<string,bool> filter){
+  foreach(var sk in go.GetComponentsInChildren<SkinnedMeshRenderer>().Where(s=>filter(s.name))){
+   sk.BakeMesh(m);var mat=sk.localToWorldMatrix;
+   foreach(var pt in m.vertices)yield return mat.MultiplyPoint3x4(pt);
+  }
+ }
+ static Transform Bone(GameObject g,string name)=>g.GetComponentsInChildren<Transform>().First(x=>x.name=="J_"+name);
+ static float Near(Vector3[] pt,Vector3 p){float h=999;foreach(var v in pt){var a=v-p;float f=a.sqrMagnitude;if(f<h)h=f;}return Mathf.Sqrt(h)*100;}
+ static void Photo(Camera eye,string file){
+  var temp=RenderTexture.GetTemporary(640,448,24);var old=RenderTexture.active;eye.targetTexture=temp;eye.Render();RenderTexture.active=temp;
+  var tex=new Texture2D(640,448,TextureFormat.RGB24,false);tex.ReadPixels(new Rect(0,0,640,448),0,0);tex.Apply();
+  File.WriteAllBytes(Out+"/"+file+".jpg",tex.EncodeToJPG(91));UnityEngine.Object.Destroy(tex);eye.targetTexture=null;RenderTexture.active=old;RenderTexture.ReleaseTemporary(temp);
+ }
+ static IEnumerator Run(HarborMotionDesk d){
+  m=new Mesh();d.paired=true;
+  typeof(HarborMotionDesk).GetMethod("All",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic).Invoke(d,null);
+  d.eye.aspect=640f/448f;d.Lineup();yield return null;Photo(d.eye,"Cast");
+  d.eye.ResetAspect();
+  var result=new List<string>{"throw,receiver,side,grabFrame,space,palmLcm,palmRcm,handleCm,hitFrame,floorCM,landingZ,techZ,apex,clip"};
+  var path=new List<string>{"throw,receiver,side,frame,pelvisY,pelvisZ"};
+  foreach(var r in d.rows.Where(x=>x.kind?.StartsWith("投")==true)){
+   for(int i=0;i<6;i++)for(int side=0;side<2;side++){
+    d.opponent=i;d.reverse=side==1;d.yaw=side==0?90:128;d.Choose(Array.IndexOf(d.rows,r));
+    float start=r.at[0]-1;
+    for(float f=Mathf.Max(0,start-2);f<start+3;f+=.5f)d.Show(f);
+    d.Show(start);
+    var g=d.Mate;var pts=Cloud(g,n=>n.Contains("jacket")||n.EndsWith("belt")||n.Contains("tunic")||n.Contains("coat")||n.Contains("bib")||n.Contains("vest")||n.Contains("suit")).ToArray();
+    float l=Near(pts,Bone(d.Model,"palm_L").position),right=Near(pts,Bone(d.Model,"palm_R").position);
+    float handle=r.unit.StartsWith("07")&&r.id=="22"?Cloud(d.Model,n=>n.Contains("parasol_handle")).Min(pt=>Near(pts,pt)):-1;
+    var space=Mathf.Abs(g.transform.position.z);
+    yield return null;if(handle>=0)Photo(d.eye,r.key+"_"+i+"_"+side);
+    d.Choose(Array.FindIndex(d.rows,x=>x.unit==r.unit&&x.id=="C"+r.id));
+    var confirm=d.rows[d.current];var v=d.Mate.GetComponent<Animator>().GetCurrentAnimatorClipInfo(0).Single().clip;
+    if(Mathf.Abs(v.length-confirm.clip.length)>.001f||!v.name.EndsWith("V"+r.unit.Substring(0,2)+confirm.id))throw new Exception(v.name);
+    var pelvis=Bone(d.Mate,"pelvis");float floor=999,top=0;
+    for(int j=0;j<=confirm.total*2;j++){
+     d.Show(j*.5f);var p=pelvis.position;top=Mathf.Max(top,p.y);
+     path.Add($"{r.key},{g.name},{side},{j*.5f+1},{p.y},{p.z}");
+     if(j==(confirm.at[0]-1)*2){floor=Cloud(g,n=>true).Min(a=>a.y)*100;yield return null;Photo(d.eye,confirm.key+"_"+i+"_"+side);}
+    }
+    float z=pelvis.position.z;
+    d.Choose(Array.FindIndex(d.rows,x=>x.unit==r.unit&&x.id=="E"+r.id));
+    for(int j=0;j<=d.rows[d.current].total;j++)d.Show(j);
+    result.Add($"{r.key},{g.name},{side},{start+1},{space},{l},{right},{handle},{confirm.at[0]},{floor},{z},{g.transform.position.z},{top},{v.name}");
+    if(side==0)yield return null;
+   }
+   File.WriteAllLines(Out+"/pairs.csv",result);
+  }
+  File.WriteAllLines(Out+"/path.csv",path);
+  d.opponent=-1;
+  
+  var detail=new List<string>{"key,frame,bone,x,y,z"};
+  foreach(string line in File.ReadAllLines(Path.GetFullPath("../art/QA/位移复查.csv")).Skip(1)){
+   var cols=line.Split(',');d.Choose(Array.FindIndex(d.rows,x=>x.key==cols[0]));
+   var b=Bone(d.Model,cols[3]);int t=int.Parse(cols[1]);
+   for(int j=0;j<40;j++){
+    d.reverse=false;d.yaw=96;float f=Mathf.Max(0,t-5)+j*.25f;d.Show(f);var q=b.position;
+    detail.Add($"{cols[0]},{f+1},{b.name},{q.x},{q.y},{q.z}");
+    if(j%2==0){yield return null;Photo(d.eye,cols[0]+"_"+j.ToString("D2"));d.reverse=true;d.yaw=145;d.Show(f);yield return null;Photo(d.eye,cols[0]+"_b"+j.ToString("D2"));}
+   }
+   yield return null;
+  }
+  File.WriteAllLines(Out+"/quarter.csv",detail);
+  SessionState.SetBool("matrix",false);EditorApplication.Exit(0);
+ }
+}

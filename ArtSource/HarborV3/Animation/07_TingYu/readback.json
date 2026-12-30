@@ -1,0 +1,16 @@
+{
+  "Motion.ma": {
+    "peakCM": 4.8130504047912905e-11,
+    "bone": "J_knee_L",
+    "frame": 2908,
+    "frames": 6194,
+    "fps": "ntscf"
+  },
+  "07_TingYu.fbx": {
+    "peakCM": 0.000244282452611998,
+    "bone": "J_rib0",
+    "frame": 4679,
+    "frames": 6194,
+    "fps": "ntscf"
+  }
+}

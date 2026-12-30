@@ -1,0 +1,58 @@
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using System;
+[InitializeOnLoad]
+public static class SoleCheck {
+ static SoleCheck(){EditorApplication.update+=Tick;}
+ public static void Run(){
+  if(!Application.isBatchMode)throw new Exception();
+  HarborMotionImport.Batch();EditorSceneManager.OpenScene(HarborMotionImport.scene);SessionState.SetBool("solecheck",true);EditorApplication.EnterPlaymode();
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool("solecheck",false)||!EditorApplication.isPlaying||Time.frameCount<3)return;
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  if(d&&d.auditState=="idle"){d.auditState="sole";d.StartCoroutine(Test(d));}
+ }
+ static IEnumerator Test(HarborMotionDesk d){
+  d.manual=true;d.paired=true;
+  var mesh=new Mesh();var log=new List<string>{"key,side,foot,peakCM,fromFrame,floorAtStartCM,floorAtEndCM,oppositeFloorCM,contactIntervals"};
+  string path=Path.GetFullPath("../sole.csv");
+  for(int i=0;i<d.rows.Length;i++){
+   var r=d.rows[i];d.Choose(i);
+   var shoe=new[]{"boot_L","boot_R"}.Select(n=>d.Model.GetComponentsInChildren<SkinnedMeshRenderer>().Single(x=>x.name.EndsWith(n))).ToArray();
+   for(int side=0;side<2;side++){
+    d.reverse=side==1;
+    var last=new Vector3[2][];var min=new float[2];var prev=new float[2];var peak=new float[2];var contact=new int[2];var note=new string[2];
+    for(int j=0;j<=r.total*2;j++){
+     d.Show(j/2f);
+     var sample=new Vector3[2][];
+     for(int k=0;k<2;k++){
+      var m=shoe[k].localToWorldMatrix;shoe[k].BakeMesh(mesh);var v=sample[k]=mesh.vertices;
+      min[k]=999;
+      for(int n=0;n<v.Length;n++){v[n]=m.MultiplyPoint3x4(v[n]);min[k]=Mathf.Min(min[k],v[n].y);}
+     }
+     if(j>0)for(int k=0;k<2;k++){
+      if(min[k]>.012f||prev[k]>.012f)continue;
+      var v=sample[k];float sum=0;int count=0;
+      for(int n=0;n<v.Length;n++){
+       if(v[n].y>.012f||last[k][n].y>.012f)continue;
+       var a=v[n]-last[k][n];sum+=Mathf.Sqrt(a.x*a.x+a.z*a.z);count++;
+      }
+      if(count==0)continue;
+      contact[k]++;float speed=sum*100/count;
+      if(speed>peak[k]){peak[k]=speed;note[k]=$"{(j+1)*.5f},{prev[k]*100},{min[k]*100},{min[1-k]*100}";}
+     }
+     last=sample;prev[0]=min[0];prev[1]=min[1];
+    }
+    for(int k=0;k<2;k++)log.Add($"{r.key},{side},{k},{peak[k]},{note[k]??",,,"},{contact[k]}");
+   }
+   if(i%25==0){File.WriteAllLines(path,log);yield return null;}
+  }
+  File.WriteAllLines(path,log);SessionState.SetBool("solecheck",false);EditorApplication.Exit(0);
+ }
+}

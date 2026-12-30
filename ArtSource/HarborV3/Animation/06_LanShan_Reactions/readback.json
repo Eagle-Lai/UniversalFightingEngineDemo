@@ -1,0 +1,16 @@
+{
+  "Motion.ma": {
+    "peakCM": 1.3309406222262083e-10,
+    "bone": "J_elbow_L",
+    "frame": 1006,
+    "frames": 1184,
+    "fps": "ntscf"
+  },
+  "06_LanShan.fbx": {
+    "peakCM": 0.00035850857090876325,
+    "bone": "J_eye_L",
+    "frame": 776,
+    "frames": 1184,
+    "fps": "ntscf"
+  }
+}

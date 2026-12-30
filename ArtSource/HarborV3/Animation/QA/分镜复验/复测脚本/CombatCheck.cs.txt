@@ -1,0 +1,61 @@
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using UFE3D;
+using FPLibrary;
+[InitializeOnLoad]
+public static class CombatCheck {
+ static CombatCheck(){EditorApplication.update+=Tick;}
+ public static void Run(){
+  if(!Application.isBatchMode)throw new Exception();
+  HarborMotionImport.Batch();EditorSceneManager.OpenScene(HarborMotionImport.scene);SessionState.SetBool("combo",true);EditorApplication.EnterPlaymode();
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool("combo",false)||!EditorApplication.isPlaying||Time.frameCount<4)return;
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  if(d&&d.auditState=="idle"){d.auditState="combo";d.StartCoroutine(Test(d));}
+ }
+ static Transform Bone(GameObject g,string n)=>g.GetComponentsInChildren<Transform>().First(x=>x.name=="J_"+n);
+ static IEnumerator Test(HarborMotionDesk d){
+  var old=UFE.config;UFE.config=new GlobalInfo{detect3D_Hits=false,roundOptions=new RoundOptions{hasTimer=false},comboOptions=new ComboOptions{damageDeterioration=Sizes.Medium}};
+  var obj=new GameObject("isolated meter");obj.SetActive(false);
+  var cs=obj.AddComponent<ControlsScript>();cs.Physics=obj.AddComponent<PhysicsScript>();cs.Physics.controlScript=cs;
+  cs.Physics.currentPhysicsData=new PhysicsData{_damageTakenMultiplier=1};
+  cs.lifeInfo=new MeterInfo{maxValue=10000,currentValue=10000};
+  var update=typeof(ControlsScript).GetMethod("UpdateMeters",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic);
+  var log=new List<string>{"route,side,clip,frame,hit,base,hpBefore,hpAfter,damage"};
+  d.manual=true;d.paired=false;
+  int Raw(HarborMotionDesk.Row r){int n;return int.TryParse(r.kind.Substring(1),out n)?n:0;}
+  void Strike(HarborMotionDesk.Row r,string title,int raw,int side){
+    d.reverse=side==1;d.Choose(Array.IndexOf(d.rows,r));
+    for(int j=0;j<r.at.Length;j++){
+     int f=r.at[j];d.Show(f-1);if(d.Model.GetComponent<Animator>().GetCurrentAnimatorClipInfo(0).Single().clip!=r.clip)throw new Exception(r.key);
+     int dmg=raw/r.at.Length+(j==r.at.Length-1?raw%r.at.Length:0);
+     var ma=new MeterAdjustment{targetMeter=TargetMeter.Life,lifeAdjustmentType=LifeAdjustmentType.Damage,targetCharacter=TargetCharacter.Self,deltaAdjustment=dmg,deltaValueType=DeltaValueType.Points,damageScaling=true,minDamage=0};
+     var hp=cs.lifeInfo.currentValue;update.Invoke(cs,new object[]{new[]{ma},cs,(Fix64)1,true});cs.comboHits++;
+     log.Add($"{title},{side},{r.key},{f},{cs.comboHits},{dmg},{hp},{cs.lifeInfo.currentValue},{hp-cs.lifeInfo.currentValue}");
+    }
+  }
+  foreach(var r in d.rows.Where(x=>x.id.Length==2&&char.IsDigit(x.id[0])||x.id.Length==3&&"AB".Contains(x.id[0]))){
+   int raw=Raw(r);if(raw<=0)continue;
+   var rr=r.kind.StartsWith("投")?d.rows.Single(x=>x.unit==r.unit&&x.id=="C"+r.id):r;
+   for(int s=0;s<2;s++){cs.comboHits=0;cs.lifeInfo.currentValue=10000;Strike(rr,"single",raw,s);}
+   if(log.Count%30==0)yield return null;
+  }
+  foreach(var path in d.routes.Take(36))for(int s=0;s<2;s++){
+   cs.comboHits=0;cs.lifeInfo.currentValue=10000;
+   foreach(var id in path.ids){
+    var r=d.rows.Single(x=>x.unit==path.unit&&x.id==id);int raw=Raw(r);
+    if(raw>0)Strike(r.kind.StartsWith("投")?d.rows.Single(x=>x.unit==r.unit&&x.id=="C"+id):r,path.title,raw,s);
+   }
+   yield return null;
+  }
+  File.WriteAllLines(Path.GetFullPath("../finish/meter.csv"),log);
+  UFE.config=old;SessionState.SetBool("combo",false);EditorApplication.Exit(0);
+ }
+}

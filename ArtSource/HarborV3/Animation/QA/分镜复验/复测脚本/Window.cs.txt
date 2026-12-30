@@ -1,0 +1,69 @@
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using UFE3D;
+using FPLibrary;
+[InitializeOnLoad]
+public static class CombatCheck {
+ static CombatCheck(){EditorApplication.update+=Tick;}
+ public static void Run(){
+  if(!Application.isBatchMode)throw new Exception();
+  EditorSceneManager.OpenScene(HarborMotionImport.scene);SessionState.SetBool("combo",true);EditorApplication.EnterPlaymode();
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool("combo",false)||!EditorApplication.isPlaying||Time.frameCount<4)return;
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  if(d&&d.auditState=="idle"){d.auditState="combo";d.StartCoroutine(Test(d));}
+ }
+ static Transform Bone(GameObject g,string n)=>g.GetComponentsInChildren<Transform>().First(x=>x.name=="J_"+n);
+ static IEnumerator Test(HarborMotionDesk d){
+  UFE.config=new GlobalInfo{detect3D_Hits=false,roundOptions=new RoundOptions{hasTimer=false},comboOptions=new ComboOptions()};
+  var obj=new GameObject("links");obj.SetActive(false);
+  var ms=obj.AddComponent<MoveSetScript>();
+  var method=typeof(MoveSetScript).GetMethod("SearchMoveBuffer",System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic);
+  var log=new List<string>{"from,to,side,frame,expected,accepted,wrongId"};
+  var outDir=Path.GetFullPath("../finish/");
+  d.paired=false;d.manual=true;
+  foreach(var line in File.ReadAllLines(outDir+"windows.txt")){
+   var a=line.Split(',');var start=int.Parse(a[2]);int end=int.Parse(a[3]);
+   var src=d.rows.Single(x=>x.key==a[0]);var dst=d.rows.Single(x=>x.key==a[1]);
+   var link=new FrameLink{allowBuffer=false,activeFramesBegins=start,activeFramesEnds=end,linkableMoves=new[]{new MoveInfo{guid=dst.key}}};
+   for(int side=0;side<2;side++){
+    d.reverse=side==1;d.Choose(Array.IndexOf(d.rows,src));
+    foreach(int frame in new[]{start-1,start,end,end+1}){
+     d.Show(frame-1);
+     bool Check(string id)=>(bool)method.Invoke(ms,new object[]{id,new[]{link},frame,false});
+     log.Add($"{src.key},{dst.key},{side},{frame},{frame>=start&&frame<=end},{Check(dst.key)},{Check("unknown")}");
+    }
+    d.Choose(Array.IndexOf(d.rows,dst));d.Show(0);
+    if(d.Model.GetComponent<Animator>().GetCurrentAnimatorClipInfo(0).Single().clip!=dst.clip)throw new Exception(dst.key);
+   }
+   if(log.Count%200==0)yield return null;
+  }
+  File.WriteAllLines(outDir+"links.csv",log);
+  var legacy=GameConfig.GameTables.Models.Records.OfType<MoveInfo>().Where(x=>x.hits!=null&&x.IsThrow(true)).ToArray();
+  var oldNames=new[]{"Robot_Kyle","Ethan","Mecanim_Bot","Mike","Suzan","Ellen"};
+  var info=new List<string>{"move,animation,model,frame,limb,offset,radius,sourceX,sourceY"};
+  foreach(var move in legacy)foreach(var name in oldNames){
+   var g=UnityEngine.Object.Instantiate(Resources.Load<GameObject>("_2DFighter/Characters/"+name));g.SetActive(false);
+   var boxes=g.GetComponentInChildren<HitBoxesScript>(true).hitBoxes;
+   foreach(var h in move.hits.Where(x=>x.hitConfirmType==HitConfirmType.Throw)){
+    for(int i=h.activeFramesBegin;i<=h.activeFramesEnds;i++){
+     if(move.animData.clip)move.animData.clip.SampleAnimation(g,(i-1)/60f);
+     foreach(var grab in h.hurtBoxes){
+      var limb=boxes.FirstOrDefault(b=>b.bodyPart==grab.bodyPart)?.position;
+      info.Add($"{move.guid},{move.animData.clip?.name},{name},{i},{grab.bodyPart},{grab._offSet.x},{grab._radius},{limb?.position.x},{limb?.position.y}");
+     }
+    }
+   }
+   UnityEngine.Object.Destroy(g);
+  }
+  File.WriteAllLines(outDir+"legacy.csv",info);
+  SessionState.SetBool("combo",false);EditorApplication.Exit(0);
+ }
+}

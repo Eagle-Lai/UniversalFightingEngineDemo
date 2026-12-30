@@ -1,0 +1,82 @@
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using UFE3D;
+using FPLibrary;
+[InitializeOnLoad]
+public static class CombatCheck {
+ static CombatCheck(){EditorApplication.update+=Tick;}
+ public static void Run(){
+  if(!Application.isBatchMode)throw new Exception();
+  EditorSceneManager.OpenScene(HarborMotionImport.scene);SessionState.SetBool("combo",true);EditorApplication.EnterPlaymode();
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool("combo",false)||!EditorApplication.isPlaying||Time.frameCount<4)return;
+  var d=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();
+  if(d&&d.auditState=="idle"){d.auditState="combo";d.StartCoroutine(Test(d));}
+ }
+ static Transform Bone(GameObject g,string n)=>g.GetComponentsInChildren<Transform>().First(x=>x.name=="J_"+n);
+ static IEnumerator Test(HarborMotionDesk d){
+  UFE.config=new GlobalInfo{detect3D_Hits=false};
+  var lines=new List<string>{"attacker,victim,clip,side,distance,frame,sourceFound,targetBoxes,hit"};
+  var legacy=GameConfig.GameTables.Models.Records.OfType<MoveInfo>().Where(x=>x.hits!=null&&x.IsThrow(true)).ToArray();
+  var oldNames=new[]{"Robot_Kyle","Ethan","Mecanim_Bot","Mike","Suzan","Ellen"};
+  d.paired=false;d.manual=true;
+  var targets=new Dictionary<string,HitBox[]>();
+  foreach(var name in oldNames){
+   var g=UnityEngine.Object.Instantiate(Resources.Load<GameObject>("_2DFighter/Characters/"+name));g.SetActive(false);
+   targets[name]=g.GetComponentInChildren<HitBoxesScript>(true).hitBoxes.Where(x=>x.collisionType==CollisionType.throwCollider).ToArray();
+  }
+  foreach(var hero in d.cast){
+   d.Choose(Array.FindIndex(d.rows,x=>x.unit==hero.name&&x.id=="AS00"));d.Show(0);
+   targets[hero.name]=new[]{"pelvis","chest"}.Select(k=>new HitBox{position=Bone(hero,k),shape=HitBoxShape.circle,collisionType=CollisionType.throwCollider,_radius=.24}).ToArray();
+  }
+  var xyz=targets.ToDictionary(q=>q.Key,q=>q.Value.Select(b=>b.position?b.position.position:Vector3.zero).ToArray());
+  void Check(string attacker,string clip,int f,int side,HurtBox[] reach,bool found){
+   int sign=side==0?1:-1;
+   foreach(var target in targets)foreach(double gap in new[]{.75,.86,1.05,1.6,2.1}){
+    for(int j=0;j<target.Value.Length;j++){
+     var v=xyz[target.Key][j];var b=target.Value[j];
+     b.mappedPosition=new FPVector(sign*(gap-(target.Key.Contains("_")&&char.IsDigit(target.Key[0])?v.z:v.x)),v.y,0)+b._offSet;
+    }
+    bool hit=found&&CollisionManager.TestCollision(target.Value,reach,HitConfirmType.Throw,side==1,side==0).Length>0;
+    lines.Add($"{attacker},{target.Key},{clip},{side},{gap},{f},{found},{target.Value.Length},{hit}");
+   }
+  }
+  foreach(var move in legacy)foreach(var name in oldNames){
+   var g=UnityEngine.Object.Instantiate(Resources.Load<GameObject>("_2DFighter/Characters/"+name));g.SetActive(false);
+   var boxes=g.GetComponentInChildren<HitBoxesScript>(true).hitBoxes;
+   foreach(var h in move.hits.Where(x=>x.hitConfirmType==HitConfirmType.Throw))
+   for(int f=h.activeFramesBegin;f<=h.activeFramesEnds;f++){
+    if(move.animData.clip)move.animData.clip.SampleAnimation(g,(f-1)/60f);
+    for(int side=0;side<2;side++){
+     bool found=move.animData.clip!=null;
+     foreach(var grab in h.hurtBoxes){
+      var b=boxes.FirstOrDefault(x=>x.bodyPart==grab.bodyPart)?.position;
+      if(!b){found=false;continue;}
+      grab.position=new FPVector((side==0?1:-1)*b.position.x,b.position.y,0)+grab._offSet;
+     }
+     Check(name,move.guid,f,side,h.hurtBoxes,found);
+    }
+   }
+   UnityEngine.Object.Destroy(g);yield return null;
+  }
+  foreach(var r in d.rows.Where(x=>x.kind?.StartsWith("投")==true)){
+   for(int side=0;side<2;side++){
+    d.reverse=side==1;d.Choose(Array.IndexOf(d.rows,r));
+    for(int f=r.at[0];f<r.at[0]+3;f++){
+     d.Show(f-1);var reach=new[]{"palm_L","palm_R"}.Select(n=>Bone(d.Model,n).position).Select(v=>new HurtBox{position=new FPVector(v.z,v.y,0),shape=HitBoxShape.circle,_radius=.15}).ToArray();
+     Check(r.unit,r.key,f,side,reach,true);
+    }
+    yield return null;
+   }
+  }
+  File.WriteAllLines(Path.GetFullPath("../finish/cross.csv"),lines);
+  SessionState.SetBool("combo",false);EditorApplication.Exit(0);
+ }
+}

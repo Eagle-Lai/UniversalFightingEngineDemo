@@ -1,0 +1,16 @@
+{
+  "Motion.ma": {
+    "peakCM": 1.1955867063048996e-11,
+    "bone": "J_elbow_L",
+    "frame": 1039,
+    "frames": 1126,
+    "fps": "ntscf"
+  },
+  "09_MoChao.fbx": {
+    "peakCM": 0.00032138648898745096,
+    "bone": "J_ringFinger3_R",
+    "frame": 769,
+    "frames": 1126,
+    "fps": "ntscf"
+  }
+}

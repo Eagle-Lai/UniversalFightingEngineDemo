@@ -1,0 +1,66 @@
+using System;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using System.Linq;
+[InitializeOnLoad]
+public static class ReviewJob {
+ const string Flag="HarborReviewJob";
+ static ReviewJob(){EditorApplication.update+=Tick;}
+ public static void Launch(){
+  if(!Application.isBatchMode)throw new Exception();
+  HarborMotionImport.Batch();
+  EditorSceneManager.OpenScene(HarborMotionImport.scene);
+  SessionState.SetBool(Flag,true);
+  EditorApplication.EnterPlaymode();
+ }
+ static string Arg(string name)=>Environment.GetCommandLineArgs().SkipWhile(x=>x!=name).Skip(1).First();
+ static System.Collections.IEnumerator Record(HarborMotionDesk d){
+  var folder=Arg("-reviewDir");
+  System.IO.Directory.CreateDirectory(folder);
+  d.manual=true;d.paired=true;d.auditState="record";d.yaw=75;d.reverse=false;
+  var scene=typeof(HarborMotionDesk);
+  var flags=System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance;
+  var route=scene.GetField("route",flags);var step=scene.GetMethod("RouteStep",flags);
+  var tex=new Texture2D(960,640,TextureFormat.RGB24,false);
+  var rt=RenderTexture.GetTemporary(960,640,24);var eye=d.eye;
+  var cuts=new System.Collections.Generic.List<string>();
+  int i=0;var shots=new System.Collections.Generic.List<string>();
+  foreach(string u in d.rows.Select(r=>r.unit).Distinct()){
+   int k=Array.FindIndex(d.routes,r=>r.unit==u&&r.title.StartsWith("分镜"));
+   shots.Add("route|"+k);
+   shots.Add(u+"_87");
+  }
+  shots.AddRange(System.IO.File.ReadAllLines(Arg("-watch")).Skip(1).Select(s=>s.Split(',')[0]+"|"+s.Split(',')[1]));
+  foreach(string part in shots){
+   var p=part.Split('|');bool seq=p[0]=="route";int k=seq?int.Parse(p[1]):-1;
+   int count=seq?d.routes[k].ids.Length:1;
+   if(seq)route.SetValue(d,k);
+   for(int h=0;h<count;h++){
+    if(seq)step.Invoke(d,new object[]{h});
+    else d.Choose(Array.FindIndex(d.rows,x=>x.key==p[0]));
+    var r=d.rows[d.current];bool inspect=!seq&&p.Length>1;
+    int first=inspect?Math.Max(0,int.Parse(p[1])-5):0;
+    int end=seq&&h<d.routes[k].cut.Length?d.routes[k].cut[h]:inspect?Math.Min(r.total,int.Parse(p[1])+5):r.total;
+    cuts.Add(string.Join("|",i,i+end-first,first+1,r.key,r.name,inspect?"detail":"main"));
+    d.yaw=inspect?117:seq?79:66;
+    for(int f=first;f<end;f++){
+     d.Show(f);
+     yield return null;
+     var last=RenderTexture.active;eye.targetTexture=rt;eye.Render();RenderTexture.active=rt;
+     tex.ReadPixels(new Rect(0,0,960,640),0,0);tex.Apply();
+     eye.targetTexture=null;RenderTexture.active=last;
+     System.IO.File.WriteAllBytes(System.IO.Path.Combine(folder,(i++).ToString("D5")+".jpg"),tex.EncodeToJPG(95));
+    }
+   }
+   System.IO.File.WriteAllLines(System.IO.Path.Combine(folder,"cuts.txt"),cuts);
+  }
+  RenderTexture.ReleaseTemporary(rt);UnityEngine.Object.Destroy(tex);d.auditState="done";
+ }
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool(Flag,false)||!EditorApplication.isPlaying||Time.frameCount<3)return;
+  var desk=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();if(!desk)return;
+  if(desk.auditState=="idle")desk.StartCoroutine(Record(desk));
+  else if(desk.auditState=="done"){SessionState.SetBool(Flag,false);Debug.Log("Harbor capture complete");EditorApplication.Exit(0);}
+ }
+}

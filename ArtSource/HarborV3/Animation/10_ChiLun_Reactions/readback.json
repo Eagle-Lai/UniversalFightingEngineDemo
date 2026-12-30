@@ -1,0 +1,16 @@
+{
+  "Motion.ma": {
+    "peakCM": 1.6844659067481506e-12,
+    "bone": "J_brake_L",
+    "frame": 956,
+    "frames": 1184,
+    "fps": "ntscf"
+  },
+  "10_ChiLun.fbx": {
+    "peakCM": 0.00034451632764762784,
+    "bone": "J_little2_R",
+    "frame": 1107,
+    "frames": 1184,
+    "fps": "ntscf"
+  }
+}

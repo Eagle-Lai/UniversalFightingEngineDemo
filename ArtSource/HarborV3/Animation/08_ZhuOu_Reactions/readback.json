@@ -1,0 +1,16 @@
+{
+  "Motion.ma": {
+    "peakCM": 1.0208474087774574e-12,
+    "bone": "J_knee_R",
+    "frame": 698,
+    "frames": 1184,
+    "fps": "ntscf"
+  },
+  "08_ZhuOu.fbx": {
+    "peakCM": 0.00034437263233450893,
+    "bone": "J_little3_R",
+    "frame": 1107,
+    "frames": 1184,
+    "fps": "ntscf"
+  }
+}

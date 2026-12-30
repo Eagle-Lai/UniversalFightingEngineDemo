@@ -1,0 +1,37 @@
+using UnityEngine;
+using System;
+using System.Linq;
+using System.Collections.Generic;
+public class SurfaceProbe {
+ Mesh torso=new Mesh(),part=new Mesh(); MeshCollider col;
+ public List<string> report=new List<string>{"key,frame,mesh,edge,hitX,hitY,hitZ"};
+ public int samples;
+ public SurfaceProbe(){col=new GameObject("audit").AddComponent<MeshCollider>();Physics.queriesHitBackfaces=true;}
+ public void Run(string key,float frame,SkinnedMeshRenderer[] parts){
+  var jacket=parts.First(p=>p.name.EndsWith("_jacket")&&!p.name.Contains("cross"));
+  var mat=jacket.localToWorldMatrix;
+  col.sharedMesh=null;jacket.BakeMesh(torso);
+  var vs=torso.vertices;for(int i=0;i<vs.Length;i++)vs[i]=mat.MultiplyPoint3x4(vs[i]);
+  torso.vertices=vs;torso.RecalculateBounds();col.sharedMesh=torso;
+  foreach(var gear in parts){
+   var nm=gear.name.Substring(4);
+   if(!names.Contains(nm))continue;
+   samples++;
+   mat=gear.localToWorldMatrix;gear.BakeMesh(part);
+   vs=part.vertices;Bounds b=new Bounds(mat.MultiplyPoint3x4(vs[0]),Vector3.zero);
+   for(int i=0;i<vs.Length;i++){vs[i]=mat.MultiplyPoint3x4(vs[i]);b.Encapsulate(vs[i]);}
+   if(!b.Intersects(torso.bounds))continue;
+   var ix=part.triangles;
+   for(int j=0;j<ix.Length;j++){
+    var a=vs[ix[j]];var delta=vs[ix[j%3==2?j-2:j+1]]-a;
+    if(delta.sqrMagnitude<1e-10f)continue;
+    var ray=new Ray(a,delta);
+    if(!torso.bounds.IntersectRay(ray,out float t)||t>delta.magnitude)continue;
+    if(col.Raycast(ray,out var h,delta.magnitude)){
+     report.Add($"{key},{frame},{nm},{j},{h.point.x},{h.point.y},{h.point.z}");break;
+    }
+   }
+  }
+ }
+ static readonly HashSet<string> names=new HashSet<string>{"tusk_L","tusk_R","winch_ground_cable","parasol_handle_L","parasol_rib_01_L","parasol_rib_02_L","parasol_rib_03_L","parasol_rib_04_L","parasol_rib_05_L","parasol_rib_06_L","parasol_rib_07_L","hook_R","wing02_L","wing03_L","wing02_R","wing03_R","disc_L","pen_R","brake_L","rotor_L","rotor_R","red_drum_R","blue_drum_L"};
+}

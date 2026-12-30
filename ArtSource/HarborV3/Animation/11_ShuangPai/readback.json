@@ -1,0 +1,16 @@
+{
+  "Motion.ma": {
+    "peakCM": 3.694350026466701e-11,
+    "bone": "J_elbow_R",
+    "frame": 1627,
+    "frames": 6201,
+    "fps": "ntscf"
+  },
+  "11_ShuangPai.fbx": {
+    "peakCM": 5.074894368018694e-05,
+    "bone": "J_middle3_R",
+    "frame": 5644,
+    "frames": 6201,
+    "fps": "ntscf"
+  }
+}

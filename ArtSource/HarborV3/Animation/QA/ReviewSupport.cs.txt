@@ -1,0 +1,27 @@
+using System;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using System.Linq;
+[InitializeOnLoad]
+public static class ReviewJob {
+ const string Flag="HarborReviewJob";
+ static ReviewJob(){EditorApplication.update+=Tick;}
+ public static void Launch(){
+  if(!Application.isBatchMode)throw new Exception();
+  HarborMotionImport.Batch();
+  EditorSceneManager.OpenScene(HarborMotionImport.scene);
+  SessionState.SetBool(Flag,true);
+  EditorApplication.EnterPlaymode();
+ }
+ static string Arg(string name)=>Environment.GetCommandLineArgs().SkipWhile(x=>x!=name).Skip(1).First();
+ static void Tick(){
+  if(!Application.isBatchMode||!SessionState.GetBool(Flag,false)||!EditorApplication.isPlaying||Time.frameCount<3)return;
+  var desk=UnityEngine.Object.FindObjectOfType<HarborMotionDesk>();if(!desk)return;
+  if(desk.auditState=="idle"){
+   desk.rows=desk.rows.Where(r=>new[]{"06_LanShan_V09C21","06_LanShan_V09C51","06_LanShan_V09C52","08_ZhuOu_V11C21","08_ZhuOu_V11C51","09_MoChao_C21","09_MoChao_C51","09_MoChao_C52","11_ShuangPai_C21","11_ShuangPai_C51","07_TingYu_68","10_ChiLun_35","10_ChiLun_73","09_MoChao_87","11_ShuangPai_68","11_ShuangPai_67"}.Contains(r.key)).ToArray();desk.routes=new HarborMotionDesk.Route[0];desk.mask=Arg("-reviewUnits");desk.Audit(Arg("-reviewDir"));Debug.Log("Harbor review start "+desk.rows.Length);
+  }else if(desk.auditState=="done"){
+   SessionState.SetBool(Flag,false);Debug.Log("Harbor review complete");EditorApplication.Exit(0);
+  }
+ }
+}

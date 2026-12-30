@@ -1,0 +1,50 @@
+using UnityEngine;
+using System;
+using UnityEditor;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using UFE3D;
+using FPLibrary;
+public static class HarborContact {
+ public static void Run(){
+  if(!Application.isBatchMode)throw new Exception();
+  string output=Path.GetFullPath("../ufe");Directory.CreateDirectory(output);
+  var records=GameConfig.GameTables.Models.Records;
+  UFE.config=new GlobalInfo{detect3D_Hits=false};
+  var result=new List<string>{"source,target,frame,side,gap,hidden,contact"};
+  var info=new List<string>();
+  var legacy=new Dictionary<string,HitBox[]>();
+  foreach(string name in new[]{"Robot_Kyle","Ethan","Ellen","Mecanim_Bot","Mike","Suzan"}){
+   var go=Resources.Load<GameObject>("_2DFighter/Characters/"+name);
+   var boxes=go.GetComponentInChildren<HitBoxesScript>(true).hitBoxes;
+   var bodies=boxes.Where(b=>b.collisionType==CollisionType.bodyCollider).ToArray();
+   foreach(var b in bodies)info.Add(name+" body "+b.bodyPart+" "+b._radius+" x "+(b.position?b.position.position.x:0));
+   legacy[name]=boxes.Where(b=>b.collisionType==CollisionType.throwCollider).ToArray();
+   info.Add(name+" throw "+legacy[name].Length);
+  }
+  foreach(var c in records.OfType<CustomHitBoxesInfo>()){
+   var frames=c.customHitBoxes.Where(x=>x.collisionType==CollisionType.throwCollider).SelectMany(x=>x.activeFrames.Select((y,i)=>y!=null&&y.active?i:-1)).Where(x=>x>=0).ToArray();
+   info.Add("map "+c.name+" "+c.totalFrames+" "+string.Join("/",frames));
+  }
+  var moves=records.OfType<MoveInfo>().Where(x=>x.hits!=null).SelectMany(x=>x.hits.Where(h=>h.hitConfirmType==HitConfirmType.Throw).Select(h=>(x,h))).ToArray();
+  foreach(var m in moves)info.Add(m.x.name+" "+m.x.moveName+" "+m.h.activeFramesBegin+"-"+m.h.activeFramesEnds+" tech="+m.h.techable+" "+m.h.techMove?.name+" confirm "+m.h.throwMove?.name+" boxes "+m.h.hurtBoxes.Length);
+  File.WriteAllLines(output+"/inventory.txt",info);
+  var fighters=new Dictionary<string,HitBox[]>(legacy);
+  foreach(var n in Enumerable.Range(6,6))fighters["N"+n]=new[]{new HitBox{shape=HitBoxShape.circle,collisionType=CollisionType.throwCollider,_radius=new double[]{.30,.20,.21,.24,.245,.20}[n-6]}};
+  void Check(string name,HurtBox[] grab,int frame){
+   foreach(var target in fighters)foreach(int side in new[]{1,-1})foreach(double gap in new[]{0,.2,.4,.6,1.5})foreach(bool hide in new[]{false,true}){
+    foreach(var h in grab)h.position=new FPVector(0,1,0);
+    foreach(var b in target.Value){b.mappedPosition=new FPVector(gap*side,1,0);b.hide=hide;}
+    var hit=CollisionManager.TestCollision(target.Value,grab,HitConfirmType.Throw,side<0,side>0);
+    result.Add($"{name},{target.Key},{frame},{side},{gap},{hide},{hit.Length>0}");
+   }
+  }
+  foreach(var m in moves)for(int i=m.h.activeFramesBegin;i<=m.h.activeFramesEnds;i++)Check(m.x.name,m.h.hurtBoxes,i);
+  var d=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(HarborMotionImport.scene).GetRootGameObjects().Select(x=>x.GetComponent<HarborMotionDesk>()).First(x=>x);
+  foreach(var r in d.rows.Where(x=>x.kind?.StartsWith("投")==true))
+   for(int i=r.at[0];i<r.at[0]+3;i++)Check(r.key,new[]{new HurtBox{shape=HitBoxShape.circle,_radius=.19}},i);
+  File.WriteAllLines(output+"/collision.csv",result);
+  Debug.Log("CONTACT "+result.Count);
+ }
+}
