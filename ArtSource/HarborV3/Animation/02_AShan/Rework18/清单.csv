@@ -1,0 +1,198 @@
+﻿id,key,name,total,start,page,stance,input,kind,body,at,first,recovery,block,condition,follow,landing,socket,loop,file,travelCm
+A01,02_AShan_A01,迟拳,20,1,35,A,站1,中36,迟半拍伸拳,[9],9,11,-1,,A02·A08中 11～14,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A01,0.0
+A02,02_AShan_A02,快点,11,24,35,A,站2,中64,后手抢点,[6],6,5,+7,,23·38中 8～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A02,0.0
+A03,02_AShan_A03,闪砸,34,38,35,A,站3,中100,腕背打肩,[12],12,22,-8,,45中 14～17,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A03,0.0
+A04,02_AShan_A04,点足,14,75,35,A,站4,低36,足尖点鞋,[5],5,9,+1,,A05中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A04,0.0
+A05,02_AShan_A05,试膝,22,92,35,A,站5,中64,碎步切胫,[8],8,14,-2,,35·39中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A05,0.0
+A06,02_AShan_A06,尾踢,36,117,35,A,站6,中100,后脚侧踹,[14],14,22,-8,,39中 16～19,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A06,0.0
+A07,02_AShan_A07,袖击,13,156,35,A,蹲1,中36,袖下突拳,[4],4,9,+1,,A08中 6～9,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A07,0.0
+A08,02_AShan_A08,抬腕,21,172,35,A,蹲2,中64,抬腕打腹,[7],7,14,-2,,38·45中 9～12,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A08,0.0
+A09,02_AShan_A09,撑起,33,196,35,A,蹲3,浮100,蹲撑掀掌,[11],11,22,-8,,45中 13～16,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A09,0.0
+A10,02_AShan_A10,碰靴,14,232,35,A,蹲4,低36,点靴即退,[5],5,9,+1,,A11中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A10,0.0
+A11,02_AShan_A11,钩步,22,249,35,A,蹲5,低64,勾足换距,[8],8,14,-2,,24·40中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A11,0.0
+A12,02_AShan_A12,贴扫,34,274,35,A,蹲6,扫100,侧身扫低,[12],12,22,-8,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A12,0.0
+A13,02_AShan_A13,空点,13,311,35,A,跳1,上36,飞指点肩,[4],4,9,落,,53中 6～9,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A13,0.0
+A14,02_AShan_A14,飞掌,22,327,35,A,跳2,上64,反掌落肩,[8],8,14,落,,54中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A14,0.0
+A15,02_AShan_A15,扣顶,32,352,35,A,跳3,上100,扣腕压头,[10],10,22,落,,55中 12～15,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A15,0.0
+A16,02_AShan_A16,弹膝,14,387,35,A,跳4,上36,抱膝蹭胸,[5],5,9,落,,56中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A16,0.0
+A17,02_AShan_A17,剪足,22,404,35,A,跳5,上64,双脚交剪,[8],8,14,落,,57中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A17,0.0
+A18,02_AShan_A18,落跟,34,429,35,A,跳6,上100,落跟斜压,[12],12,22,落,,58中 14～17,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_A18,0.0
+19,02_AShan_19,虚闪,18,466,35,*,前前,移,后足蹬地逼近,[3],3,15,—,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_19,64.0
+20,02_AShan_20,贴拳,21,487,35,*,后后,移,屈膝撤离投距,[3],3,18,—,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_20,-53.0
+21,02_AShan_21,穿云,29,511,35,*,合,投,手掌搭肩顺势推离,[5],5,24,—,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_21,0.0
+22,02_AShan_22,踩线,30,543,35,*,后合,投,贴臂绕到侧后,[6],6,24,—,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_22,0.0
+B01,02_AShan_B01,挑膝,15,576,36,B,站1,中40,晃肩点胸,[5],5,10,+0,,B02·B08中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B01,0.0
+B02,02_AShan_B02,直蹬,23,594,36,B,站2,中68,短拳入肋,[8],8,15,-3,,23·38中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B02,0.0
+B03,02_AShan_B03,擦拳,36,620,36,B,站3,中104,蹬步长拳,[13],13,23,-9,,45中 15～18,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B03,0.0
+B04,02_AShan_B04,钻肘,16,659,36,B,站4,低40,脚背擦足,[6],6,10,+0,,B05中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B04,0.0
+B05,02_AShan_B05,托天,25,678,36,B,站5,中68,斜向挑膝,[10],10,15,-3,,35·39中 12～15,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B05,0.0
+B06,02_AShan_B06,溜脚,37,706,36,B,站6,中104,后腿穿腰,[14],14,23,-9,,39中 16～19,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B06,0.0
+B07,02_AShan_B07,牵踝,15,746,36,B,蹲1,中40,贴地前拳,[5],5,10,+0,,B08中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B07,0.0
+B08,02_AShan_B08,掠地,23,764,36,B,蹲2,中68,钻肘打腹,[8],8,15,-3,,38·45中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B08,0.0
+B09,02_AShan_B09,飞刺,36,790,36,B,蹲3,浮104,双腕挑空,[13],13,23,-9,,45中 15～18,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B09,0.0
+B10,02_AShan_B10,闪肘,16,829,36,B,蹲4,低40,脚尖溜入,[6],6,10,+0,,B11中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B10,0.0
+B11,02_AShan_B11,双扣,24,848,36,B,蹲5,低68,绕脚牵胫,[9],9,15,-3,,24·40中 11～14,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B11,0.0
+B12,02_AShan_B12,蹭膝,36,875,36,B,蹲6,扫104,贴地扫倒,[13],13,23,-9,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B12,0.0
+B13,02_AShan_B13,连蹬,16,914,36,B,跳1,上40,手刀斜刺,[6],6,10,落,,53中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B13,0.0
+B14,02_AShan_B14,雷落,23,933,36,B,跳2,上68,俯冲闪肘,[8],8,15,落,,54中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B14,0.0
+B15,02_AShan_B15,掠行,34,959,36,B,跳3,上104,双腕合拍,[11],11,23,落,,55中 13～16,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B15,0.0
+B16,02_AShan_B16,滑退,16,996,36,B,跳4,上40,屈膝擦肩,[6],6,10,落,,56中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B16,0.0
+B17,02_AShan_B17,擒带,25,1015,36,B,跳5,上68,伸腿连身,[10],10,15,落,,57中 12～15,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B17,0.0
+B18,02_AShan_B18,反闪,35,1043,36,B,跳6,上104,踵部直落,[12],12,23,落,,58中 14～17,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B18,0.0
+23,02_AShan_23,追点,31,1081,37,*,前1,中87,滑步，前掌抢步,[11],11,20,-8,,38·45中 13～16,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_23,18.0
+24,02_AShan_24,推腕,23,1115,37,*,前2,中94,滑步，前肘推胸,[6],6,17,-5,,38·45中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_24,18.0
+25,02_AShan_25,掠肩,25,1141,37,*,前3,上66,滑步，跨步劈肩,[7],7,18,-6,,79中 9～12,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_25,18.0
+26,02_AShan_26,碎步,27,1169,37,*,前4,低73,滑步，垫步切胫,[8],8,19,-7,,40中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_26,18.0
+27,02_AShan_27,迎膝,29,1199,37,*,前5,浮80,滑步，抬膝挑腹,[9],9,20,-8,,45中 11～14,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_27,18.0
+28,02_AShan_28,跨踢,27,1231,37,*,前6,上87,滑步，越步压顶,[10],10,17,-5,,83中 12～15,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_28,18.0
+29,02_AShan_29,扯袖,29,1261,37,*,后1,中94,滑步，撤掌回点,[11],11,18,-6,,38中 13～16,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_29,18.0
+30,02_AShan_30,斜拍,25,1293,37,*,后2,中66,滑步，后仰截胸,[6],6,19,-7,,45中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_30,18.0
+31,02_AShan_31,护镜,27,1321,37,*,后3,浮73,滑步，抬肘截跳,[7],7,20,-8,,45中 9～12,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_31,18.0
+32,02_AShan_32,缩足,25,1351,37,*,后4,低80,滑步，撤步点踝,[8],8,17,-5,,40中 10～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_32,18.0
+33,02_AShan_33,挡膝,27,1379,37,*,后5,中87,滑步，提膝拦路,[9],9,18,-6,,38中 11～14,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_33,18.0
+34,02_AShan_34,回踹,29,1409,37,*,后6,倒94,滑步，旋踵推远,[10],10,19,-7,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_34,18.0
+35,02_AShan_35,慢光,30,1441,37,*,236/1,弹66,压低腕口放慢弹,[8],8,22,距,,—,,J_lamp_R → J_beam_R,False,Motion.fbx#02_AShan_35,0.0
+36,02_AShan_36,快光,20,1474,37,*,236/2,弹73,腕灯收束射快弹,[8],8,12,距,,—,,J_lamp_R → J_beam_R,False,Motion.fbx#02_AShan_36,0.0
+37,02_AShan_37,强光,30,1497,37,*,236/3,弹80,双掌扶腕射重弹,[8],8,22,距,,—,,J_lamp_R → J_beam_R,False,Motion.fbx#02_AShan_37,0.0
+38,02_AShan_38,贴线,26,1530,37,A,236/4,中87,低姿两步穿拳¹,[7],7,19,-7,,70·71·72·79·83中 9～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_38,32.0
+B38,02_AShan_B38,贴线·突闪,30,1559,37,B,236/4,中87,低姿两步穿拳¹ 多进0.28身,[7],7,23,-7,,70·71·72·79·83中 9～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_B38,80.72
+39,02_AShan_39,跨顶,37,1592,37,*,236/5,上94,跨步拍头顶,[13],13,24,-12,,88中 15～18,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_39,0.0
+40,02_AShan_40,掠靴,27,1632,37,*,236/6,扫66,手撑地绕腿,[10],10,17,-5,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_40,0.0
+41,02_AShan_41,隐步,24,1662,37,*,214/1,架,向外滑半步避拳,[4],4,20,—,,67·68·69见派生表,,J_lens_L/R,False,Motion.fbx#02_AShan_41,-26.0
+42,02_AShan_42,回身,25,1689,37,*,214/2,中80,回身肘点肩,[6],6,19,-7,,79中 8～11,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_42,0.0
+43,02_AShan_43,反拍,27,1717,37,*,214/3,上87,手背从额上翻下,[7],7,20,-8,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_43,0.0
+44,02_AShan_44,贴地,25,1747,37,*,214/4,低94,侧滑切胫骨,[8],8,17,-5,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_44,0.0
+45,02_AShan_45,截光,25,1775,38,*,623/1,浮66,反掌挑起下巴,[7],7,18,-6,,73·74·75·81·87中 9～13,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_45,0.0
+46,02_AShan_46,迎风,29,1803,38,*,623/2,浮73,双肘并拢挑空,[10],10,19,-7,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_46,0.0
+47,02_AShan_47,破空,31,1835,38,*,623/3,浮80,起跳拳打高点,[11],11,20,-8,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_47,0.0
+48,02_AShan_48,撩袖,23,1869,38,*,623/4,中87,抬腕切前肩,[6],6,17,-5,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_48,0.0
+49,02_AShan_49,擦肩,25,1895,38,*,623/5,中94,侧肩快速挤胸,[7],7,18,-6,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_49,0.0
+50,02_AShan_50,折返,27,1923,38,*,623/6,倒66,折返后脚跟压腹,[8],8,19,-7,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_50,-15.0
+51,02_AShan_51,抓带,37,1953,38,*,214/5,投,贴腰滑行两步,[8],8,29,—,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_51,0.0
+52,02_AShan_52,闪转,39,1993,38,*,214/6,投,跨过外脚翻肩,[10],10,29,—,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_52,0.0
+53,02_AShan_53,点射,26,2035,38,*,空前1,上87,滑步，空掌向前,[11],11,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_53,18.0
+54,02_AShan_54,斜刺,21,2064,38,*,空前2,上94,滑步，俯身穿拳,[6],6,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_54,18.0
+55,02_AShan_55,双拍,22,2088,38,*,空前3,上66,滑步，双手劈顶,[7],7,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_55,18.0
+56,02_AShan_56,踢云,23,2113,38,*,空前4,上73,滑步，空膝侧撞,[8],8,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_56,18.0
+57,02_AShan_57,切风,24,2139,38,*,空前5,上80,滑步，拧髋横踢,[9],9,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_57,18.0
+58,02_AShan_58,折光,25,2166,38,*,空前6,上87,滑步，踵部下压,[10],10,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_58,18.0
+59,02_AShan_59,扣镜,17,2194,38,*,22/1,势,换支撑脚入突闪,[8],8,9,—,,—,,J_lens_L/R,False,Motion.fbx#02_AShan_59,0.0
+60,02_AShan_60,抬镜,17,2214,38,*,22/2,势,收手回游闪,[8],8,9,—,,—,,J_lens_L/R,False,Motion.fbx#02_AShan_60,0.0
+61,02_AShan_61,脉冲,33,2234,38,*,22/3,弹73,单膝跪地发短弹,[11],11,22,距,,—,,J_lamp_R → J_beam_R,False,Motion.fbx#02_AShan_61,0.0
+62,02_AShan_62,闪袭,28,2270,38,*,22/4,中80,俯冲伸拳抢位,[9],9,19,-7,消耗一格，F3～8 冲刺，F9 停在半身外,76·77·78·83中 11～15,,J_lens_L/R,False,Motion.fbx#02_AShan_62,69.0
+63,02_AShan_63,铲步,29,2301,38,*,22/5,低87,脚尖铲向脚背,[9],9,20,-8,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_63,42.0
+64,02_AShan_64,破障,27,2333,38,*,22/6,倒94,双腕并拢撞胸,[10],10,17,-5,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_64,0.0
+65,02_AShan_65,反光,26,2363,38,*,空后1,上66,滑步，翻肘护背,[11],11,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_65,18.0
+66,02_AShan_66,回旋,21,2392,38,*,空后2,上73,滑步，回身收膝,[6],6,15,落,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_66,18.0
+67,02_AShan_67,压线,19,2416,39,*,接1,中68,短拳续压,[5],5,14,-2,41 隐步 成功后 4 步,79中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_67,0.0
+68,02_AShan_68,断步,25,2438,39,*,接4,低78,矮身切踝,[7],7,18,-6,41 隐步 成功后 4 步,83中 9～12,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_68,0.0
+69,02_AShan_69,回闪,35,2466,39,*,接6,移,后滑半身脱离,[10],10,25,—,41 隐步 成功后 4 步,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_69,-71.0
+70,02_AShan_70,追袖,19,2504,39,*,接1,中68,贴肘留人,[5],5,14,-2,38 贴线 末击中 F9～13,83中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_70,0.0
+71,02_AShan_71,钩踝,25,2526,39,*,接4,低78,伸腿打低,[7],7,18,-6,38 贴线 末击中 F9～13,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_71,0.0
+72,02_AShan_72,突停,35,2554,39,*,接6,倒111,抬手砸落,[10],10,25,-11,38 贴线 末击中 F9～13,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_72,0.0
+73,02_AShan_73,挑光,19,2592,39,*,接1,浮68,上挑续浮,[5],5,14,-2,45 截光 末击中 F9～13,87中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_73,0.0
+74,02_AShan_74,飞膝,25,2614,39,*,接4,中78,飞膝追身,[7],7,18,-6,45 截光 末击中 F9～13,85中 9～12,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_74,0.0
+75,02_AShan_75,急坠,35,2642,39,*,接6,倒111,下压落地,[10],10,25,-11,45 截光 末击中 F9～13,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_75,0.0
+76,02_AShan_76,二闪,19,2680,39,*,接1,中68,贴身推远,[5],5,14,-2,62 闪袭 末击中 F11～15,79中 7～10,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_76,0.0
+77,02_AShan_77,绕脚,25,2702,39,*,接4,低78,蹭足破站,[7],7,18,-6,62 闪袭 末击中 F11～15,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_77,0.0
+78,02_AShan_78,撞肩,35,2730,39,*,接6,倒111,冲肩收尾,[10],10,25,-11,62 闪袭 末击中 F11～15,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_78,0.0
+79,02_AShan_79,闪穿,31,2768,39,*,236合,中122,肩拳两次抢进,"[7, 11]",7,20,-6,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_79,0.0
+80,02_AShan_80,光轨,33,2802,39,*,214合,扫128,滑地双踢,"[9, 13]",9,20,-6,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_80,0.0
+81,02_AShan_81,流星,30,2838,39,*,623合,浮125,抬腕接斜肘,"[6, 10]",6,20,-6,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_81,0.0
+82,02_AShan_82,借影,25,2871,39,*,22合,中96,后闪回掌,[5],5,20,-6,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_82,-26.0
+83,02_AShan_83,电弧,48,2899,39,*,双前1,中195,折线打三拳,"[9, 15, 21]",9,27,-11,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_83,0.0
+84,02_AShan_84,暗线,49,2950,39,*,双后4,低200,贴地三次点足,"[10, 16, 22]",10,27,-11,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_84,0.0
+85,02_AShan_85,重光,56,3002,39,*,双前3,中208,连闪四次腕击,"[11, 17, 23, 29]",11,27,-11,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_85,0.0
+86,02_AShan_86,星落,51,3061,39,*,双后6,倒217,前后步轮踢,"[12, 18, 24]",12,27,-11,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_86,0.0
+87,02_AShan_87,一线昼,67,3115,39,*,双前合,倒319,碎步贴近,"[8, 14, 20, 26, 32]",8,35,-19,,—,,J_lamp_R → J_beam_R,False,Motion.fbx#02_AShan_87,66.0
+88,02_AShan_88,极速折返,75,3185,39,*,双后合,倒344,落地回肘,"[10, 16, 22, 28, 34, 40]",10,35,-19,,—,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_88,53.0
+C21,02_AShan_C21,搭肩急停,33,3263,34,*,21 穿云 距离0.85,确认,手掌搭肩顺势推离,[15],15,18,,,,前 1.2,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_C21,0.0
+E21,02_AShan_E21,抬腕推开18 帧,18,3299,34,*,21 穿云,拆投,抬腕推开18 帧,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_E21,0.0
+C22,02_AShan_C22,牵腕折返,38,3320,34,*,22 踩线 距离0.80,确认,贴臂绕到侧后,[19],19,19,,,,换 1.1,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_C22,24.0
+E22,02_AShan_E22,反拉手肘20 帧,20,3361,34,*,22 踩线,拆投,反拉手肘20 帧,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_E22,0.0
+C51,02_AShan_C51,扣腰滑行,43,3384,34,*,51 抓带 距离1.05,确认,贴腰滑行两步,[23],23,20,,,,前 1.6,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_C51,41.0
+E51,02_AShan_E51,肘尖压腕22 帧,22,3430,34,*,51 抓带,拆投,肘尖压腕22 帧,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_E51,0.0
+C52,02_AShan_C52,穿步回抛,48,3455,34,*,52 闪转 距离0.95,确认,跨过外脚翻肩,[27],27,21,,,,换 1.4,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_C52,32.0
+E52,02_AShan_E52,后脚蹬髋脱开24 帧,24,3506,34,*,52 闪转,拆投,后脚蹬髋脱开24 帧,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_E52,0.0
+AS00,02_AShan_AS00,待机,132,3533,44,A,,,守住中线,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_AS00,0.0
+AS01,02_AShan_AS01,呼吸,136,3668,44,A,,,肩沉肋扩,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_AS01,0.0
+AS02,02_AShan_AS02,前进,48,3807,44,A,,,前脚领步,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_AS02,39.0
+AS03,02_AShan_AS03,后退,48,3858,44,A,,,后脚先撤,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_AS03,-39.0
+AS04,02_AShan_AS04,下蹲,32,3909,44,A,,,双肘守腹,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS04,0.0
+AS05,02_AShan_AS05,起跳,3,3944,44,A,,,压踝蹬直,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS05,0.0
+AS06,02_AShan_AS06,落地,5,3950,44,A,,,前掌先着,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS06,0.0
+AS07,02_AShan_AS07,垂直跳,60,3958,44,A,,,双膝微收,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS07,0.0
+AS08,02_AShan_AS08,前跳,58,4021,44,A,,,后足推地,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS08,69.0
+AS09,02_AShan_AS09,后跳,56,4082,44,A,,,双臂护面,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS09,-62.0
+AS10,02_AShan_AS10,下落,50,4141,44,A,,,膝盖朝前,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS10,0.0
+AS11,02_AShan_AS11,前落,50,4194,44,A,,,前足找地,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AS11,33.0
+AX0,02_AShan_AX0,跑步,30,4247,扩展,A,,,跑步,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_AX0,68.0
+AX1,02_AShan_AX1,转身,20,4280,扩展,A,,,转身,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AX1,0.0
+AX2,02_AShan_AX2,侧闪,24,4303,扩展,A,,,侧闪,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_AX2,0.0
+BS00,02_AShan_BS00,待机,132,4330,44,B,,,后脚蓄劲,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_BS00,0.0
+BS01,02_AShan_BS01,呼吸,136,4465,44,B,,,呼气压髋,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_BS01,0.0
+BS02,02_AShan_BS02,前进,48,4604,44,B,,,后脚推跨,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_BS02,39.0
+BS03,02_AShan_BS03,后退,48,4655,44,B,,,前脚蹬离,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_BS03,-39.0
+BS04,02_AShan_BS04,下蹲,32,4706,44,B,,,后膝压低,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS04,0.0
+BS05,02_AShan_BS05,起跳,3,4741,44,B,,,后胯先起,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS05,0.0
+BS06,02_AShan_BS06,落地,5,4747,44,B,,,后膝吸震,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS06,0.0
+BS07,02_AShan_BS07,垂直跳,60,4755,44,B,,,上臂护头,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS07,0.0
+BS08,02_AShan_BS08,前跳,58,4818,44,B,,,前肩领身,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS08,69.0
+BS09,02_AShan_BS09,后跳,56,4879,44,B,,,侧腰回摆,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS09,-62.0
+BS10,02_AShan_BS10,下落,50,4938,44,B,,,髋向后坐,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS10,0.0
+BS11,02_AShan_BS11,前落,50,4991,44,B,,,跨步制动,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BS11,33.0
+BX0,02_AShan_BX0,跑步,30,5044,扩展,B,,,跑步,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_BX0,68.0
+BX1,02_AShan_BX1,转身,20,5077,扩展,B,,,转身,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BX1,0.0
+BX2,02_AShan_BX2,侧闪,24,5100,扩展,B,,,侧闪,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_BX2,0.0
+S00,02_AShan_S00,站防,72,5127,44,*,,,前臂承力，挡住后先回原架。,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_S00,0.0
+S01,02_AShan_S01,蹲防,72,5202,44,*,,,前臂承力，挡住后先回原架。,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_S01,0.0
+S02,02_AShan_S02,站挡,18,5277,44,*,,,前臂承力，挡住后先回原架。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S02,0.0
+S03,02_AShan_S03,蹲挡,20,5298,44,*,,,前臂承力，挡住后先回原架。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S03,0.0
+S04,02_AShan_S04,头轻,19,5321,44,*,,,帽檐滞后，双手先护镜,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S04,0.0
+S05,02_AShan_S05,头重,31,5343,44,*,,,帽檐滞后，双手先护镜,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S05,0.0
+S06,02_AShan_S06,胸轻,21,5377,44,*,,,帽檐滞后，双手先护镜,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S06,0.0
+S07,02_AShan_S07,胸重,35,5401,44,*,,,帽檐滞后，双手先护镜,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S07,0.0
+S08,02_AShan_S08,腹轻,22,5439,44,*,,,腹击折腰，腿伤先卸前脚。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S08,0.0
+S09,02_AShan_S09,腹重,37,5464,44,*,,,腹击折腰，腿伤先卸前脚。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S09,0.0
+S10,02_AShan_S10,腿伤,26,5504,44,*,,,腹击折腰，腿伤先卸前脚。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S10,0.0
+S11,02_AShan_S11,蹲伤,27,5533,44,*,,,腹击折腰，腿伤先卸前脚。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S11,0.0
+S12,02_AShan_S12,浮空,48,5563,44,*,,,重心先走，手脚跟随翻转。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S12,-58.0
+S13,02_AShan_S13,后飞,44,5614,44,*,,,重心先走，手脚跟随翻转。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S13,-58.0
+S14,02_AShan_S14,翻转,50,5661,44,*,,,重心先走，手脚跟随翻转。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S14,-58.0
+S15,02_AShan_S15,弹地,38,5714,44,*,,,重心先走，手脚跟随翻转。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S15,-58.0
+S16,02_AShan_S16,弹墙,40,5755,44,*,,,墙面接触只弹一次，避开头部。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S16,-0.0
+S17,02_AShan_S17,空中受击,30,5798,44,*,,,墙面接触只弹一次，避开头部。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S17,-58.0
+S18,02_AShan_S18,仰倒,55,5831,44,*,,,墙面接触只弹一次，避开头部。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S18,0.0
+S19,02_AShan_S19,俯倒,57,5889,44,*,,,墙面接触只弹一次，避开头部。,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S19,0.0
+S20,02_AShan_S20,仰卧,80,5949,44,*,,,先卷肩再侧翻，帽顶不作承重点,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_S20,0.0
+S21,02_AShan_S21,俯卧,80,6032,44,*,,,先卷肩再侧翻，帽顶不作承重点,[],0,0,,,,,J_pouch / J_zip_L/R,True,Motion.fbx#02_AShan_S21,0.0
+S22,02_AShan_S22,仰起,72,6115,44,*,,,先卷肩再侧翻，帽顶不作承重点,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S22,0.0
+S23,02_AShan_S23,俯起,75,6190,44,*,,,先卷肩再侧翻，帽顶不作承重点,[],0,0,,,,,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_S23,0.0
+V02C21,02_AShan_V02C21,受投·搭肩急停,33,6268,34,*,,受投,手掌搭肩顺势推离,[15],15,18,,,,前 1.2,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V02C21,-32.0
+V02C22,02_AShan_V02C22,受投·牵腕折返,38,6304,34,*,,受投,贴臂绕到侧后,[19],19,19,,,,换 1.1,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V02C22,-32.0
+V02C51,02_AShan_V02C51,受投·扣腰滑行,43,6345,34,*,,受投,贴腰滑行两步,[23],23,20,,,,前 1.6,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V02C51,-32.0
+V02C52,02_AShan_V02C52,受投·穿步回抛,48,6391,34,*,,受投,跨过外脚翻肩,[27],27,21,,,,换 1.4,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V02C52,-32.0
+V06C21,02_AShan_V06C21,受投·抵舷,43,6442,V3,*,,受投,06_LanShan,[17],17,26,,,,前方一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V06C21,-40.0
+V06C22,02_AShan_V06C22,受投·出港,46,6488,V3,*,,受投,06_LanShan,[21],21,25,,,,换边一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V06C22,-40.0
+V06C51,02_AShan_V06C51,受投·落锚,55,6537,V3,*,,受投,06_LanShan,[26],26,29,,,,原侧半身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V06C51,-40.0
+V06C52,02_AShan_V06C52,受投·归坞,61,6595,V3,*,,受投,06_LanShan,[29],29,32,,,,换边两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V06C52,-40.0
+V07C21,02_AShan_V07C21,受投·顺风,40,6659,V3,*,,受投,07_TingYu,[16],16,24,,,,原侧一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V07C21,-42.0
+V07C22,02_AShan_V07C22,受投·灯背,43,6702,V3,*,,受投,07_TingYu,[19],19,24,,,,换边一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V07C22,-42.0
+V07C51,02_AShan_V07C51,受投·折篷,48,6748,V3,*,,受投,07_TingYu,[22],22,26,,,,原侧半身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V07C51,-42.0
+V07C52,02_AShan_V07C52,受投·廊雨,52,6799,V3,*,,受投,07_TingYu,[24],24,28,,,,换边两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V07C52,-42.0
+V08C21,02_AShan_V08C21,受投·抛索,38,6854,V3,*,,受投,08_ZhuOu,[15],15,23,,,,原侧两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V08C21,-44.0
+V08C22,02_AShan_V08C22,受投·离船,41,6895,V3,*,,受投,08_ZhuOu,[18],18,23,,,,换边一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V08C22,-44.0
+V08C51,02_AShan_V08C51,受投·上岸,46,6939,V3,*,,受投,08_ZhuOu,[20],20,26,,,,原侧半身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V08C51,-44.0
+V08C52,02_AShan_V08C52,受投·送风,53,6988,V3,*,,受投,08_ZhuOu,[25],25,28,,,,换边两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V08C52,-44.0
+V09C21,02_AShan_V09C21,受投·平摊,41,7044,V3,*,,受投,09_MoChao,[18],18,23,,,,原侧一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V09C21,-46.0
+V09C22,02_AShan_V09C22,受投·反拓,44,7088,V3,*,,受投,09_MoChao,[20],20,24,,,,换边一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V09C22,-46.0
+V09C51,02_AShan_V09C51,受投·归标,48,7135,V3,*,,受投,09_MoChao,[22],22,26,,,,标侧两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V09C51,-46.0
+V09C52,02_AShan_V09C52,受投·压印,54,7186,V3,*,,受投,09_MoChao,[26],26,28,,,,原侧半身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V09C52,-46.0
+V10C21,02_AShan_V10C21,受投·紧固,39,7243,V3,*,,受投,10_ChiLun,[16],16,23,,,,原侧一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V10C21,-48.0
+V10C22,02_AShan_V10C22,受投·换向,42,7285,V3,*,,受投,10_ChiLun,[18],18,24,,,,换边一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V10C22,-48.0
+V10C51,02_AShan_V10C51,受投·卸载,48,7330,V3,*,,受投,10_ChiLun,[22],22,26,,,,原侧半身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V10C51,-48.0
+V10C52,02_AShan_V10C52,受投·冲出,52,7381,V3,*,,受投,10_ChiLun,[26],26,26,,,,换边两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V10C52,-48.0
+V11C21,02_AShan_V11C21,受投·错步,39,7436,V3,*,,受投,11_ShuangPai,[16],16,23,,,,原侧一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V11C21,-50.0
+V11C22,02_AShan_V11C22,受投·反敲,42,7478,V3,*,,受投,11_ShuangPai,[18],18,24,,,,换边一身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V11C22,-50.0
+V11C51,02_AShan_V11C51,受投·入水,48,7523,V3,*,,受投,11_ShuangPai,[22],22,26,,,,原侧半身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V11C51,-50.0
+V11C52,02_AShan_V11C52,受投·换舟,51,7574,V3,*,,受投,11_ShuangPai,[25],25,26,,,,换边两身,J_pouch / J_zip_L/R,False,Motion.fbx#02_AShan_V11C52,-50.0

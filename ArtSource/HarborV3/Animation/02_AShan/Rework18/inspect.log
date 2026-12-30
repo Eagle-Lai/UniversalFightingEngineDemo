@@ -1,0 +1,7 @@
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework18/Before/02_AShan.ma line 105057: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.061 �롣
+probe True True
+probe arm_L (array([4]), array([840], dtype=int64)) [ 0  1 25 24  1  2 26 25] [220 221 245 244 221 222 246 245] 900 7.48810330719607e-06
+probe arm_R (array([4]), array([840], dtype=int64)) [ 0  1 25 24  1  2 26 25] [220 221 245 244 221 222 246 245] 900 7.48810330719607e-06
+probe trousers_L (array([3, 4]), array([  16, 1348], dtype=int64)) [ 0  1 29 28  1  2 30 29] [220 221 249 248 221 222 250 249] 1498 3.685248884721659e-06
+probe trousers_R (array([3, 4]), array([  16, 1348], dtype=int64)) [ 0  1 29 28  1  2 30 29] [220 221 249 248 221 222 250 249] 1498 3.7702088064861528e-06

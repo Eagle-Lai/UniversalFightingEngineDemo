@@ -1,0 +1,37 @@
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework18/02_AShan.ma line 106752: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.058 �롣
+RESULT 02_AShan 7.48810330719607e-06
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework18/Before/Rig.ma line 151147: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.26 �롣
+INPUT arm_L 1104
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+INPUT arm_R 1104
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+INPUT trousers_L 1668
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+INPUT trousers_R 1668
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework18/Rig.ma line 154558: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.23 �롣
+WEIGHT Rig arm_L 3.3881317890172014e-21
+WEIGHT Rig arm_R 6.776263578034403e-21
+WEIGHT Rig trousers_L 0.0
+WEIGHT Rig trousers_R 0.0
+RESULT Rig 7.48810330719607e-06
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework18/Before/Motion.ma line 508162: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.6 �롣
+INPUT arm_L 1104
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+INPUT arm_R 1104
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+INPUT trousers_L 1668
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+INPUT trousers_R 1668
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework18/Motion.ma line 511573: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.62 �롣
+WEIGHT Motion arm_L 3.3881317890172014e-21
+WEIGHT Motion arm_R 6.776263578034403e-21
+WEIGHT Motion trousers_L 0.0
+WEIGHT Motion trousers_R 0.0
+RESULT Motion 1.4047970381625419e-05
