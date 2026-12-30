@@ -26,8 +26,9 @@ public sealed partial class MobileHome
         new[]{"","轻拳","中拳","重拳","轻腿","中腿","重腿",null},
         new[]{"","攻击一","攻击二",null,null,null,null,null},
         new[]{"","攻击一","攻击二","攻击三","援助",null,null,"1+2"},
-        new[]{"","攻击一","攻击二","攻击三","援助","蹲","跳","1+2"}};
-    static string[] Buttons(int m,int i)=>Keys[m==3?2:i==1?(m==1?6:5):i==2?4:i==0?(m==0?0:1):3];
+        new[]{"","攻击一","攻击二","攻击三","援助","蹲","跳","1+2"},
+        new[]{"","轻拳","中拳","重拳","轻腿","中腿","重腿","1+2"}};
+    static string[] Buttons(int m,int i)=>Keys[m==0&&(i==2||i>=6)?7:m==3?2:i==1?(m==1?6:5):i==2?4:i==0?(m==0?0:1):3];
     bool comboKey=true;
     MoveInfo[] stance;
     string Label(int i)=>i==7 && P1==1 && !comboKey?null:Buttons(mode,P1)[i];

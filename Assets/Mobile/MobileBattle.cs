@@ -154,9 +154,24 @@ public sealed partial class MobileHome
             }
         }
     }
+#if UNITY_EDITOR
+    // Opt-in local keyboard partner for repeatable practicing of techs and counters.
+    public static bool keyboardPartner22;
+#endif
     void Partner(out Vector2 axes,out int mask)
     {
         axes=default; mask=0;
+#if UNITY_EDITOR
+        if(keyboardPartner22 && page==Page.Practice && mode==0)
+        {
+            if(Input.GetKey(KeyCode.I))axes.y=1;
+            if(Input.GetKey(KeyCode.K))axes.y=-1;
+            if(Input.GetKey(KeyCode.L))mask=8;
+            if(Input.GetKey(KeyCode.O))mask=3;
+            if(Input.GetKey(KeyCode.P))axes.x=foe.mirror;
+            if(axes!=default || mask!=0)return;
+        }
+#endif
         if(page==Page.Practice && guarding)
         {
             if(mode==3)mask=4;

@@ -29,6 +29,7 @@ public sealed partial class MobileHome
         }
 
         int dx=Pressed(1)-Pressed(0),dy=Pressed(3)-Pressed(2);
+        if(page==Page.Roster && mode==0 && (Input.GetKeyDown(KeyCode.PageUp)||Input.GetKeyDown(KeyCode.PageDown))){SwitchRosterPage();return;}
         if(dx==0 && dy==0 && !enter)return;
         painted=-1;
         switch(page)
@@ -45,9 +46,10 @@ public sealed partial class MobileHome
             case Page.Roster:
                 var pool=Pools[mode];
                 int i=Array.IndexOf(pool,locked?P2:P1);
-                int columns=Math.Min(3,pool.Length),rows=pool.Length/columns;
+                int size=Math.Min(6,pool.Length),columns=Math.Min(3,size),rows=(size+columns-1)/columns;
+                i%=size;
                 int col=(i%columns+dx+columns)%columns,row=(i/columns+dy+rows)%rows;
-                int fighter=pool[row*columns+col];
+                int fighter=pool[6*RosterPage+Math.Min(size-1,row*columns+col)];
                 if(locked)P2=fighter;else P1=fighter;
                 if(enter)ConfirmRoster();
                 break;

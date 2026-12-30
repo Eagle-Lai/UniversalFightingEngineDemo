@@ -68,9 +68,12 @@ public sealed partial class MobileHome
         }
         alpha=normal;
     }
+    // Tall screens have equal space above and below the 1280 x 720 design area.
+    float HudTop => -bottom;
     void Hud()
     {
-        Art("hud");
+        float top=HudTop;
+        Art("hud",0,top);
         for(int i=0;i<2;i++)
         {
             var cs=i==0?me:foe; int id=i==0?P1:P2;
@@ -78,18 +81,18 @@ public sealed partial class MobileHome
             uint co=i==0?C:R;
             float f=Mathf.Clamp01((float)(cs.lifeInfo.currentValue/cs.lifeInfo.maxValue));
             if(Playing)tail[i]=Mathf.MoveTowards(Mathf.Max(f,tail[i]),f,Time.deltaTime*.19f);
-            Box(x+42*dir,62,458*dir,39,K,1,-12*dir);
-            Box(x+62*dir,66,431*dir,27,0x493948,1,-10*dir);
-            Box(x+62*dir,66,431*tail[i]*dir,27,P,1,-10*dir);
-            if(f>0)Art("hp"+i,x+62*(1-f)*dir,0,f*dir,1);
-            Box(x,36,80*dir,80,Dye[id],1,8*dir);
-            Face(id,x,36,80*dir,8*dir);
-            Art("bars"+i,x,0,dir,1);
+            Box(x+42*dir,top+62,458*dir,39,K,1,-12*dir);
+            Box(x+62*dir,top+66,431*dir,27,0x493948,1,-10*dir);
+            Box(x+62*dir,top+66,431*tail[i]*dir,27,P,1,-10*dir);
+            if(f>0)Art("hp"+i,x+62*(1-f)*dir,top,f*dir,1);
+            Box(x,top+36,80*dir,80,Dye[id],1,8*dir);
+            Face(id,x,top+36,80*dir,8*dir);
+            Art("bars"+i,x,top,dir,1);
             int bar=0;
             foreach(var g in cs.gaugeInfos)
             {
                 if(!g.visible || g.maxValue<=0)continue;
-                int yy=103+14*bar;
+                float yy=top+103+14*bar;
                 float fill=Mathf.Clamp01((float)(g.currentValue/g.maxValue));
                 Box(x+83*dir,yy,238*dir,10,K,1,-3*dir);
                 if(fill>0)Box(x+83*dir,yy,238*dir*fill,10,bar==0?Y:co,1,-3*dir);
@@ -100,26 +103,27 @@ public sealed partial class MobileHome
                 for(int j=0;j<2;j++)
                 {
                     float cx=x+(459+j*27)*dir;
-                    Blit(tiles["white"],cx-8,103,16,16,P,1,0,.7854f,cx,111);
-                    Blit(tiles["white"],cx-6,105,12,12,cs.roundsWon>j?Y:K,1,0,.7854f,cx,111);
+                    Blit(tiles["white"],cx-8,top+103,16,16,P,1,0,.7854f,cx,top+111);
+                    Blit(tiles["white"],cx-6,top+105,12,12,cs.roundsWon>j?Y:K,1,0,.7854f,cx,top+111);
                 }
-            Chip(i==0?"P1":practice||lesson?"木桩":"CPU",i==0?149:1084,45,i==0?43:60,co,25);
-            En(HarborRoster.Names[id],i==0?204:1073,44,24,P,i,319);
+            Chip(i==0?"P1":practice||lesson?"木桩":"CPU",i==0?149:1084,top+45,i==0?43:60,co,25);
+            En(HarborRoster.Names[id],i==0?204:1073,top+44,24,P,i,319);
+            if(cs.harbor)TextAt((cs.MoveSet.currentCombatStance==CombatStances.Stance1?"A  ":"B  ")+cs.harbor.Summary,i==0?405:875,top+44,18,Y);
             if(mode!=0) Marker(cs,i);
         }
-        if(practice || lesson)Heavy(lesson?"教学":"练习",640,73,32,Y);
+        if(practice || lesson)Heavy(lesson?"教学":"练习",640,top+73,32,Y);
         else
         {
-            En(Mathf.CeilToInt((float)UFE.timer).ToString(),640,69,61,P,.5f,126);
-            Chip("第 "+round+" 回合",583,113,114,Y,28);
+            En(Mathf.CeilToInt((float)UFE.timer).ToString(),640,top+69,61,P,.5f,126);
+            Chip("第 "+round+" 回合",583,top+113,114,Y,28);
         }
         if(!lesson)
         {
-            Art("stop",600,136);
+            Art("stop",600,top+136);
 #if UNITY_EDITOR
-            if(Live)Keycap("ESC",679,186,.9f,false);
+            if(Live)Keycap("ESC",679,top+186,.9f,false);
 #endif
-            if(Live)Hot(640-Mathf.Max(72,minTouch)/2,169-Mathf.Max(60,minTouch)/2,
+            if(Live)Hot(640-Mathf.Max(72,minTouch)/2,top+169-Mathf.Max(60,minTouch)/2,
                 Mathf.Max(72,minTouch),Mathf.Max(60,minTouch),Pause);
         }
         if(page==Page.Lesson) LessonPanel();
@@ -151,8 +155,10 @@ public sealed partial class MobileHome
         float width=Mathf.Clamp((head.y-foot.y)/unit*.32f,42,142);
         Art("foot"+n,x,y,width/96);
         float hx=Mathf.Clamp((head.x-start.x)/unit,89-extra,1191+extra);
-        float hy=Mathf.Clamp((start.y-head.y)/unit-18,155,632+bottom);
-        if(Mathf.Abs(hx-640)<80)hy=Mathf.Max(hy,220);
+        float hy=Mathf.Clamp((start.y-head.y)/unit-18,HudTop+155,632+bottom);
+        if(Mathf.Abs(hx-640)<(page==Page.Practice?246:80))hy=Mathf.Max(hy,HudTop+220);
+        if(practice && !lesson && history && Mathf.Abs(hx-HistoryX)<232)
+            hy=Mathf.Min(hy,HistoryY-72);
         Art("flag"+n,hx,hy);
     }
     void LessonPanel()
@@ -169,15 +175,18 @@ public sealed partial class MobileHome
         Heavy(title,76,235,41,P,330,0);TextAt(body,79,296,22,P,0,321);
         TextAt(step<2?"对手不会主动攻击":nextStrike-UFE.currentFrame<40?"注意来拳！":"即将出拳，准备防御",562,544,20,Y,.5f,296);
     }
+    float HistoryX => deck.swapped?732:542;
+    float HistoryY => 606+bottom;
     void TrainingPanel()
     {
         if(page==Page.Practice)
         {
-            Button(59,154,179,52,"重置位置",()=>StartRequest(true),0,"refresh");
-            Button(252,154,175,52,"木桩设置",OpenDummy,0,"gear");
+            bool wide=mode==0 && ((me && me.harbor) || (foe && foe.harbor));
+            Button(wide?145:440,HudTop+133,134,48,"重置位置",()=>StartRequest(true));
+            Button(wide?1001:706,HudTop+133,134,48,"木桩设置",OpenDummy);
         }
         if(!history)return;
-        float x=deck.swapped?732:542,y=606+bottom;
+        float x=HistoryX,y=HistoryY;
         Art("tips",x-193,y-38,1,1.15f);
         if(log.Count>0)
         {
@@ -194,7 +203,7 @@ public sealed partial class MobileHome
         if(!ending && UFE.MatchManager.matchState==MatchState.RoundEnd)return;
         if(lesson || practice)
         {
-            Art("hud"); Heavy(lesson?"教学":"练习",640,73,32,Y);
+            Art("hud",0,HudTop); Heavy(lesson?"教学":"练习",640,HudTop+73,32,Y);
             DrawDeck(deck);
             return;
         }

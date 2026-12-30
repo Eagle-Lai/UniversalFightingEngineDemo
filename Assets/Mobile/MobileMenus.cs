@@ -78,7 +78,7 @@ public sealed partial class MobileHome
         else
         {
             Chip("02",631,289,42,Y); Heavy("木桩陪练",683,289,23,P,350,0);
-            TextAt("训练室     /     不限时间     /     可随时重置",635,358,22,P,0);
+            TextAt(StageLabel+"     /     不限时间     /     可随时重置",635,358,22,P,0);
             Box(630,430,582,1,P,.26f);
         }
         TextAt(mode>=2?HarborRoster.Names[0]+"    镜像对战":"下一步选择双方角色",638,523,22,M,0);
@@ -90,6 +90,13 @@ public sealed partial class MobileHome
         locked=false;
         if(mode<2)Go(Page.Roster); else StartRequest();
     }
+    int RosterPage => mode==0 && (locked?P2:P1)>=6 ? 1 : 0;
+    void SwitchRosterPage()
+    {
+        int target=Pools[0][6*(1-RosterPage)];
+        if(locked)P2=target;else P1=target;
+        painted=-1;
+    }
     void Roster()
     {
         Preview(P1); Preview(P2,true); Art("roster");BackButton();
@@ -97,9 +104,10 @@ public sealed partial class MobileHome
         En(HarborRoster.Names[P2],960,546,53,P,0,300);
         Heavy(locked?practice?"正在选择木桩角色":"正在选择电脑对手":"正在选择我方角色",640,138,25);
         var pool=Pools[mode];
-        for(int j=0;j<pool.Length;j++)
+        if(mode==0) Button(514,579,252,41,RosterPage==0?"新阵容  2/2":"原阵容  1/2",SwitchRosterPage,0);
+        for(int j=0;j<Math.Min(6,pool.Length);j++)
         {
-            int id=pool[j],x=429+j%3*145+(mode==1?72:0),y=186+j/3*168+(mode==1?84:0);
+            int id=pool[j+6*RosterPage],x=429+j%3*145+(mode==1?72:0),y=186+j/3*168+(mode==1?84:0);
             bool down=Hot(x,y,136,154,()=>{if(locked)P2=id;else P1=id;});
             PanelFace(id,x,y,126,154,9);
             Box(x,y+121,126,33,K,.91f,2);
@@ -112,7 +120,7 @@ public sealed partial class MobileHome
         TextAt(locked?"点击头像更换对手":"点击头像选择我方",640,547,20,M);
         if(locked)Button(54,607,241,62,"重选我方",Back,0,"refresh");
         Button(916,604,306,65,locked?practice?"开始练习":"开始对战":"确定我方",ConfirmRoster,1);
-        TextAt("训练室    /    "+Rules,639,634,20);
+        TextAt(StageLabel+"    /    "+Rules,639,634,20);
     }
     void ConfirmRoster()
     {
@@ -123,7 +131,7 @@ public sealed partial class MobileHome
         PanelFace(P1,0,0,575,720,88); PanelFace(P2,623,0,575,720,88,true); Art("divider");
         En(HarborRoster.Names[P1],53,534,81,P,0,500);
         En(HarborRoster.Names[P2],1219,534,81,P,1,500);
-        TextAt(Modes[mode]+"     /     训练室     /     "+Rules,59,616,21,P,0);
+        TextAt(Modes[mode]+"     /     "+StageLabel+"     /     "+Rules,59,616,21,P,0);
         TextAt("正在加载",1069,616,19,P,1); En(Mathf.RoundToInt(progress*100)+"%",1212,611,39,Y,1);
         Meter(61,651,1153,progress,Y);
     }

@@ -17,7 +17,7 @@ public sealed partial class MobileHome
     readonly List<int> groups=new();
     int group;
     float scroll,dragY;
-    static readonly string[] Categories={"常用","特殊技","投技"};
+    static readonly string[] Categories={"常用","特殊技","投技","空中","专属分支","能量"};
     static string MoveName(MoveInfo move)=>move.moveName switch {
         "Light Punch"=>"轻拳","Heavy Punch"=>"重拳","Medium Punch"=>"中拳","Standing Light Kick"=>"轻腿",
         "Heavy Kick"=>"重腿","Standing Medium Kick"=>"中腿","Throw Attempt"=>"抛投","Power Hit"=>"满能量强击",
@@ -78,6 +78,10 @@ public sealed partial class MobileHome
         if(states.Length>0 && states.All(x=>100*(float)me.normalizedDistance>x.proximityRangeEnds))parts.Add("距离过远");
         if(m.characterAssist.Length>0 && AssistReason() is string why)parts.Add(why);
         if(m.defaultInputs.chargeMove)parts.Add("按住 "+((float)m.defaultInputs._chargeTiming).ToString("0.##")+" 秒");
+        if((P1>=6||mode==0&&P1==2))
+            foreach(var pre in m.previousMoves)
+                foreach(var w in pre.frameLinks.Where(w=>w.linkableMoves.Any(t=>t.id==m.id)))
+                    parts.Add(w.activeFramesBegins+"-"+w.activeFramesEnds+"帧");
         return string.Join(" · ",parts);
     }
     void OpenMoves()
@@ -93,10 +97,15 @@ public sealed partial class MobileHome
                 int g=move.IsThrow(true)||move.IsThrow(false)?2:
                     cmd.buttonSequence.Length>0 || cmd.chargeMove || cmd.onReleaseExecution ||
                     move.selfConditions.meterRequirements.Length>0 || move.characterAssist.Length>0?1:0;
+                if((P1>=6||mode==0&&P1==2)){
+                    if(move.previousMoves.Length>0)g=4;
+                    else if(move.selfConditions.meterRequirements.Length>0)g=5;
+                    else if(move.selfConditions.possibleMoveStates.Any(st=>st.possibleState==PossibleStates.NeutralJump))g=3;
+                }
                 entries.Add(new Entry{move=move,command=cmd,group=g,name=MoveName(move),requirement=Conditions(move)});
             }
         }
-        for(int i=0;i<3;i++)if(entries.Exists(x=>x.group==i))groups.Add(i);
+        for(int i=0;i<Categories.Length;i++)if(entries.Exists(x=>x.group==i))groups.Add(i);
         SetGroup(groups.Count==0?0:groups[0]); Go(Page.Moves);
     }
     void SetGroup(int id)
@@ -140,9 +149,11 @@ public sealed partial class MobileHome
         PanelFace(P1,0,0,354,720,47); Art("moves");BackButton();
         Chip(Modes[mode],57,471,147,C,35); En(HarborRoster.Names[P1],54,531,52,P,0,247);
         Button(50,597,235,65,"返回暂停",Back,0,"back");
+        // Keep the six tabs clear of the live battle HUD behind the book.
+        if(mode==0 && (P1>=6||mode==0&&P1==2) && groups.Count>3) Box(402,42,840,67,0x222131);
         for(int i=0;i<groups.Count;i++)
         {
-            int id=groups[i];Tab(441+i*171,46,160,58,Categories[id],id==group,()=>SetGroup(id));
+            int id=groups[i];Tab(groups.Count>3?408+i*139:441+i*171,46,groups.Count>3?130:160,58,Categories[id],id==group,()=>SetGroup(id));
         }
         Hot(393,120,846,462,null,(p,begin)=>{if(!begin)Scroll(dragY-p.y);dragY=p.y;});
         int firstRow=Mathf.RoundToInt(scroll/88);

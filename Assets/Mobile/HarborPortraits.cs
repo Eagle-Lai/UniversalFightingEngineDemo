@@ -2,17 +2,17 @@ using UnityEngine;
 
 public sealed partial class MobileHome
 {
-    static readonly uint[] Dye = {0x2F938F,0xCC591D,0x7551AC,0xD12543,0x278369,0x5358BD};
+    static readonly uint[] Dye = {0x2F938F,0xCC591D,0x7551AC,0xD12543,0x278369,0x5358BD,0xB56A26,0x157E76,0xED743A,0x603D9B,0x2565B0,0xB5324F};
     static readonly int[] Posters = {3,1,0,0};
 
     void InitHarborArt()
     {
-        for(int i=0;i<6;i++)
+        for(int i=0;i<HarborRoster.Names.Length;i++)
             textures[200+i]=Resources.Load<Texture2D>("HarborFaces/"+i);
-        textures[206]=Resources.Load<Texture2D>("HarborFaces/Labels");
+        textures[220]=Resources.Load<Texture2D>("HarborFaces/Labels");
         const string glyphs="沉钟炉叔阿闪绯折琢牙桃汐雾港夜赛";
         for(int i=0;i<glyphs.Length;i++)
-            chinese[glyphs[i]]=new Tile {page=206,x=-4,y=-32,w=64,h=64,u=i*128,v=0,ww=128,hh=2048,advance=56};
+            chinese[glyphs[i]]=new Tile {page=220,x=-4,y=-32,w=64,h=64,u=i*128,v=0,ww=128,hh=2048,advance=56};
     }
     void Face(int id,float x,float y,float w,float skew=0)
     {

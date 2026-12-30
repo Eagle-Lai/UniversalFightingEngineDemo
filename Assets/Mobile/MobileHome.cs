@@ -23,8 +23,8 @@ public sealed partial class MobileHome : MonoBehaviour
     static readonly string[] ConfigIds = {
         "4120f6edaf1b99241ada749c9cad9205", "ac4cefb9aebe4804d95758e685976738",
         "a2ccf44f26f118f4393b4ea73b4ababa", "6658258e2d94bac4c843b490f9e1492b" };
-    static readonly string[] Names = { "Robot Kyle", "Ethan", "Ellen", "Mecanim Bot", "Mike", "Suzan" };
-    static readonly int[][] Pools = { new[]{0,3,2,4,5,1}, new[]{0,1}, new[]{0}, new[]{0} };
+    static readonly string[] Names = { "Robot Kyle", "Ethan", "Ellen", "Mecanim Bot", "Mike", "Suzan", "LanShan", "TingYu", "ZhuOu", "MoChao", "ChiLun", "ShuangPai" };
+    static readonly int[][] Pools = { new[]{0,3,2,4,5,1,6,7,8,9,10,11}, new[]{0,1}, new[]{0}, new[]{0} };
     readonly bool[] enabledModes = new bool[4];
     readonly int[] first = new int[4], second = {1,1,0,0};
     int mode, difficulty=1, guide, bootStep, generation, loadingGeneration;
@@ -32,6 +32,7 @@ public sealed partial class MobileHome : MonoBehaviour
     int P1 { get=>first[mode]; set=>first[mode]=value; }
     int P2 { get=>second[mode]; set=>second[mode]=value; }
     string NameOf(int index) => mode==3 ? "Robot Kyle Arena" : Names[index];
+    string StageLabel => mode==0 ? "训练室" : "格斗场";
     string Rules => practice ? "木桩陪练" : Levels[difficulty];
     string error, toast;
     float progress, lastProgress, entered, toastEnd;
@@ -115,8 +116,8 @@ public sealed partial class MobileHome : MonoBehaviour
                 var pool=Pools[i];
                 enabledModes[i]=Application.CanStreamedLevelBeLoaded(Scenes[i]) &&
                     g.stages.Length>0 && g.stages[0].prefab && pool.All(k=>g.characters.Any(f=>f!=null && f.characterName==(i==3?"Robot Kyle Arena":Names[k])));
-                int a=PlayerPrefs.GetInt(Prefix+"left"+i,0), b=PlayerPrefs.GetInt(Prefix+"right"+i,pool.Last());
-                first[i]=pool.Contains(a)?a:0; second[i]=pool.Contains(b)?b:pool.Last();
+                int a=PlayerPrefs.GetInt(Prefix+"left"+i,0), b=PlayerPrefs.GetInt(Prefix+"right"+i,i==0?1:pool.Last());
+                first[i]=pool.Contains(a)?a:0; second[i]=pool.Contains(b)?b:i==0?1:pool.Last();
             }
             catch(Exception ex) { Debug.LogWarning(ex.Message); }
         }
@@ -225,13 +226,21 @@ public sealed partial class MobileHome : MonoBehaviour
     internal void LoadFailed(Exception ex)
     {
         if(ex!=null) Debug.LogException(ex);
-        error=unavailable?"对手暂不可用":"未能载入训练室";
+        error=unavailable?"对手暂不可用":"未能载入"+StageLabel;
         generation++; requestQueued=false; ReleaseMatch(); Go(Page.Error);
     }
     internal void Configure(GlobalInfo g)
     {
         g.SelectedMatchType=MatchType.Singles;
         g.selectedStage=g.stages[0];
+        // Preserve the 16:9 horizontal view for side-on fights on narrower screens.
+        const float designAspect=16f/9f;
+        float aspect=(float)Screen.width/Mathf.Max(1,Screen.height);
+        if(mode==0 && aspect>0 && aspect<designAspect)
+        {
+            float horizontal=Camera.VerticalToHorizontalFieldOfView(g.cameraOptions.initialFieldOfView,designAspect);
+            g.cameraOptions.initialFieldOfView=Camera.HorizontalToVerticalFieldOfView(horizontal,aspect);
+        }
         Fighter Pick(string id)
         {
             var copy=ModelStore.Clone(g.characters.First(x=>x.id==id),false);
