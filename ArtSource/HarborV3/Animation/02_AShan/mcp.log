@@ -1,0 +1,31 @@
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Rigging/02_AShan/Rig.ma line 148209: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.26 �롣
+59252 2025 83
+builtins : INFO : dcc-mcp-maya: faulthandler crash log enabled at C:\Users\78296\AppData\Local\Temp\dcc-mcp-maya\maya-faulthandler-59252.log
+dcc_mcp_core._server.observability : INFO : [maya] File logging enabled → C:\Users\78296\AppData\Local\dcc-mcp\log/dcc-mcp-maya.59252.*.log
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.22.6 (module: C:\Users\78296\AppData\Local\CodexMCP\maya\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core.server_base : INFO : [maya] dcc-mcp-core 0.22.6 (pid=59252, python=3.11.4, platform=win32)
+dcc_mcp_core._server.observability : INFO : [maya] Job persistence enabled → C:\Users\78296\AppData\Local\dcc-mcp\log\dcc-mcp-maya-59252-jobs.db
+dcc_mcp_maya.server : INFO : [maya] Job storage: C:\Users\78296\AppData\Roaming\dcc-mcp\dcc-mcp-maya\jobs.db
+dcc_mcp_core._server.execution_bridge : INFO : [maya] Host execution bridge registered (dispatcher=MayaStandaloneDispatcher, host_dispatcher_attached=True)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Skills discovered: 40 from 7 path(s)
+dcc_mcp_core._server.skill_discovery : INFO : [maya] Minimal mode: 2 skill(s) loaded eagerly
+dcc_mcp_maya._project_tools : INFO : [maya] project tools registered (default scene=D:\UniversalFightingEngineDemo\ArtSource\HarborV3\Rigging\02_AShan\Rig.ma)
+dcc_mcp_maya.server : INFO : [maya] builtin action registration completed success=True phases=11 elapsed=0.109s
+dcc_mcp_maya.server : INFO : [maya] dcc-mcp-core 0.22.6 (module: C:\Users\78296\AppData\Local\CodexMCP\maya\dcc-mcp-maya\python\dcc_mcp_core\__init__.py)
+dcc_mcp_core._server.observability : INFO : [maya] In-process telemetry (metrics) enabled
+dcc_mcp_core._server.lifecycle_controller : INFO : [maya] MCP server v0.9.52 started at http://127.0.0.1:5857/mcp
+dcc_mcp_core._server.runtime : INFO : [maya] Gateway daemon guardian enabled
+2026-12-28T10:26:31.415992Z  WARN dcc-mcp-http-5857-w dcc_mcp_http_server::rmcp_tool_call_dispatch::helpers: tools/call refused: backend not ready (issue #714) tool="execute_python" readiness.process=true readiness.dcc=false readiness.skill_catalog=true readiness.dispatcher=true readiness.host_execution_bridge=true readiness.main_thread_executor=true
+2026-12-28T10:26:31.416081Z  WARN dcc-mcp-http-5857-w rmcp::service: response error id=7 error=ErrorData { code: ErrorCode(-32002), message: "Backend is not ready yet: readiness: process=true, dcc=false, skill_catalog=true, dispatcher=true, host_execution_bridge=true, main_thread_executor=true. Refusing to queue `tools/call` for `execute_python` — retry once `/v1/readyz` reports ready.", data: Some(Object {"tool": String("execute_python"), "readiness": Object {"process": Bool(true), "dcc": Bool(false), "skill_catalog": Bool(true), "dispatcher": Bool(true), "host_execution_bridge": Bool(true), "main_thread_executor": Bool(true)}}) }
+============================================================
+  DCC Buddy for Maya  |  dcc-mcp-maya v0.9.52  |  Maya 2025
+============================================================
+  Instance URL : http://127.0.0.1:5857/mcp
+  Gateway URL  : http://127.0.0.1:9765  [registered as instance]
+  Connect MCP client to: http://127.0.0.1:9765/mcp  (via gateway)
+  Instance discovery: MCP resources/read uri=gateway://instances
+============================================================
+dcc_mcp_core._server.host_ui_dispatcher : INFO : MayaStandaloneDispatcher.shutdown: signalled 1 job(s) with reason='Interrupted'
+dcc_mcp_maya.server : INFO : [maya] dispatcher.shutdown signalled 1 job(s)
+dcc_mcp_core._server.runtime : INFO : [maya] MCP server stopped

@@ -1,0 +1,56 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/Moves02/", k="AShan", f=dir+k;
+string report="ArtSource/HarborV3/Animation/02_AShan/";
+if(EditorApplication.isPlayingOrWillChangePlaymode||EditorApplication.isCompiling)return "busy";
+var orig=SceneManager.GetActiveScene();
+var mat=AssetDatabase.LoadAssetAtPath<Material>("Assets/New_Model/HarborV3/02_AShan/02_AShan.mat");
+var catalog=AssetDatabase.LoadAssetAtPath<TextAsset>(dir+"clips.json");
+var rows=JsonUtility.FromJson<AShanMotionDesk.Data>(catalog.text).rows;
+var ctrl=AssetDatabase.LoadAssetAtPath<AnimatorController>(f+".controller");
+var current=AssetDatabase.LoadAssetAtPath<GameObject>(f+".prefab").GetComponent<SkinnedMeshRenderer>();
+var boneNames=current.bones.Select(x=>x.name).ToArray();
+var stage=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Additive);
+try{
+ SceneManager.SetActiveScene(stage);
+ var go=Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(f+".fbx"));go.name=k;
+ var a=go.GetComponent<Animator>()??go.AddComponent<Animator>();
+ a.avatar=AssetDatabase.LoadAllAssetsAtPath(f+".fbx").OfType<Avatar>().First();a.runtimeAnimatorController=ctrl;
+ a.applyRootMotion=false;a.cullingMode=AnimatorCullingMode.AlwaysAnimate;
+ var rs=go.GetComponentsInChildren<SkinnedMeshRenderer>(true);
+ var nodes=rs.SelectMany(r=>r.bones).Distinct().ToArray();
+ var combined=new Mesh(){name="AShan_Runtime"};
+ var V=new List<Vector3>();var N=new List<Vector3>();var T=new List<Vector4>();var U=new List<Vector2>();
+ var W=new List<BoneWeight>();var I=new List<int>();var ranges=new List<string>();
+ foreach(var r in rs){
+  var m=r.sharedMesh;var xf=go.transform.worldToLocalMatrix*r.transform.localToWorldMatrix;
+  var remap=r.bones.Select(b=>Array.IndexOf(nodes,b)).ToArray();
+  var offset=V.Count;
+  if(xf.determinant<0)throw new Exception("reflected mesh "+r.name);
+  ranges.Add(r.name+","+offset+","+m.vertexCount);
+  V.AddRange(m.vertices.Select(p=>xf.MultiplyPoint3x4(p)));
+  N.AddRange(m.normals.Select(p=>xf.inverse.transpose.MultiplyVector(p).normalized));
+  foreach(var t in m.tangents){var q=xf.MultiplyVector(new Vector3(t.x,t.y,t.z)).normalized;T.Add(new Vector4(q.x,q.y,q.z,t.w));}
+  U.AddRange(m.uv);I.AddRange(m.triangles.Select(j=>j+offset));
+  foreach(var w in m.boneWeights){
+   var q=w;q.boneIndex0=remap[w.boneIndex0];q.boneIndex1=w.weight1>0?remap[w.boneIndex1]:0;
+   q.boneIndex2=w.weight2>0?remap[w.boneIndex2]:0;q.boneIndex3=w.weight3>0?remap[w.boneIndex3]:0;
+   W.Add(q);
+  }
+ }
+ if(V.Count!=W.Count || T.Count!=W.Count || V.Count>=65535 || V.Count==0)throw new Exception("mesh streams");
+ File.WriteAllLines(report+"Ranges.csv",ranges);
+ combined.SetVertices(V);combined.SetNormals(N);combined.SetTangents(T);combined.SetUVs(0,U);
+ combined.SetTriangles(I,0);combined.bindposes=nodes.Select(b=>b.worldToLocalMatrix*go.transform.localToWorldMatrix).ToArray();
+ combined.boneWeights=W.ToArray();combined.RecalculateBounds();
+ if(!nodes.Select(x=>x.name).SequenceEqual(boneNames))throw new Exception("bone order drift");
+ var meshPath=f+"_Runtime.asset";var prev=AssetDatabase.LoadAssetAtPath<Mesh>(meshPath);
+ if(prev){EditorUtility.CopySerialized(combined,prev);Object.DestroyImmediate(combined);combined=prev;EditorUtility.SetDirty(prev);AssetDatabase.SaveAssetIfDirty(prev);}
+ else AssetDatabase.CreateAsset(combined,meshPath);
+ var serialized=new SerializedObject(combined);
+ var readable=serialized.FindProperty("m_IsReadable");
+ if(readable!=null){readable.boolValue=false;serialized.ApplyModifiedPropertiesWithoutUndo();EditorUtility.SetDirty(combined);AssetDatabase.SaveAssetIfDirty(combined);}
+return new[]{combined.vertexCount,I.Count/3,nodes.Length,ctrl.animationClips.Length};
+}finally{SceneManager.SetActiveScene(orig);EditorSceneManager.CloseScene(stage,true);}

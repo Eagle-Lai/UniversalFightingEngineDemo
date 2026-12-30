@@ -1,0 +1,19 @@
+using System.IO;
+if(!Application.isPlaying)return "stopped";
+var d=Object.FindObjectOfType<AShanMotionDesk>();
+var sm=d.actor.GetComponent<SkinnedMeshRenderer>();
+var file="ArtSource/HarborV3/Animation/02_AShan/";
+var src=File.ReadAllLines(file+"Subframes.csv").Skip(1).ToArray();
+var mesh=new Mesh();var pts=new List<Vector3>();
+int lo=__LO__,hi=__HI__;var log=new List<string>();
+try{
+d.testing=true;
+for(int j=lo;j<hi;j++){
+var s=src[j].Split(',');var r=d.rows.First(q=>q.id==s[0]);
+float t=float.Parse(s[1],System.Globalization.CultureInfo.InvariantCulture);
+d.Sample(d.actor,r,t);sm.BakeMesh(mesh);mesh.GetVertices(pts);float floor=10;int id=0;
+for(int k=0;k<pts.Count;k++){if(pts[k].y<floor){floor=pts[k].y;id=k;}}
+log.Add(s[0]+","+s[1]+","+(floor*100)+","+id);}
+File.WriteAllLines(file+"JointPlay/Ground"+lo+".csv",log);
+return log.Count;
+}finally{d.testing=false;d.Draw();Object.Destroy(mesh);}
