@@ -1,0 +1,74 @@
+using System.IO;
+using UnityEngine.SceneManagement;
+using System.Collections.Generic;
+if(!Application.isPlaying||SceneManager.GetActiveScene().name!="AShanMotion")return "not active";
+var desk=Object.FindObjectOfType<AShanMotionDesk>();desk.testing=true;
+int lo=__LO__,hi=__HI__;
+var cam=desk.lens;var root=desk.actor.transform;var skin=root.GetComponent<SkinnedMeshRenderer>();var ts=root.GetComponentsInChildren<Transform>();
+var bones=ts.Where(x=>x.name.StartsWith("J_")).OrderBy(x=>x.name).ToArray();
+var report="ArtSource/HarborV3/Animation/02_AShan/Rig14/JointPlay/";
+Directory.CreateDirectory(report);
+var names=bones.Select(x=>x.name.Substring(2)).ToArray();File.WriteAllLines(report+"bones.txt",names);
+var mesh=new Mesh();var pts=new List<Vector3>();var log=new List<string>();
+var old=RenderTexture.active;var rt=RenderTexture.GetTemporary(448,448,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.Default,2);
+var tex=new Texture2D(rt.width,rt.height,TextureFormat.RGB24,false);
+var capture=new GameObject("AShan per sample capture");capture.transform.SetParent(root,false);
+var baked=capture.AddComponent<MeshFilter>();var renderer=capture.AddComponent<MeshRenderer>();renderer.sharedMaterial=skin.sharedMaterial;
+var snapshot=new Mesh();var properties=new MaterialPropertyBlock();
+void Shot(string file){
+ skin.BakeMesh(snapshot);snapshot.RecalculateBounds();baked.sharedMesh=snapshot;skin.GetPropertyBlock(properties);renderer.SetPropertyBlock(properties);skin.enabled=false;
+ cam.Render();skin.enabled=true;RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,448,448),0,0);tex.Apply();File.WriteAllBytes(report+file+".jpg",tex.EncodeToJPG(92));}
+var timer=System.Diagnostics.Stopwatch.StartNew();
+int failed=0;
+try{
+ cam.targetTexture=rt;
+ using var file=new BinaryWriter(File.Create(report+"joints"+lo+".bin"));
+ using var full=File.Create("Temp/AShanRig14Full"+lo+".bin");var buf=new byte[40571*12];var verts=new Vector3[40571];using var raw=new BinaryWriter(File.Create("Temp/AShanRig14Mesh"+lo+".bin"));
+ for(int i=lo;i<hi;i++){
+ desk.index=i;var r=desk.rows[i];int outside=0,missing=0;float slip=0;var last=new Vector3[2];float ground=100;
+ for(int d=0;d<2;d++){
+ desk.mode=0;desk.reverse=d==1;desk.frame=1;desk.Draw();
+ for(int t=1;t<=r.total;t++){
+ desk.Sample(desk.actor,r,t);
+ if(!desk.actor.GetCurrentAnimatorStateInfo(0).IsName("Base Layer."+r.key))missing++;
+ if(d==0){
+ foreach(var b in bones){var v=root.InverseTransformPoint(b.position);file.Write(v.x);file.Write(v.y);file.Write(v.z);}
+ skin.BakeMesh(mesh);mesh.GetVertices(pts);pts.CopyTo(verts);var pin=System.Runtime.InteropServices.GCHandle.Alloc(verts,System.Runtime.InteropServices.GCHandleType.Pinned);try{System.Runtime.InteropServices.Marshal.Copy(pin.AddrOfPinnedObject(),buf,0,buf.Length);}finally{pin.Free();}full.Write(buf,0,buf.Length);var bounds=skin.localBounds;
+ foreach(var v in pts){if(!bounds.Contains(v))outside++;ground=Mathf.Min(ground,v.y);}
+ if(t==Math.Max(1,r.first)){foreach(var v in pts){raw.Write(v.x);raw.Write(v.y);raw.Write(v.z);}}
+ }
+ if(t==Math.Max(1,r.first)||((r.id=="36"||r.id=="88"||r.id=="AS00"||r.id=="BS00"||r.id=="59"||r.id=="60"||r.id=="40"||r.id=="AS04"||r.id=="B06"||r.id=="61"||r.id=="S03"||r.id=="A07"||r.id=="A08"||r.id=="B08")&&d==0)){
+ desk.frame=t;desk.Draw();
+ if(t==Math.Max(1,r.first))Shot(r.id+"_"+d);
+ if(d==0&&(r.id=="36"||r.id=="88"||r.id=="AS00"||r.id=="BS00"||r.id=="59"||r.id=="60"||r.id=="40"||r.id=="AS04"||r.id=="B06"||r.id=="61"||r.id=="S03"||r.id=="A07"||r.id=="A08"||r.id=="B08")){
+ Shot(r.id+"F"+t.ToString("000"));
+ if(t==1||t==r.first||t==r.total||r.id=="88"&&t==40||r.id=="36"&&t==10){
+ foreach(string key in new[]{"elbow_R","elbow_L","knee_R","knee_L"}){
+ var joint=bones.First(x=>x.name=="J_"+key).position;
+ foreach(var az in new[]{-25,15}){cam.orthographicSize=.285f;cam.transform.position=joint+Quaternion.Euler(0,az,0)*new Vector3(0,.06f,key.EndsWith("R")?-3:3);cam.transform.LookAt(joint);Shot(key+"_"+r.id+"F"+t+"_"+az);}
+ }
+ desk.Draw();}
+ if((r.id=="A07"||r.id=="A08") && (t==r.first||t==r.first+1)){
+ var ey=bones.First(x=>x.name=="J_lens_R").position;
+ foreach(var angle in new[]{-40,20,75}){cam.orthographicSize=.196f;cam.transform.position=ey+Quaternion.Euler(0,angle,0)*new Vector3(0,.36f,-3);cam.transform.LookAt(ey);Shot("Lens"+r.id+"F"+t+"_"+angle);}
+ desk.Draw();}
+ if((r.id=="36"||r.id=="88")&&new[]{2,3,8,10,40,67,75}.Contains(t)){
+ var e=bones.First(x=>x.name=="J_elbow_R").position;
+ foreach(var angle in new[]{-55,20,95}){cam.orthographicSize=.24f;cam.transform.position=e+Quaternion.Euler(0,angle,0)*new Vector3(0,.35f,-3);cam.transform.LookAt(e);Shot("Elbow"+r.id+"F"+t+"_"+angle);}
+ desk.Draw();}
+ }
+ }
+ }
+ for(int mode=1;mode<4;mode++){desk.mode=mode;desk.frame=Math.Max(1,r.first);desk.Draw();
+ if(!desk.receiver.gameObject.activeInHierarchy)missing++;
+ if(r.id.StartsWith("C")&&mode==1){
+ for(int t=1;t<=r.total;t++){desk.frame=t;desk.Draw();if(!desk.receiver.GetCurrentAnimatorStateInfo(0).IsName("Base Layer.02_AShan_V02"+r.id))missing++;}
+ }
+ }
+ }
+ if(missing+outside>0)failed++;
+ log.Add(r.id+","+r.total+","+missing+","+outside+","+ground.ToString("F6")+","+pts.Count);
+ }
+ File.WriteAllLines(report+"play"+lo+".csv",log);
+ return "tested "+log.Count+" failed "+failed+" bones "+bones.Length+" mesh "+pts.Count+" elapsed "+timer.Elapsed.TotalSeconds;
+ }finally{skin.enabled=true;capture.SetActive(false);Object.Destroy(capture);Object.Destroy(snapshot);cam.targetTexture=null;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);Object.Destroy(mesh);desk.mode=0;desk.reverse=false;desk.testing=false;desk.paused=true;desk.frame=1;desk.Draw();}

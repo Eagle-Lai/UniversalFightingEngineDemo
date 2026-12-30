@@ -1,0 +1,21 @@
+using System.IO;
+using UnityEngine.SceneManagement;
+if(!Application.isPlaying||SceneManager.GetActiveScene().name!="AShanMotion")return "not active";
+var go=Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/New_Model/HarborV3/02_AShan/02_AShan.prefab"));
+var a=go.GetComponent<Animator>();a.cullingMode=AnimatorCullingMode.AlwaysAnimate;a.applyRootMotion=false;
+var sk=go.GetComponent<SkinnedMeshRenderer>();var mesh=new Mesh();var verts=new List<Vector3>();
+var log=new List<string>();int missing=0,outside=0;
+try{
+ a.Rebind();a.Update(0);var clip=a.runtimeAnimatorController.animationClips[0];
+ using var file=new BinaryWriter(File.Create("Temp/AShanRig14Stress.bin"));
+ for(int t=0;t<121;t++){
+ a.Play("Base Layer.AShan_Stress",0,Mathf.Clamp01(t/(60f*clip.length)));a.Update(0);
+ if(!a.GetCurrentAnimatorStateInfo(0).IsName("Base Layer.AShan_Stress"))missing++;
+ sk.BakeMesh(mesh);mesh.GetVertices(verts);
+ int errors=0;float floor=10;
+ foreach(var v in verts){if(!sk.localBounds.Contains(v))errors++;floor=Math.Min(floor,v.y);file.Write(v.x);file.Write(v.y);file.Write(v.z);}
+ outside+=errors;log.Add((t+1)+","+verts.Count+","+errors+","+floor);
+ }
+ File.WriteAllLines("ArtSource/HarborV3/Animation/02_AShan/Rig14/StressPlay.csv",log);
+ return "Stress "+clip.length+" "+clip.frameRate+" "+log.Count+" missing "+missing+" outside "+outside+" "+verts.Count;
+}finally{go.SetActive(false);Object.Destroy(go);Object.Destroy(mesh);}
