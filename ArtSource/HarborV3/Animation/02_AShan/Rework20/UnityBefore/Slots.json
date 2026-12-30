@@ -1,0 +1,1664 @@
+{
+ "slots": [
+  {
+   "stance": "A",
+   "slot": "basicMoves.idle.animData[0]",
+   "key": "02_AShan_AS00"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.idle.animData[1]",
+   "key": "02_AShan_AS01"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.moveForward.animData[0]",
+   "key": "02_AShan_AS02"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.moveBack.animData[0]",
+   "key": "02_AShan_AS03"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.crouching.animData[0]",
+   "key": "02_AShan_AS04"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.takeOff.animData[0]",
+   "key": "02_AShan_AS05"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.jumpStraight.animData[0]",
+   "key": "02_AShan_AS07"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.jumpBack.animData[0]",
+   "key": "02_AShan_AS09"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.jumpForward.animData[0]",
+   "key": "02_AShan_AS08"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallStraight.animData[0]",
+   "key": "02_AShan_AS10"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallBack.animData[0]",
+   "key": "02_AShan_AS10"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallForward.animData[0]",
+   "key": "02_AShan_AS11"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.landing.animData[0]",
+   "key": "02_AShan_AS06"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingCrouchingPose.animData[0]",
+   "key": "02_AShan_S01"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingCrouchingHit.animData[0]",
+   "key": "02_AShan_S03"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingHighPose.animData[0]",
+   "key": "02_AShan_S00"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingHighHit.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingLowHit.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingAirPose.animData[0]",
+   "key": "02_AShan_S00"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.blockingAirHit.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.parryCrouching.animData[0]",
+   "key": "02_AShan_S03"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.parryHigh.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.parryLow.animData[0]",
+   "key": "02_AShan_S03"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.parryAir.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.groundBounce.animData[0]",
+   "key": "02_AShan_S15"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standingWallBounce.animData[0]",
+   "key": "02_AShan_S16"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standingWallBounceKnockdown.animData[0]",
+   "key": "02_AShan_S16"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standingWallBounceKnockdown.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.airWallBounce.animData[0]",
+   "key": "02_AShan_S16"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallingFromGroundBounce.animData[0]",
+   "key": "02_AShan_S14"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallingFromAirHit.animData[0]",
+   "key": "02_AShan_S12"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallingFromStanding.animData[0]",
+   "key": "02_AShan_S18"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallDown.animData[0]",
+   "key": "02_AShan_S18"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.fallDown.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.airRecovery.animData[0]",
+   "key": "02_AShan_S14"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitCrouching.animData[0]",
+   "key": "02_AShan_S11"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitHigh.animData[0]",
+   "key": "02_AShan_S04"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitHigh.animData[1]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitHigh.animData[2]",
+   "key": "02_AShan_S05"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitLow.animData[0]",
+   "key": "02_AShan_S08"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitLow.animData[1]",
+   "key": "02_AShan_S10"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitLow.animData[2]",
+   "key": "02_AShan_S09"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitStandingRight.animData[0]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitStandingRight.animData[1]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitStandingRight.animData[2]",
+   "key": "02_AShan_S07"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitStandingLeft.animData[0]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitStandingLeft.animData[1]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitStandingLeft.animData[2]",
+   "key": "02_AShan_S07"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitHighKnockdown.animData[0]",
+   "key": "02_AShan_S18"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitHighKnockdown.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitMidKnockdown.animData[0]",
+   "key": "02_AShan_S19"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitMidKnockdown.animData[1]",
+   "key": "02_AShan_S21"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitAir.animData[0]",
+   "key": "02_AShan_S17"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitCrumple.animData[0]",
+   "key": "02_AShan_S19"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitCrumple.animData[1]",
+   "key": "02_AShan_S21"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitKnockBack.animData[0]",
+   "key": "02_AShan_S13"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitKnockBack.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitSweep.animData[0]",
+   "key": "02_AShan_S19"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.getHitSweep.animData[1]",
+   "key": "02_AShan_S21"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUp.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromAirHit.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromKnockBack.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromStandingHighHit.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromStandingMidHit.animData[0]",
+   "key": "02_AShan_S23"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromCrumple.animData[0]",
+   "key": "02_AShan_S23"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromSweep.animData[0]",
+   "key": "02_AShan_S23"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromStandingWallBounce.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromAirWallBounce.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpFromGroundBounce.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "basicMoves.standUpDizzy.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.51",
+   "key": "02_AShan_51"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.C51",
+   "key": "02_AShan_C51"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.62",
+   "key": "02_AShan_62"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.E51",
+   "key": "02_AShan_E51"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.63",
+   "key": "02_AShan_63"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.64",
+   "key": "02_AShan_64"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A01",
+   "key": "02_AShan_A01"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A02",
+   "key": "02_AShan_A02"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A03",
+   "key": "02_AShan_A03"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A04",
+   "key": "02_AShan_A04"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A05",
+   "key": "02_AShan_A05"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A06",
+   "key": "02_AShan_A06"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A07",
+   "key": "02_AShan_A07"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A08",
+   "key": "02_AShan_A08"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A09",
+   "key": "02_AShan_A09"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A10",
+   "key": "02_AShan_A10"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A11",
+   "key": "02_AShan_A11"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A12",
+   "key": "02_AShan_A12"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A13",
+   "key": "02_AShan_A13"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A14",
+   "key": "02_AShan_A14"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A15",
+   "key": "02_AShan_A15"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A16",
+   "key": "02_AShan_A16"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A17",
+   "key": "02_AShan_A17"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.A18",
+   "key": "02_AShan_A18"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.19",
+   "key": "02_AShan_19"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.20",
+   "key": "02_AShan_20"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.21",
+   "key": "02_AShan_21"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.22",
+   "key": "02_AShan_22"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.23",
+   "key": "02_AShan_23"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.24",
+   "key": "02_AShan_24"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.25",
+   "key": "02_AShan_25"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.26",
+   "key": "02_AShan_26"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.27",
+   "key": "02_AShan_27"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.28",
+   "key": "02_AShan_28"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.29",
+   "key": "02_AShan_29"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.30",
+   "key": "02_AShan_30"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.31",
+   "key": "02_AShan_31"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.32",
+   "key": "02_AShan_32"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.33",
+   "key": "02_AShan_33"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.34",
+   "key": "02_AShan_34"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.35",
+   "key": "02_AShan_35"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.36",
+   "key": "02_AShan_36"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.37",
+   "key": "02_AShan_37"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.38",
+   "key": "02_AShan_38"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.39",
+   "key": "02_AShan_39"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.40",
+   "key": "02_AShan_40"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.41",
+   "key": "02_AShan_41"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.42",
+   "key": "02_AShan_42"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.43",
+   "key": "02_AShan_43"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.44",
+   "key": "02_AShan_44"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.45",
+   "key": "02_AShan_45"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.46",
+   "key": "02_AShan_46"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.47",
+   "key": "02_AShan_47"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.48",
+   "key": "02_AShan_48"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.49",
+   "key": "02_AShan_49"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.50",
+   "key": "02_AShan_50"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.52",
+   "key": "02_AShan_52"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.53",
+   "key": "02_AShan_53"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.54",
+   "key": "02_AShan_54"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.55",
+   "key": "02_AShan_55"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.56",
+   "key": "02_AShan_56"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.57",
+   "key": "02_AShan_57"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.58",
+   "key": "02_AShan_58"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.59",
+   "key": "02_AShan_59"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.60",
+   "key": "02_AShan_60"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.61",
+   "key": "02_AShan_61"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.65",
+   "key": "02_AShan_65"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.66",
+   "key": "02_AShan_66"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.67",
+   "key": "02_AShan_67"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.68",
+   "key": "02_AShan_68"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.69",
+   "key": "02_AShan_69"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.70",
+   "key": "02_AShan_70"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.71",
+   "key": "02_AShan_71"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.72",
+   "key": "02_AShan_72"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.73",
+   "key": "02_AShan_73"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.74",
+   "key": "02_AShan_74"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.75",
+   "key": "02_AShan_75"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.76",
+   "key": "02_AShan_76"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.77",
+   "key": "02_AShan_77"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.78",
+   "key": "02_AShan_78"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.79",
+   "key": "02_AShan_79"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.80",
+   "key": "02_AShan_80"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.81",
+   "key": "02_AShan_81"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.82",
+   "key": "02_AShan_82"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.83",
+   "key": "02_AShan_83"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.84",
+   "key": "02_AShan_84"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.85",
+   "key": "02_AShan_85"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.86",
+   "key": "02_AShan_86"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.87",
+   "key": "02_AShan_87"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.88",
+   "key": "02_AShan_88"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.C21",
+   "key": "02_AShan_C21"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.E21",
+   "key": "02_AShan_E21"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.C22",
+   "key": "02_AShan_C22"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.E22",
+   "key": "02_AShan_E22"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.C52",
+   "key": "02_AShan_C52"
+  },
+  {
+   "stance": "A",
+   "slot": "attack.E52",
+   "key": "02_AShan_E52"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.idle.animData[0]",
+   "key": "02_AShan_BS00"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.idle.animData[1]",
+   "key": "02_AShan_BS01"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.moveForward.animData[0]",
+   "key": "02_AShan_BS02"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.moveBack.animData[0]",
+   "key": "02_AShan_BS03"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.crouching.animData[0]",
+   "key": "02_AShan_BS04"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.takeOff.animData[0]",
+   "key": "02_AShan_BS05"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.jumpStraight.animData[0]",
+   "key": "02_AShan_BS07"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.jumpBack.animData[0]",
+   "key": "02_AShan_BS09"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.jumpForward.animData[0]",
+   "key": "02_AShan_BS08"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallStraight.animData[0]",
+   "key": "02_AShan_BS10"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallBack.animData[0]",
+   "key": "02_AShan_BS10"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallForward.animData[0]",
+   "key": "02_AShan_BS11"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.landing.animData[0]",
+   "key": "02_AShan_BS06"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingCrouchingPose.animData[0]",
+   "key": "02_AShan_S01"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingCrouchingHit.animData[0]",
+   "key": "02_AShan_S03"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingHighPose.animData[0]",
+   "key": "02_AShan_S00"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingHighHit.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingLowHit.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingAirPose.animData[0]",
+   "key": "02_AShan_S00"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.blockingAirHit.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.parryCrouching.animData[0]",
+   "key": "02_AShan_S03"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.parryHigh.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.parryLow.animData[0]",
+   "key": "02_AShan_S03"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.parryAir.animData[0]",
+   "key": "02_AShan_S02"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.groundBounce.animData[0]",
+   "key": "02_AShan_S15"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standingWallBounce.animData[0]",
+   "key": "02_AShan_S16"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standingWallBounceKnockdown.animData[0]",
+   "key": "02_AShan_S16"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standingWallBounceKnockdown.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.airWallBounce.animData[0]",
+   "key": "02_AShan_S16"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallingFromGroundBounce.animData[0]",
+   "key": "02_AShan_S14"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallingFromAirHit.animData[0]",
+   "key": "02_AShan_S12"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallingFromStanding.animData[0]",
+   "key": "02_AShan_S18"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallDown.animData[0]",
+   "key": "02_AShan_S18"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.fallDown.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.airRecovery.animData[0]",
+   "key": "02_AShan_S14"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitCrouching.animData[0]",
+   "key": "02_AShan_S11"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitHigh.animData[0]",
+   "key": "02_AShan_S04"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitHigh.animData[1]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitHigh.animData[2]",
+   "key": "02_AShan_S05"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitLow.animData[0]",
+   "key": "02_AShan_S08"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitLow.animData[1]",
+   "key": "02_AShan_S10"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitLow.animData[2]",
+   "key": "02_AShan_S09"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitStandingRight.animData[0]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitStandingRight.animData[1]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitStandingRight.animData[2]",
+   "key": "02_AShan_S07"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitStandingLeft.animData[0]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitStandingLeft.animData[1]",
+   "key": "02_AShan_S06"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitStandingLeft.animData[2]",
+   "key": "02_AShan_S07"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitHighKnockdown.animData[0]",
+   "key": "02_AShan_S18"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitHighKnockdown.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitMidKnockdown.animData[0]",
+   "key": "02_AShan_S19"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitMidKnockdown.animData[1]",
+   "key": "02_AShan_S21"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitAir.animData[0]",
+   "key": "02_AShan_S17"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitCrumple.animData[0]",
+   "key": "02_AShan_S19"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitCrumple.animData[1]",
+   "key": "02_AShan_S21"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitKnockBack.animData[0]",
+   "key": "02_AShan_S13"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitKnockBack.animData[1]",
+   "key": "02_AShan_S20"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitSweep.animData[0]",
+   "key": "02_AShan_S19"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.getHitSweep.animData[1]",
+   "key": "02_AShan_S21"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUp.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromAirHit.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromKnockBack.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromStandingHighHit.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromStandingMidHit.animData[0]",
+   "key": "02_AShan_S23"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromCrumple.animData[0]",
+   "key": "02_AShan_S23"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromSweep.animData[0]",
+   "key": "02_AShan_S23"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromStandingWallBounce.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromAirWallBounce.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpFromGroundBounce.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "basicMoves.standUpDizzy.animData[0]",
+   "key": "02_AShan_S22"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.51",
+   "key": "02_AShan_51"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.C51",
+   "key": "02_AShan_C51"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.62",
+   "key": "02_AShan_62"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.E51",
+   "key": "02_AShan_E51"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.63",
+   "key": "02_AShan_63"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.64",
+   "key": "02_AShan_64"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.19",
+   "key": "02_AShan_19"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.20",
+   "key": "02_AShan_20"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.21",
+   "key": "02_AShan_21"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.22",
+   "key": "02_AShan_22"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B01",
+   "key": "02_AShan_B01"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B02",
+   "key": "02_AShan_B02"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B03",
+   "key": "02_AShan_B03"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B04",
+   "key": "02_AShan_B04"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B05",
+   "key": "02_AShan_B05"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B06",
+   "key": "02_AShan_B06"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B07",
+   "key": "02_AShan_B07"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B08",
+   "key": "02_AShan_B08"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B09",
+   "key": "02_AShan_B09"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B10",
+   "key": "02_AShan_B10"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B11",
+   "key": "02_AShan_B11"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B12",
+   "key": "02_AShan_B12"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B13",
+   "key": "02_AShan_B13"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B14",
+   "key": "02_AShan_B14"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B15",
+   "key": "02_AShan_B15"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B16",
+   "key": "02_AShan_B16"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B17",
+   "key": "02_AShan_B17"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.B18",
+   "key": "02_AShan_B18"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.23",
+   "key": "02_AShan_23"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.24",
+   "key": "02_AShan_24"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.25",
+   "key": "02_AShan_25"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.26",
+   "key": "02_AShan_26"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.27",
+   "key": "02_AShan_27"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.28",
+   "key": "02_AShan_28"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.29",
+   "key": "02_AShan_29"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.30",
+   "key": "02_AShan_30"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.31",
+   "key": "02_AShan_31"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.32",
+   "key": "02_AShan_32"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.33",
+   "key": "02_AShan_33"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.34",
+   "key": "02_AShan_34"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.35",
+   "key": "02_AShan_35"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.36",
+   "key": "02_AShan_36"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.37",
+   "key": "02_AShan_37"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.38",
+   "key": "02_AShan_B38"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.39",
+   "key": "02_AShan_39"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.40",
+   "key": "02_AShan_40"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.41",
+   "key": "02_AShan_41"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.42",
+   "key": "02_AShan_42"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.43",
+   "key": "02_AShan_43"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.44",
+   "key": "02_AShan_44"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.45",
+   "key": "02_AShan_45"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.46",
+   "key": "02_AShan_46"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.47",
+   "key": "02_AShan_47"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.48",
+   "key": "02_AShan_48"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.49",
+   "key": "02_AShan_49"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.50",
+   "key": "02_AShan_50"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.52",
+   "key": "02_AShan_52"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.53",
+   "key": "02_AShan_53"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.54",
+   "key": "02_AShan_54"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.55",
+   "key": "02_AShan_55"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.56",
+   "key": "02_AShan_56"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.57",
+   "key": "02_AShan_57"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.58",
+   "key": "02_AShan_58"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.59",
+   "key": "02_AShan_59"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.60",
+   "key": "02_AShan_60"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.61",
+   "key": "02_AShan_61"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.65",
+   "key": "02_AShan_65"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.66",
+   "key": "02_AShan_66"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.67",
+   "key": "02_AShan_67"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.68",
+   "key": "02_AShan_68"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.69",
+   "key": "02_AShan_69"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.70",
+   "key": "02_AShan_70"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.71",
+   "key": "02_AShan_71"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.72",
+   "key": "02_AShan_72"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.73",
+   "key": "02_AShan_73"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.74",
+   "key": "02_AShan_74"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.75",
+   "key": "02_AShan_75"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.76",
+   "key": "02_AShan_76"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.77",
+   "key": "02_AShan_77"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.78",
+   "key": "02_AShan_78"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.79",
+   "key": "02_AShan_79"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.80",
+   "key": "02_AShan_80"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.81",
+   "key": "02_AShan_81"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.82",
+   "key": "02_AShan_82"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.83",
+   "key": "02_AShan_83"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.84",
+   "key": "02_AShan_84"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.85",
+   "key": "02_AShan_85"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.86",
+   "key": "02_AShan_86"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.87",
+   "key": "02_AShan_87"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.88",
+   "key": "02_AShan_88"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.C21",
+   "key": "02_AShan_C21"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.E21",
+   "key": "02_AShan_E21"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.C22",
+   "key": "02_AShan_C22"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.E22",
+   "key": "02_AShan_E22"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.C52",
+   "key": "02_AShan_C52"
+  },
+  {
+   "stance": "B",
+   "slot": "attack.E52",
+   "key": "02_AShan_E52"
+  }
+ ]
+}
