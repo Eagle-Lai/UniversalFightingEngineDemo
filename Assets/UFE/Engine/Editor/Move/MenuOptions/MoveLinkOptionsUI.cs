@@ -218,6 +218,7 @@ namespace UFE3D
                                                     EditorGUI.BeginDisabledGroup(moveInfo.frameLinks[i].ignoreInputs);
                                                     {
                                                         moveInfo.frameLinks[i].allowBuffer = UFEEditorGUILayout.Toggle("Allow Buffer", moveInfo.frameLinks[i].allowBuffer, moveInfo);
+                                                    moveInfo.frameLinks[i].airLink = (AirLinkMode)UFEEditorGUILayout.EnumPopup("Air Link", moveInfo.frameLinks[i].airLink, moveInfo);
                                                     }
                                                     EditorGUI.EndDisabledGroup();
 

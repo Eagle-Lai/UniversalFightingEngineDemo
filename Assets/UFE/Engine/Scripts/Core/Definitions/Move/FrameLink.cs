@@ -3,6 +3,13 @@ using UnityEngine;
 
 namespace UFE3D
 {
+    public enum AirLinkMode
+    {
+        Default,
+        OnLanding,       // Buffer a standing target until the source touches down.
+        ExtraOnConfirm   // One extra air move, only through this hit-confirm link.
+    }
+
     /// <summary>
     /// Represents a link between moves in a fighting game, defining conditions and properties for linking moves.
     /// </summary>
@@ -145,6 +152,8 @@ namespace UFE3D
         /// Indicates if character-specific moves should be used.
         /// </summary>
         public bool useCharacterMoves = false;
+
+        public AirLinkMode airLink = AirLinkMode.Default;
 
         /// <summary>
         /// Clones the current FrameLink instance.

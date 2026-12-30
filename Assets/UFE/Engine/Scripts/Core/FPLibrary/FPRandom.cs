@@ -27,6 +27,26 @@ namespace FPLibrary
          **/
         public static FPRandom instance;
 
+        // A hit-stop shake consumes simulation randomness even when no input changes.
+        // Keep a private copy so replaying the same saved frame is repeatable.
+        internal sealed class ReplayState
+        {
+            private readonly uint[] values;
+            private readonly int index;
+
+            internal ReplayState(FPRandom source)
+            {
+                values = (uint[])source.mt.Clone();
+                index = source.mti;
+            }
+
+            internal void Restore(FPRandom destination)
+            {
+                Array.Copy(values, destination.mt, N);
+                destination.mti = index;
+            }
+        }
+
         internal static void Init()
         {
             instance = New(1);

@@ -108,6 +108,8 @@ public class MapRecorder : MonoBehaviour
             mecanimControl = character.AddComponent<MecanimControl>();
             mecanimControl.overrideAnimatorUpdate = true;
             mecanimControl.normalizeFrames = false;
+            // Offscreen recording still needs fresh bone transforms on every sample.
+            mAnimator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
             mAnimator.applyRootMotion = true;
             mAnimator.avatar = currentCharacterInfo.avatar;
         }

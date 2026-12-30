@@ -14,6 +14,7 @@ namespace UFE3D
         public Dictionary<System.Reflection.MemberInfo, System.Object> tracker;
 
         public GlobalState global;
+        internal FPRandom.ReplayState harborRandom;
         public GUIState battleGUI;
         public CameraState camera;
         public List<CharacterState> allCharacterStates;
@@ -181,6 +182,15 @@ namespace UFE3D
 
             // Sub Classes
             public PullInState activePullIn;
+            public HarborFighter.Frame harborFrame;
+            // Capture Mecanim's evaluated time as well as the intended simulation
+            // time. They differ during a blend, especially on its first step.
+            public struct HarborPose {
+                public bool valid, blending, mirrored;
+                public int current, next;
+                public float time, nextTime, duration, progress, speed;
+            }
+            public HarborPose harborPose;
             public MoveState currentMove;
             public MoveState enterMove;
             public MoveState exitMove;

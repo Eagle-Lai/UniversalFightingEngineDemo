@@ -2105,8 +2105,19 @@ public partial class UFE : MonoBehaviour, UFEInterface
             cScript.transform.localScale = characterInfo.initialScale.ToVector();
 
             cScript.Physics = cScript.gameObject.AddComponent<PhysicsScript>();
+            if(config.gameplayType==GameplayType._2DFighter)
+            {
+                int slot=HarborFighter.Slot(characterInfo.characterName);
+                if(slot>=0){
+                    cScript.harbor=cScript.character.AddComponent<HarborFighter>();
+                    cScript.harbor.Setup(cScript,slot);
+                }
+            }
             cScript.MoveSet = cScript.character.AddComponent<MoveSetScript>();
             cScript.HitBoxes = cScript.character.GetComponent<HitBoxesScript>();
+            if(config.gameplayType==GameplayType._2DFighter && (characterInfo.characterName=="Mike"||characterInfo.characterName=="Suzan"||characterInfo.characterName=="Mecanim Bot")
+                && (HarborFighter.Slot(config.player1Character?.characterName)>=0||HarborFighter.Slot(config.player2Character?.characterName)>=0))
+                HarborFighter.AddReceiver(cScript.HitBoxes);
             cScript.HitBoxes.blockableArea = null;
             cScript.HitBoxes.activeHurtBoxes = null;
 

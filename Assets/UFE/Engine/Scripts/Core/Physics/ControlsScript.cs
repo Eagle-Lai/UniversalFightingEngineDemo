@@ -70,6 +70,7 @@ namespace UFE3D
         public MoveInfo storedMove;
 
         public PhysicsScript Physics { get { return this.myPhysicsScript; } set { myPhysicsScript = value; } }
+        [System.NonSerialized] public HarborFighter harbor;
         public MoveSetScript MoveSet { get { return this.myMoveSetScript; } set { myMoveSetScript = value; } }
         public HitBoxesScript HitBoxes { get { return this.myHitBoxesScript; } set { myHitBoxesScript = value; } }
 
@@ -931,6 +932,19 @@ namespace UFE3D
         {
             if (UFE.MatchManager.lockInputs && !UFE.config.roundOptions.allowMovementStart) return;
             if (UFE.MatchManager.lockMovements) return;
+            if (harbor && !UFE.MatchManager.lockInputs)
+            {
+                var requested=harbor.Read(previousInputs,currentInputs);
+                if (requested!=null)
+                {
+                    var parsed=harbor.ParseInput(requested);
+                    if(parsed!=null)
+                    {
+                        storedMove=parsed;
+                        storedMoveTime=(Fix64)UFE.config.executionBufferTime/UFE.config.fps;
+                    }
+                }
+            }
 
             FPVector lookDirection = FPVector.zero;
             int remainingInputs = currentInputs.Count;
@@ -1800,6 +1814,7 @@ namespace UFE3D
             currentMove = move;
             if (currentMove != null)
             {
+                if (harbor) harbor.Begin(currentMove);
                 if (currentMove.cooldown)
                 {
                     if (myMoveSetScript.lastMovesPlayed.ContainsKey(currentMove.id))
@@ -1927,6 +1942,7 @@ namespace UFE3D
         public void ReadMove(MoveInfo move)
         {
             if (move == null) return;
+            if (harbor) harbor.Tick(move);
 
             potentialParry = 0;
             potentialBlock = false;
@@ -2027,6 +2043,7 @@ namespace UFE3D
                     projCount++;
 
                     projectile.casted = true;
+                    if(harbor && harbor.RedirectShot(move,projectile))continue;
                     if (move.meterSettings.Length > 0)
                     {
                         projectile.gaugeData = (MeterSettings[])move.meterSettings.Clone();
@@ -2394,7 +2411,8 @@ namespace UFE3D
                     }
 
                     opControlsScript.KillCurrentMove();
-                    foreach (CharacterSpecificMoves csMove in opponentOverride.characterSpecificMoves)
+                    bool received=opControlsScript.harbor && opControlsScript.harbor.Receive(this,move,opponentOverride);
+                    if(!received) foreach (CharacterSpecificMoves csMove in opponentOverride.characterSpecificMoves)
                     {
                         if (opInfo.characterName == csMove.characterName)
                         {
@@ -2403,7 +2421,7 @@ namespace UFE3D
                             opControlsScript.currentMove.hitAnimationOverride = opponentOverride.overrideHitAnimations;
                         }
                     }
-                    if (opControlsScript.currentMove == null && opponentOverride.move != null)
+                    if (!received && opControlsScript.currentMove == null && opponentOverride.move != null)
                     {
                         opControlsScript.CastMove(opponentOverride.move, true);
                         if (opponentOverride.stun) opControlsScript.currentMove.standUpOptions = opponentOverride.standUpOptions;
@@ -2886,8 +2904,13 @@ namespace UFE3D
                         }
 
 
+                        // A previously confirmed throw resolves at the paired landing,
+                        // never at the original grab or a second long-range strike.
+                        if(harbor && harbor.LandingContact(move,opControlsScript,out var impact))
+                            newHurtBox.position=impact;
                         activeHurtBoxesList.Add(newHurtBox);
                     }
+                    if(harbor)harbor.PlaceAttack(move,hit,activeHurtBoxesList);
                     activeHurtBoxes = activeHurtBoxesList.ToArray();
 
                     Fix64 hitDamageMultiplier = 1;
@@ -2920,6 +2943,7 @@ namespace UFE3D
                     if (collisionVectors.Length > 0)
                     {
                         // HURTBOX TEST
+                        if(harbor)harbor.SaveBeat(collisionVectors[1]);
                         Fix64 newAnimSpeed = GetHitAnimationSpeed(hit.hitStrength);
                         Fix64 freezingTime = GetHitFreezingTime(hit.hitStrength);
 
@@ -3021,6 +3045,7 @@ namespace UFE3D
                             }
 
                             move.hitConfirmOnStrike = true;
+                            if(harbor)harbor.Strike(move);
 
                             if (hit.overrideHitEffects)
                             {
@@ -3080,6 +3105,7 @@ namespace UFE3D
         public void KillCurrentMove()
         {
             if (currentMove == null) return;
+            if(harbor)harbor.EndMove();
             currentMove.currentFrame = 0;
             currentMove.currentTick = 0;
 
@@ -3779,9 +3805,10 @@ namespace UFE3D
                                 }
                             }
 
-                            if (cancelable)
+                            if (cancelable && (!harbor || harbor.Counter(hit,attacker)))
                             {
                                 frameLink.cancelable = true;
+                                if(harbor)harbor.ConfirmCounter(frameLink);
                                 if (frameLink.disableHitImpact)
                                 {
                                     Fix64 timeLeft = (Fix64)(currentMove.totalFrames - currentMove.currentFrame) / UFE.config.fps;
@@ -4026,6 +4053,17 @@ namespace UFE3D
 
                 long frames = Mathf.RoundToInt(hitEffects.killTime * UFE.config.fps);
                 string uniqueId = hitEffects.hitParticle.name + playerNum.ToString() + UFE.currentFrame;
+                // Keep the impact flash behind ShuangPai's wrist drums, along the
+                // same sight line. This changes only the rendered hit particle.
+                if (attacker.harbor && attacker.harbor.slot == 5)
+                {
+                    Camera view = Camera.main;
+                    if (view)
+                    {
+                        Vector3 ray = view.orthographic ? view.transform.forward : (newLocation - view.transform.position).normalized;
+                        newLocation += ray * 1.55f;
+                    }
+                }
                 GameObject pTemp = UFE.SpawnGameObject(hitEffects.hitParticle, newLocation, Quaternion.identity, frames, false, uniqueId);
                 if (hitEffects.sticky) pTemp.transform.parent = transform;
 

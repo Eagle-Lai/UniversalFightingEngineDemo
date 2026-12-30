@@ -300,10 +300,28 @@ namespace UFE3D
         public void IsCollidingCharacter(ControlsScript opControlsScript)
         {
             if (isHit > 0 || !opControlsScript.GetActive()) return;
+            if (myControlsScript.harbor && myControlsScript.harbor.slot == 3 && totalHits <= 0) return;
 
             FPVector[] collisionVectors = CollisionManager.TestCollision(opControlsScript.HitBoxes.hitBoxes, hurtBoxes, HitConfirmType.Hit, false, mirror > 0);
             if (collisionVectors.Length > 0 && opControlsScript.ValidateHit(hit))
             {
+                // Projectiles resolve before MatchManager checks proximity guard. In 3D
+                // the guard volume and the hit can first overlap on this same tick.
+                // In side-on matches the ink disc can already hit on its first step.
+                // Run UFE's normal held-guard and stance checks on that contact.
+                bool inkContact = UFE.config.gameplayType == GameplayType._2DFighter &&
+                    myControlsScript.harbor && myControlsScript.harbor.slot == 3;
+                if ((inkContact || (UFE.config.gameplayType == GameplayType._3DFighter && blockableAreaIntersect)) &&
+                    UFE.config.blockOptions.blockType == BlockType.HoldBack &&
+                    opControlsScript == this.opControlsScript &&
+                    !hit.unblockable && !opControlsScript.isBlocking &&
+                    !opControlsScript.blockStunned && opControlsScript.currentSubState != SubStates.Stunned)
+                {
+                    opControlsScript.CheckBlocking(true);
+                }
+
+                // The heavy ink disc can clash twice, but contact with a player consumes it.
+                if (myControlsScript.harbor && myControlsScript.harbor.slot == 3) totalHits = 1;
                 ProjectileHit();
 
                 if (opControlsScript.currentSubState != SubStates.Stunned && !hit.unblockable && opControlsScript.isBlocking && opControlsScript.TestBlockStances(hit.hitType))

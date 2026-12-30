@@ -184,6 +184,8 @@ namespace UFE3D
 
             // Load every variable through the auto tracker
             if (loadTrackers) UFE.UFEInstance = RecordVar.LoadStateTrackers(UFE.UFEInstance, gameState.tracker) as UFE;
+            if (gameState.harborRandom != null && FPLibrary.FPRandom.instance != null)
+                gameState.harborRandom.Restore(FPLibrary.FPRandom.instance);
         }
 
         public static FluxStates SaveGameState(long frame)
@@ -277,6 +279,8 @@ namespace UFE3D
             foreach (ControlsScript cScript in allScripts)
             {
                 gameState.allCharacterStates.Add(SaveCharacterState(cScript));
+                if (cScript.harbor && gameState.harborRandom == null && FPLibrary.FPRandom.instance != null)
+                    gameState.harborRandom = new FPLibrary.FPRandom.ReplayState(FPLibrary.FPRandom.instance);
             }
 
 
@@ -725,6 +729,7 @@ namespace UFE3D
                     CopyMove(ref controlsScript.enterMove, state.enterMove);
                     CopyMove(ref controlsScript.exitMove, state.exitMove);
                     CopyMove(ref controlsScript.storedMove, state.storedMove);
+                    if (controlsScript.harbor) state.harborFrame?.Restore(controlsScript.harbor);
 
 
                     // Move Set
@@ -914,15 +919,36 @@ namespace UFE3D
                         controlsScript.MoveSet.MecanimControl.currentState = state.moveSet.animator.currentState;
                         controlsScript.MoveSet.MecanimControl.currentSpeed = state.moveSet.animator.currentSpeed;
 
-                        AnimatorOverrideController overrideController = new AnimatorOverrideController();
-                        overrideController.runtimeAnimatorController = controlsScript.MoveSet.MecanimControl.controller;
-                        overrideController[state.moveSet.animator.currentState] = controlsScript.MoveSet.MecanimControl.currentAnimationData.clip;
+                        if (state.harborPose.valid && state.moveSet.animator.overrideController)
+                        {
+                            var mc = controlsScript.MoveSet.MecanimControl;
+                            var pose = state.harborPose;
+                            var animator = mc.animator;
+                            mc.overrideController = state.moveSet.animator.overrideController as AnimatorOverrideController;
+                            animator.runtimeAnimatorController = state.moveSet.animator.overrideController;
+                            animator.applyRootMotion = mc.currentAnimationData.applyRootMotion;
+                            animator.SetBool("Mirror", pose.mirrored);
+                            animator.speed = pose.speed;
+                            animator.Play(pose.current, 0, pose.time);
+                            animator.Update(0);
+                            if (pose.blending)
+                            {
+                                animator.CrossFade(pose.next, pose.duration, 0, pose.nextTime, pose.progress);
+                                animator.Update(0);
+                            }
+                        }
+                        else
+                        {
+                            AnimatorOverrideController overrideController = new AnimatorOverrideController();
+                            overrideController.runtimeAnimatorController = controlsScript.MoveSet.MecanimControl.controller;
+                            overrideController[state.moveSet.animator.currentState] = controlsScript.MoveSet.MecanimControl.currentAnimationData.clip;
 
-                        controlsScript.MoveSet.MecanimControl.animator.runtimeAnimatorController = overrideController;
-                        controlsScript.MoveSet.MecanimControl.animator.Play(state.moveSet.animator.currentState, 0, (float)state.moveSet.animator.currentAnimationData.normalizedTime);
-                        controlsScript.MoveSet.MecanimControl.animator.applyRootMotion = controlsScript.MoveSet.MecanimControl.currentAnimationData.applyRootMotion;
-                        controlsScript.MoveSet.MecanimControl.animator.Update((float)UFE.fixedDeltaTime);
-                        controlsScript.MoveSet.MecanimControl.SetSpeed(state.moveSet.animator.currentSpeed);
+                            controlsScript.MoveSet.MecanimControl.animator.runtimeAnimatorController = overrideController;
+                            controlsScript.MoveSet.MecanimControl.animator.Play(state.moveSet.animator.currentState, 0, (float)state.moveSet.animator.currentAnimationData.normalizedTime);
+                            controlsScript.MoveSet.MecanimControl.animator.applyRootMotion = controlsScript.MoveSet.MecanimControl.currentAnimationData.applyRootMotion;
+                            controlsScript.MoveSet.MecanimControl.animator.Update((float)UFE.fixedDeltaTime);
+                            controlsScript.MoveSet.MecanimControl.SetSpeed(state.moveSet.animator.currentSpeed);
+                        }
 
                     }
                     else
@@ -1060,6 +1086,7 @@ namespace UFE3D
                 state.enterMove = CopyMove(state.enterMove, controlsScript.enterMove);
                 state.exitMove = CopyMove(state.exitMove, controlsScript.exitMove);
                 state.storedMove = CopyMove(state.storedMove, controlsScript.storedMove);
+                if (controlsScript.harbor) state.harborFrame = new HarborFighter.Frame(controlsScript.harbor);
 
 
                 // Physics
@@ -1230,6 +1257,22 @@ namespace UFE3D
                     state.moveSet.animator.currentState = controlsScript.MoveSet.MecanimControl.currentState;
                     state.moveSet.animator.currentSpeed = controlsScript.MoveSet.MecanimControl.currentSpeed;
                     state.moveSet.animator.overrideController = controlsScript.MoveSet.MecanimControl.animator.runtimeAnimatorController;
+                    if (controlsScript.harbor || (controlsScript.opControlsScript && controlsScript.opControlsScript.harbor))
+                    {
+                        var animator = controlsScript.MoveSet.MecanimControl.animator;
+                        var pose = animator.GetCurrentAnimatorStateInfo(0);
+                        var transition = animator.GetAnimatorTransitionInfo(0);
+                        var next = animator.GetNextAnimatorStateInfo(0);
+                        state.harborPose = new FluxStates.CharacterState.HarborPose
+                        {
+                            valid = pose.fullPathHash != 0 && animator.runtimeAnimatorController != null,
+                            current = pose.fullPathHash, time = pose.normalizedTime,
+                            blending = animator.IsInTransition(0) && next.fullPathHash != 0,
+                            next = next.fullPathHash, nextTime = next.normalizedTime,
+                            duration = transition.duration, progress = transition.normalizedTime,
+                            mirrored = animator.GetBool("Mirror"), speed = animator.speed
+                        };
+                    }
 
                 }
                 else

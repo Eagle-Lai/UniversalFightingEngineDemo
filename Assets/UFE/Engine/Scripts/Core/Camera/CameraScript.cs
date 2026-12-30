@@ -114,7 +114,38 @@ namespace UFE3D
                         newPosition.z = Mathf.Clamp(newPosition.z, -UFE.config.cameraOptions.maxZoom, -UFE.config.cameraOptions.minZoom);
                     }
 
-                    Camera.main.fieldOfView = Mathf.Lerp(Camera.main.fieldOfView, UFE.config.cameraOptions.initialFieldOfView, (float)UFE.fixedDeltaTime * movementSpeed);
+                    float framingFov = UFE.config.cameraOptions.initialFieldOfView;
+                    // Establish space for the shoulder vault during take-off.
+                    if ((player1.harbor && player1.harbor.FramingVault) ||
+                        (player2.harbor && player2.harbor.FramingVault))
+                    {
+                        newPosition.z = Mathf.Min(newPosition.z, Mathf.Max(-UFE.config.cameraOptions.maxZoom, -49f));
+                        newPosition.y += 4f;
+                        framingFov = Mathf.Max(21.5f, framingFov);
+                        float margin = Mathf.Min(8f, (rightBoundary - leftBoundary) * .25f);
+                        newPosition.x = Mathf.Clamp(newPosition.x, leftBoundary + margin, rightBoundary - margin);
+                    }
+                    // Provide headroom for the tall rigs and raised equipment,
+                    // including mixed matches. Keep the larger throw and vault views.
+                    if ((player1.harbor || player2.harbor) && framingFov < 15.75f)
+                    {
+                        newPosition.y += .44f;
+                        framingFov = 15.75f;
+                    }
+
+                    if (player1.harbor && player2.harbor &&
+                        (player1.harbor.FramingThrow || player2.harbor.FramingThrow))
+                    {
+                        // The regular camera interpolation eases in and out of the shot.
+                        float wide = Mathf.Max(-UFE.config.cameraOptions.maxZoom, -49f);
+                        newPosition.z = Mathf.Min(newPosition.z, wide);
+                        newPosition.y += 4f;
+                        framingFov = Mathf.Max(19.8f, framingFov);
+                        // Keep the training room side walls and floor in frame during a throw.
+                        float inset = Mathf.Min(7.5f, (rightBoundary - leftBoundary) * .25f);
+                        newPosition.x = Mathf.Clamp(newPosition.x, leftBoundary + inset, rightBoundary - inset);
+                    }
+                    Camera.main.fieldOfView = Mathf.Lerp(Camera.main.fieldOfView, framingFov, (float)UFE.fixedDeltaTime * movementSpeed);
                     Camera.main.transform.position = Vector3.Lerp(Camera.main.transform.position, newPosition, (float)UFE.fixedDeltaTime * movementSpeed);
                     Camera.main.transform.localRotation = Quaternion.Slerp(Camera.main.transform.localRotation, Quaternion.Euler(UFE.config.cameraOptions.initialRotation), (float)UFE.fixedDeltaTime * UFE.config.cameraOptions.movementSpeed);
 
@@ -133,6 +164,15 @@ namespace UFE3D
                 if (UFE.config.cameraOptions.enableLookAt)
                 {
                     Vector3 newLookAtPosition = ((player1.transform.position + player2.transform.position) / 2) + UFE.config.cameraOptions.rotationOffSet;
+
+                    if (UFE.config.gameplayType == GameplayType._2DFighter &&
+                        player1.harbor && player2.harbor &&
+                        (player1.harbor.FramingThrow || player2.harbor.FramingThrow))
+                    {
+                        float inset = Mathf.Min(7.5f, (rightBoundary - leftBoundary) * .25f);
+                        newLookAtPosition.x = Mathf.Clamp(newLookAtPosition.x, leftBoundary + inset, rightBoundary - inset);
+                        newLookAtPosition.y += .75f;
+                    }
 
                     if (UFE.config.cameraOptions.motionSensor != MotionSensor.None)
                     {
@@ -324,6 +364,8 @@ namespace UFE3D
 
         void OnDrawGizmos()
         {
+            // During scene unload the combat configuration can be released before the camera.
+            if (Camera.main == null || UFE.config == null || UFE.config.cameraOptions == null) return;
             Vector3 cameraLeftBounds = Camera.main.ViewportToWorldPoint(new Vector3(0, 0, -Camera.main.transform.position.z));
             Vector3 cameraRightBounds = Camera.main.ViewportToWorldPoint(new Vector3(1, 0, -Camera.main.transform.position.z));
 

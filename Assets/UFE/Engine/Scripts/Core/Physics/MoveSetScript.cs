@@ -256,7 +256,7 @@ namespace UFE3D
             }
         }
 
-        private void AttachAnimation(AnimationClip clip, string animName, Fix64 speed, WrapMode wrapMode, Fix64 length)
+        internal void AttachAnimation(AnimationClip clip, string animName, Fix64 speed, WrapMode wrapMode, Fix64 length)
         {
             if (clip == null) return;
             if (AnimationExists(animName)) return;
@@ -964,6 +964,7 @@ namespace UFE3D
 
         public MoveInfo GetMove(ButtonPress[] buttonPress, Fix64 charge, MoveInfo currentMove, bool inputUp, bool forceExecution)
         {
+            if (controlsScript.harbor)return null;
             if (buttonPress.Length > 0 &&
                 (UFE.currentFrame / (Fix64)UFE.config.fps) - lastTimePress <= controlsScript.myInfo._executionTiming)
             {
@@ -1021,60 +1022,79 @@ namespace UFE3D
             return null;
         }
 
-        private bool SearchMoveBuffer(string uniqueId, FrameLink[] frameLinks, int currentFrame)
+        private bool MatchesTarget(FrameLink link, string id)
         {
-            foreach (FrameLink frameLink in frameLinks)
+            if (link.useCharacterMoves)
             {
-                if ((currentFrame >= frameLink.activeFramesBegins && currentFrame <= frameLink.activeFramesEnds)
-                    || currentFrame >= (frameLink.activeFramesBegins - UFE.config.executionBufferTime)
-                    && currentFrame <= frameLink.activeFramesEnds && frameLink.allowBuffer)
-                {
-                    if (frameLink.useCharacterMoves)
-                    {
-                        foreach (CharacterSpecificMoves csMove in frameLink.characterSpecificMoves)
-                        {
-                            if (csMove.move != null && uniqueId == csMove.move.id && csMove.characterName == controlsScript.myInfo.characterName) return true;
-                        }
-                    }
-                    else
-                    {
-                        foreach (MoveInfo move in frameLink.linkableMoves)
-                        {
-                            if (move != null && uniqueId == move.id) return true;
-                        }
-                    }
-                }
+                foreach (CharacterSpecificMoves entry in link.characterSpecificMoves)
+                    if (entry.move != null && entry.move.id == id && entry.characterName == controlsScript.myInfo.characterName)
+                        return true;
             }
+            else
+            {
+                foreach (MoveInfo target in link.linkableMoves)
+                    if (target != null && target.id == id) return true;
+            }
+            return false;
+        }
 
+        private bool SearchMoveBuffer(string uniqueId, FrameLink[] frameLinks, int currentFrame, bool extraAirMove = false)
+        {
+            foreach (FrameLink link in frameLinks)
+            {
+                if (extraAirMove && (link.airLink != AirLinkMode.ExtraOnConfirm || link.linkType != LinkType.HitConfirm))
+                    continue;
+
+                int early = link.allowBuffer ? UFE.config.executionBufferTime : 0;
+                if (currentFrame >= link.activeFramesBegins - early && currentFrame <= link.activeFramesEnds
+                    && MatchesTarget(link, uniqueId)) return true;
+            }
             return false;
         }
 
         public bool SearchMove(string uniqueId, FrameLink[] frameLinks, bool ignoreConditions = false)
         {
-            foreach (FrameLink frameLink in frameLinks)
+            foreach (FrameLink link in frameLinks)
             {
-                if (frameLink.cancelable)
-                {
-                    if (ignoreConditions && !frameLink.ignorePlayerConditions) continue;
-
-                    if (frameLink.useCharacterMoves)
-                    {
-                        foreach (CharacterSpecificMoves csMove in frameLink.characterSpecificMoves)
-                        {
-                            if (csMove.move != null && uniqueId == csMove.move.id && csMove.characterName == controlsScript.myInfo.characterName) return true;
-                        }
-                    }
-                    else
-                    {
-                        foreach (MoveInfo move in frameLink.linkableMoves)
-                        {
-                            if (move != null && uniqueId == move.id) return true;
-                        }
-                    }
-                }
+                if (!link.cancelable || (ignoreConditions && !link.ignorePlayerConditions)) continue;
+                if (MatchesTarget(link, uniqueId)) return true;
             }
-
             return false;
+        }
+
+        // Special inputs belong to the source move. Never let one turn into a free attack on expiry.
+        internal bool HasAirLink(MoveInfo source, MoveInfo target, AirLinkMode mode, bool requireOpen)
+        {
+            if (source == null || target == null) return false;
+            foreach (FrameLink link in source.frameLinks)
+            {
+                if (link.airLink != mode || (requireOpen && !link.cancelable)) continue;
+                if (mode == AirLinkMode.ExtraOnConfirm && link.linkType != LinkType.HitConfirm) continue;
+                if (MatchesTarget(link, target.id)) return true;
+            }
+            return false;
+        }
+
+        internal bool CanResolveAirLink(MoveInfo source, MoveInfo target)
+        {
+            if (source == null || controlsScript.Physics.IsGrounded()) return true;
+            if (HasAirLink(source, target, AirLinkMode.OnLanding, false)) return false;
+
+            // A different window to the same target cannot spend the extra move.
+            if (totalAirMoves < controlsScript.myInfo.possibleAirMoves
+                || !HasAirLink(source, target, AirLinkMode.ExtraOnConfirm, false)) return true;
+
+            return totalAirMoves == controlsScript.myInfo.possibleAirMoves && totalAirMoves > 0
+                && source.id != target.id && HasAirLink(source, target, AirLinkMode.ExtraOnConfirm, true);
+        }
+
+        internal bool CanLandInto(MoveInfo source, MoveInfo target)
+        {
+            return source != null && source.cancelMoveWhenLanding && source.landingMoveLink == null
+                && UFE.config.executionBufferType == ExecutionBufferType.OnlyMoveLinks
+                && target != null && target.selfConditions.possibleMoveStates.Length == 1
+                && target.selfConditions.possibleMoveStates[0].possibleState == PossibleStates.Stand
+                && HasAirLink(source, target, AirLinkMode.OnLanding, true);
         }
 
         private bool searchMove(string uniqueId, MoveInfo[] moves)
@@ -1099,6 +1119,7 @@ namespace UFE3D
 
         public bool ValidateMoveExecution(MoveInfo move)
         {
+            if (controlsScript.harbor && !controlsScript.harbor.CanUse(move))return false;
             if (!searchMove(move.id, attackMoves)) return false;
             if (!ValidateMoveStances(move.selfConditions, controlsScript, true)) return false;
             if (!ValidateMoveStances(move.opponentConditions, controlsScript.opControlsScript)) return false;
@@ -1283,7 +1304,14 @@ namespace UFE3D
             return true;
         }
 
-        private MoveInfo TestMoveExecution(MoveInfo move, MoveInfo currentMove, ButtonPress[] buttonPress, bool inputUp, bool fromSequence = false, bool forceExecution = false)
+        internal MoveInfo HarborInput(MoveInfo move,MoveInfo current)
+        {
+            if(!controlsScript.harbor||!controlsScript.harbor.CanUse(move))return null;
+            if(current!=null && !SearchMove(move.id,current.frameLinks))return null;
+            return TestMoveExecution(move,current,move.defaultInputs.buttonExecution,false,false,false,true);
+        }
+
+        private MoveInfo TestMoveExecution(MoveInfo move, MoveInfo currentMove, ButtonPress[] buttonPress, bool inputUp, bool fromSequence = false, bool forceExecution = false, bool harborParsed = false)
         {
             if (!CheckMeterRequirements(move.selfConditions.meterRequirements, controlsScript)) return null;
             if (!CheckMeterRequirements(move.opponentConditions.meterRequirements, controlsScript.opControlsScript)) return null;
@@ -1294,7 +1322,7 @@ namespace UFE3D
 
 
             // Look for Projectiles On Screen
-            if (move.projectiles.Length > 0 && controlsScript.projectiles.Count > 0)
+            if (move.projectiles.Length > 0 && controlsScript.projectiles.Count > 0 && !(harborParsed && controlsScript.harbor.Redirect(move)))
             {
                 int totalOnScreen = 0;
                 foreach (ProjectileMoveScript pScript in controlsScript.projectiles)
@@ -1329,13 +1357,15 @@ namespace UFE3D
 
             if (currentMove == null || (currentMove != null && !SearchMove(move.id, currentMove.frameLinks, true)))
             {
-                if (!ValidateMoveStances(move.selfConditions, controlsScript)) return null;
+                // Only defer the standing check for an open landing link. ResolveMove checks it again.
+                if (!ValidateMoveStances(move.selfConditions, controlsScript)
+                    && (controlsScript.Physics.IsGrounded() || !CanLandInto(currentMove, move))) return null;
                 if (!ValidateMoveStances(move.opponentConditions, controlsScript.opControlsScript)) return null;
                 if (!ValidadeBasicMove(move.selfConditions, controlsScript)) return null;
                 if (!ValidadeBasicMove(move.opponentConditions, controlsScript.opControlsScript)) return null;
             }
 
-            if (!CompareSequence(move.defaultInputs, buttonPress, inputUp, fromSequence, true)
+            if (!harborParsed && !CompareSequence(move.defaultInputs, buttonPress, inputUp, fromSequence, true)
                 && !CompareSequence(move.altInputs, buttonPress, inputUp, fromSequence, false)) return null;
 
 
@@ -1354,7 +1384,14 @@ namespace UFE3D
                 if ((controlsScript.currentState == PossibleStates.NeutralJump ||
                     controlsScript.currentState == PossibleStates.ForwardJump ||
                     controlsScript.currentState == PossibleStates.BackJump) &&
-                    totalAirMoves >= controlsScript.myInfo.possibleAirMoves) return null;
+                    totalAirMoves >= controlsScript.myInfo.possibleAirMoves)
+                {
+                    // Permit buffering, not execution. The matching confirmation must still open in ResolveMove.
+                    if (totalAirMoves == 0 || totalAirMoves != controlsScript.myInfo.possibleAirMoves
+                        || currentMove == null || currentMove.id == move.id
+                        || UFE.config.executionBufferType != ExecutionBufferType.OnlyMoveLinks
+                        || !SearchMoveBuffer(move.id, currentMove.frameLinks, currentMove.currentFrame, true)) return null;
+                }
 
                 MoveInfo newMove = InstantiateMove(move);
                 return newMove;

@@ -804,7 +804,10 @@ public class PhysicsScript : MonoBehaviour
                     moveDirection = 0;
                     horizontalJumpForce = 0;
 
-                    if (!controlScript.isDead && controlScript.currentMove != null && controlScript.currentMove.cancelMoveWhenLanding)
+                    // A valid landing input keeps its source until the next normal ResolveMove.
+                    bool pendingLink = controlScript.storedMove != null && controlScript.storedMoveTime > UFE.fixedDeltaTime
+                        && moveSetScript.CanLandInto(controlScript.currentMove, controlScript.storedMove);
+                    if (!controlScript.isDead && controlScript.currentMove != null && controlScript.currentMove.cancelMoveWhenLanding && !pendingLink)
                     {
                         MoveInfo link = controlScript.currentMove.landingMoveLink;
                         controlScript.KillCurrentMove();
@@ -983,7 +986,9 @@ public class PhysicsScript : MonoBehaviour
                     if (airAnimation.autoSpeed)
                     {
                         string animName = moveSetScript.GetAnimationString(airAnimation, 0);
-                        moveSetScript.SetAnimationNormalizedSpeed(animName, moveSetScript.GetCurrentAnimationLength() / airTime);
+                        // PlayBasicMove skips missing clips. Only retime a clip that is registered.
+                        if (moveSetScript.AnimationExists(animName))
+                            moveSetScript.SetAnimationNormalizedSpeed(animName, moveSetScript.GetCurrentAnimationLength() / airTime);
                     }
                 }
 
@@ -1059,7 +1064,8 @@ public class PhysicsScript : MonoBehaviour
                     if (airAnimation.autoSpeed)
                     {
                         string animName = moveSetScript.GetAnimationString(airAnimation, 0);
-                        moveSetScript.SetAnimationNormalizedSpeed(animName, moveSetScript.GetAnimationLength(animName) / airTime);
+                        if (moveSetScript.AnimationExists(animName))
+                            moveSetScript.SetAnimationNormalizedSpeed(animName, moveSetScript.GetAnimationLength(animName) / airTime);
                     }
                 }
             }
