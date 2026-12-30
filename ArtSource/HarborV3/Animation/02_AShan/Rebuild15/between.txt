@@ -1,0 +1,19 @@
+using System.IO;
+if(!Application.isPlaying)return "stopped";
+var d=Object.FindObjectOfType<AShanMotionDesk>();
+var sm=d.actor.GetComponent<SkinnedMeshRenderer>();
+var file="ArtSource/HarborV3/Animation/02_AShan/Rebuild15/";
+var src=File.ReadAllLines(file+"FingerSub.csv").Skip(1).ToArray();
+var mesh=new Mesh();var pts=new List<Vector3>();
+int lo=0,hi=10901;var log=new List<string>();
+try{
+d.testing=true;using var full=File.Create("Temp/AShanRebuild15Between.bin");var buf=new byte[40571*12];var verts=new Vector3[40571];
+for(int j=lo;j<hi;j++){
+var s=src[j].Split(',');var r=d.rows.First(q=>q.id==s[0]);
+float t=float.Parse(s[1],System.Globalization.CultureInfo.InvariantCulture);
+d.Sample(d.actor,r,t);sm.BakeMesh(mesh);mesh.GetVertices(pts);pts.CopyTo(verts);var pin=System.Runtime.InteropServices.GCHandle.Alloc(verts,System.Runtime.InteropServices.GCHandleType.Pinned);try{System.Runtime.InteropServices.Marshal.Copy(pin.AddrOfPinnedObject(),buf,0,buf.Length);}finally{pin.Free();}full.Write(buf,0,buf.Length);float floor=10;int id=0;
+for(int k=0;k<pts.Count;k++){if(pts[k].y<floor){floor=pts[k].y;id=k;}}
+log.Add(s[0]+","+s[1]+","+(floor*100)+","+id);}
+File.WriteAllLines(file+"AllGround"+lo+".csv",log);
+return log.Count;
+}finally{d.testing=false;d.Draw();Object.Destroy(mesh);}

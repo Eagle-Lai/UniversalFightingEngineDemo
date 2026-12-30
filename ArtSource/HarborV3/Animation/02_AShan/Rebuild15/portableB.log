@@ -1,0 +1,13 @@
+HTML links 421
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rebuild15/Before/Portability15/02_AShan/02_AShan.ma line 105950: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.061 �롣
+CHECK 02_AShan.ma {'exportBones': 0, 'solverJoints': 0, 'skins': 0, 'keys': 0, 'textures': 4, 'unresolved': []}
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rebuild15/Before/Portability15/02_AShan/Rig.ma line 151847: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.23 �롣
+CHECK Rig.ma {'exportBones': 83, 'solverJoints': 12, 'skins': 68, 'keys': 0, 'textures': 4, 'unresolved': []}
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rebuild15/Before/Portability15/02_AShan/Motion.ma line 485318: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.56 �롣
+CHECK Motion.ma {'exportBones': 83, 'solverJoints': 0, 'skins': 68, 'keys': 1404759, 'textures': 4, 'unresolved': []}
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rebuild15/Before/Portability15/02_AShan/Review15.ma line 158983: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.2 �롣
+CHECK Review15.ma {'exportBones': 83, 'solverJoints': 0, 'skins': 68, 'keys': 60258, 'textures': 4, 'unresolved': []}

@@ -1,0 +1,37 @@
+using System.IO;
+using UnityEngine.SceneManagement;
+if(!Application.isPlaying||SceneManager.GetActiveScene().name!="AShanReview")return "not active";
+var go=Object.FindObjectsOfType<Animator>().Single(x=>x.gameObject.name=="02_AShan").gameObject;
+var a=go.GetComponent<Animator>();a.cullingMode=AnimatorCullingMode.AlwaysAnimate;a.applyRootMotion=false;
+var sk=go.GetComponent<SkinnedMeshRenderer>();var mesh=new Mesh();var verts=new List<Vector3>();
+var log=new List<string>();int missing=0,outside=0;
+var holder=new GameObject("Review15Capture");holder.transform.SetParent(sk.transform,false);
+var filter=holder.AddComponent<MeshFilter>();var rend=holder.AddComponent<MeshRenderer>();rend.sharedMaterial=sk.sharedMaterial;
+var cameraObj=new GameObject("Review15Camera");var cam=cameraObj.AddComponent<Camera>();cam.enabled=false;
+var rt=RenderTexture.GetTemporary(640,720,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.Default,4);var prev=RenderTexture.active;
+var img=new Texture2D(640,720,TextureFormat.RGB24,false);cam.targetTexture=rt;cam.orthographic=true;cam.orthographicSize=1.02f;
+cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.18f,.23f,.28f);
+var dir="ArtSource/HarborV3/Animation/02_AShan/Rebuild15/ReviewShots/";Directory.CreateDirectory(dir);
+var centre=new Vector3(0,.90f,.09f);var speed=a.speed;var cull=a.cullingMode;
+void Shot(int t,string prefix,Vector3 from){
+ cam.transform.position=centre+from.normalized*3;cam.transform.LookAt(centre);cam.Render();
+ RenderTexture.active=rt;img.ReadPixels(new Rect(0,0,640,720),0,0);img.Apply();File.WriteAllBytes(dir+prefix+t.ToString("000")+".jpg",img.EncodeToJPG(94));}
+try{
+ a.speed=0;
+ a.Rebind();a.Update(0);var clip=a.runtimeAnimatorController.animationClips[0];
+ using var file=new BinaryWriter(File.Create("Temp/AShanRebuild15Stress.bin"));
+ for(int t=0;t<121;t++){
+ a.Play("Base Layer.AShan_Stress",0,Mathf.Clamp01(t/(60f*clip.length)));a.Update(0);
+ if(!a.GetCurrentAnimatorStateInfo(0).IsName("Base Layer.AShan_Stress"))missing++;
+ sk.BakeMesh(mesh);mesh.GetVertices(verts);
+ mesh.RecalculateBounds();filter.sharedMesh=mesh;sk.enabled=false;
+ Shot(t,"R",new Vector3(.86f,.20f,.54f));
+ if(t%10==0||t==44||t==53||t==68){Shot(t,"Front",Vector3.forward);Shot(t,"Side",Vector3.right);}
+ sk.enabled=true;
+ int errors=0;float floor=10;
+ foreach(var v in verts){if(!sk.localBounds.Contains(v))errors++;floor=Math.Min(floor,v.y);file.Write(v.x);file.Write(v.y);file.Write(v.z);}
+ outside+=errors;log.Add((t+1)+","+verts.Count+","+errors+","+floor);
+ }
+ File.WriteAllLines("ArtSource/HarborV3/Animation/02_AShan/Rebuild15/StressPlay.csv",log);
+ return "Stress "+clip.length+" "+clip.frameRate+" "+log.Count+" missing "+missing+" outside "+outside+" "+verts.Count;
+}finally{sk.enabled=true;a.speed=speed;a.cullingMode=cull;holder.SetActive(false);Object.Destroy(holder);cam.targetTexture=null;RenderTexture.active=prev;RenderTexture.ReleaseTemporary(rt);Object.Destroy(img);Object.Destroy(cameraObj);Object.Destroy(mesh);}

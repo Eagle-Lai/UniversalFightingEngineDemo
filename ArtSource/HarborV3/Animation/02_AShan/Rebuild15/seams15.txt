@@ -1,0 +1,21 @@
+using System.IO;
+var d=Object.FindObjectOfType<AShanMotionDesk>();d.testing=true;
+try{
+var bones=d.actor.GetComponentsInChildren<Transform>().Where(t=>t.name.StartsWith("J_")).ToArray();
+var log=new List<string>();
+Vector3[] Snap(string id,int frame){
+ var r=d.rows.First(x=>x.id==id);
+ d.Sample(d.actor,r,frame<0?r.total:frame);
+ return bones.Select(x=>d.actor.transform.InverseTransformPoint(x.position)*100f).ToArray();
+}
+float Dist(Vector3[] a,Vector3[] b,float cm=0)=>a.Zip(b,(x,y)=>Vector3.Distance(x,y+Vector3.forward*cm)).Max();
+foreach(var r in d.rows.Where(r=>r.loop||r.id=="59"||r.id=="60")){
+ var first=Snap(r.id,1); var last=Snap(r.id,-1);
+ var a=r.id=="59"?"AS00":r.id=="60"?"BS00":r.id;
+ var b=r.id=="59"?"BS00":r.id=="60"?"AS00":r.id;
+ log.Add(r.id+","+Dist(first,Snap(a,1))+","+Dist(last,Snap(b,1),r.travelCm));
+}
+File.WriteAllLines("ArtSource/HarborV3/Animation/02_AShan/Rebuild15/JointPlay/seams.csv",log);
+var missing=d.links.Count(x=>!d.rows.Any(r=>r.key==x.key));var comps=d.actor.GetComponentsInChildren<Component>(true);
+return new {seams=log.Count,bones=bones.Length,refs=d.links.Length,missing,components=comps.Count(x=>!x),gpu=SystemInfo.graphicsDeviceName,quality=QualitySettings.skinWeights.ToString(),version=Application.unityVersion};
+}finally{d.testing=false;d.Draw();}

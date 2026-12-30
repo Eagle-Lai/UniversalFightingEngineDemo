@@ -1,0 +1,12 @@
+HTML links 421
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rebuild15/Before/Portability15/02_AShan/02_AShan.ma line 105950: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.071 �롣
+CHECK 02_AShan.ma {'bones': 0, 'skins': 0, 'keys': 0, 'textures': 4, 'unresolved': []}
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rebuild15/Before/Portability15/02_AShan/Rig.ma line 151847: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.24 �롣
+CHECK Rig.ma {'bones': 95, 'skins': 68, 'keys': 0, 'textures': 4, 'unresolved': []}
+Traceback (most recent call last):
+  File "D:\UniversalFightingEngineDemo\ArtSource\HarborV3\Animation\02_AShan\Rebuild15\portable15.py", line 35, in <module>
+    if f!='02_AShan.ma':assert len(bones)==83 and len(skins)==68
+                                                  ^^^^^^^^^^^^^^
+AssertionError
