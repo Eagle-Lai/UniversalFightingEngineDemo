@@ -1,0 +1,79 @@
+[FinalPlayer]
+Assets\Mobile\MobileInput.cs(9,9): warning CS0108: 'MobileInput.buttons' hides inherited member 'AbstractInputController.buttons'. Use the new keyword if hiding was intended.
+Build Finished, Result: Success.
+COURT_BUILD Succeeded size=493282814 errors=0 warnings=1
+
+[Final16]
+COURT_START 1280x720 GPU=Intel(R) Arc(TM) 130T GPU (16GB) API=Direct3D11 Unity=2022.3.62f2c1 quality=PC page=Home 
+COURT_CASE Mode1 Battle Demo 3D Fighter (Type 1) p=(0.00, 4.00, -15.00) rot=(1.91, 0.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=LuShu,ChenZhong stages=1
+COURT_RESOURCE Mode1 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_TIMING Mode1 samples=120 renderAvg=3.482 renderMedian=3.416 renderP95=4.324 renderMax=5.157 frameAvg=13.198 frameP95=13.971ms page=Battle
+COURT_CASE Mode2 Battle Demo 3D Fighter (Type 2) p=(-14.77, 10.00, -2.60) rot=(18.43, 80.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode2 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_TIMING Mode2 samples=120 renderAvg=3.536 renderMedian=3.471 renderP95=4.289 renderMax=5.191 frameAvg=13.132 frameP95=13.808ms page=Battle
+COURT_CASE Mode3 Battle Demo 3D Arena p=(-0.04, 15.98, -39.92) rot=(17.36, 359.99, 0.00) fov=20.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(3.66, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode3 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (3.83, 0.00, 1.00, 0.00)
+COURT_TIMING Mode3 samples=120 renderAvg=3.575 renderMedian=3.582 renderP95=4.314 renderMax=6.817 frameAvg=13.092 frameP95=13.725ms page=Battle
+COURT_CASE Mode0 Practice Demo 2D Fighter p=(0.00, 9.00, -46.00) rot=(6.82, 0.00, 0.00) fov=12.000 far=100 me=(-5.00, 0.00, 0.00) foe=(5.00, 0.00, 0.00) skins=ChenZhong,LuShu stages=0
+COURT_CASE Training Practice Demo 3D Fighter (Type 1) p=(0.00, 4.00, -15.00) rot=(1.91, 0.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=LuShu,ChenZhong stages=1
+COURT_RESOURCE Training y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Reset Practice Demo 3D Fighter (Type 1) p=(0.00, 4.00, -15.00) rot=(1.91, 0.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=LuShu,ChenZhong stages=1
+COURT_RESOURCE Reset y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_PRACTICE Practice fails=0
+COURT_COMPLETE fails=0 path=<workspace>\SunCourt\Final16
+
+[FinalWide]
+COURT_START 1600x720 GPU=Intel(R) Arc(TM) 130T GPU (16GB) API=Direct3D11 Unity=2022.3.62f2c1 quality=PC page=Home 
+COURT_CASE Mode1 Battle Demo 3D Fighter (Type 1) p=(0.00, 4.00, -15.00) rot=(1.91, 0.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=LuShu,ChenZhong stages=1
+COURT_RESOURCE Mode1 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Mode2 Battle Demo 3D Fighter (Type 2) p=(-14.77, 10.00, -2.60) rot=(18.43, 80.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode2 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Mode3 Battle Demo 3D Arena p=(-0.04, 15.98, -39.92) rot=(17.36, 359.99, 0.00) fov=20.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(3.66, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode3 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (3.83, 0.00, 1.00, 0.00)
+COURT_CASE Mode0 Practice Demo 2D Fighter p=(0.00, 9.00, -46.00) rot=(6.82, 0.00, 0.00) fov=12.000 far=100 me=(-5.00, 0.00, 0.00) foe=(5.00, 0.00, 0.00) skins=ChenZhong,LuShu stages=0
+COURT_COMPLETE fails=0 path=<workspace>\SunCourt\FinalWide
+
+[Final43]
+COURT_START 1280x960 GPU=Intel(R) Arc(TM) 130T GPU (16GB) API=Direct3D11 Unity=2022.3.62f2c1 quality=PC page=Home 
+COURT_CASE Mode1 Battle Demo 3D Fighter (Type 1) p=(0.00, 4.00, -15.00) rot=(1.91, 0.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=LuShu,ChenZhong stages=1
+COURT_RESOURCE Mode1 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Mode2 Battle Demo 3D Fighter (Type 2) p=(-14.77, 10.00, -2.60) rot=(18.43, 80.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode2 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Mode3 Battle Demo 3D Arena p=(-0.04, 15.98, -39.92) rot=(17.36, 359.99, 0.00) fov=20.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(3.66, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode3 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=0 receivers=(-4.00, 0.00, 1.00, 0.00) (3.83, 0.00, 1.00, 0.00)
+COURT_CASE Mode0 Practice Demo 2D Fighter p=(0.00, 9.00, -46.00) rot=(6.82, 0.00, 0.00) fov=15.955 far=100 me=(-5.00, 0.00, 0.00) foe=(5.00, 0.00, 0.00) skins=ChenZhong,LuShu stages=0
+COURT_COMPLETE fails=0 path=<workspace>\SunCourt\Final43
+
+[AndroidCheck2]
+COURT_MOBILE Android Vulkan,OpenGLES3 renderers=6
+COURT_ANDROID Balustrade 256x32 ASTC_RGB_6x6 mips=9 read=False bytes=5760
+COURT_ANDROID Taiji 4096x4096 ASTC_RGB_6x6 mips=13 read=False bytes=9961536
+COURT_ANDROID Blossom 4096x1024 ASTC_RGB_6x6 mips=13 read=False bytes=2497728
+COURT_ANDROID CloudSea 4096x512 ASTC_RGB_6x6 mips=13 read=False bytes=1256192
+COURT_ANDROID Pines 2048x512 ASTC_RGB_6x6 mips=12 read=False bytes=629040
+Assets\Mobile\MobileInput.cs(9,9): warning CS0108: 'MobileInput.buttons' hides inherited member 'AbstractInputController.buttons'. Use the new keyword if hiding was intended.
+Warning! Using more than 1 pixel lights on a mobile device may decrease performance severely. You can change the mobile quality settings in 'Project Settings -> Quality Settings'.
+COURT_SHADER Assets/SunCourt/Shaders/Petals.shader
+COURT_SHADER Assets/SunCourt/Shaders/CarvedStone.shader
+COURT_SHADER Assets/SunCourt/Shaders/Garden.shader
+COURT_SHADER Assets/SunCourt/Shaders/Stone.shader
+COURT_MOBILE_OK textureBytes=14350256 bundleBytes=12152604 dependencies=19
+
+[AndroidViews2]
+COURT_START 640x480 GPU=Intel(R) Arc(TM) 130T GPU (16GB) API=Direct3D11 Unity=2022.3.62f2c1 quality=Mobile page=Home 
+COURT_CASE Mode1 Battle Demo 3D Fighter (Type 1) p=(0.00, 4.00, -15.00) rot=(1.91, 0.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=LuShu,ChenZhong stages=1
+COURT_RESOURCE Mode1 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=28703912 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Mode2 Battle Demo 3D Fighter (Type 2) p=(-14.77, 10.00, -2.60) rot=(18.43, 80.00, 0.00) fov=40.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(4.00, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode2 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=28703912 receivers=(-4.00, 0.00, 1.00, 0.00) (4.00, 0.00, 1.00, 0.00)
+COURT_CASE Mode3 Battle Demo 3D Arena p=(-0.08, 15.96, -39.85) rot=(17.36, 359.98, 0.00) fov=20.000 far=1000 me=(-4.00, 0.00, 0.00) foe=(3.48, 0.00, 0.00) skins=ChenZhong,ChenZhong stages=1
+COURT_RESOURCE Mode3 y=0 diameter=82.48 renderers=6 tris=11308 maps=5 textureBytes=28703912 receivers=(-4.00, 0.00, 1.00, 0.00) (3.66, 0.00, 1.00, 0.00)
+COURT_CASE Mode0 Practice Demo 2D Fighter p=(0.00, 9.00, -46.00) rot=(6.82, 0.00, 0.00) fov=15.955 far=100 me=(-5.00, 0.00, 0.00) foe=(5.00, 0.00, 0.00) skins=ChenZhong,LuShu stages=0
+COURT_COMPLETE fails=0 path=<workspace>\SunCourt\Mobile2
+
+[Rebake]
+Assets\Mobile\MobileInput.cs(9,9): warning CS0108: 'MobileInput.buttons' hides inherited member 'AbstractInputController.buttons'. Use the new keyword if hiding was intended.
+PLATE CloudSea 4096x512
+PLATE Blossom 4096x1024
+PLATE Pines 2048x512
+PLATE Taiji 4096x4096
+BAKE_OK
