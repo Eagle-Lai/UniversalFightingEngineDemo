@@ -1,0 +1,21 @@
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework17/Before/02_AShan.ma line 105950: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.072 �롣
+CHECK 02_AShan 2025 0 0 film
+CHECK arm_L 864 840 900 0 0.0
+CHECK arm_R 864 840 900 0 0.0
+CHECK trousers_L 1388 1364 1498 0 0.0
+CHECK trousers_R 1388 1364 1498 0 0.0
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework17/Before/Rig.ma line 152043: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.29 �롣
+CHECK Rig 2025 99 68 ntscf
+CHECK arm_L 864 840 900 0 0.0
+CHECK arm_R 864 840 900 0 0.0
+CHECK trousers_L 1388 1364 1498 0 0.0
+CHECK trousers_R 1388 1364 1498 0 0.0
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework17/Before/Motion.ma line 509056: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.66 �롣
+CHECK Motion 2025 87 68 ntscf
+CHECK arm_L 864 840 900 0 7.626677700045548e-06
+CHECK arm_R 864 840 900 0 7.628882912058543e-06
+CHECK trousers_L 1388 1364 1498 0 3.8140169920097833e-06
+CHECK trousers_R 1388 1364 1498 0 3.8122468879464577e-06
