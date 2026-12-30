@@ -1,0 +1,35 @@
+using UnityEngine;
+using UFE3D;
+using System.IO;
+using System.Collections.Generic;
+string source="ArtSource/HarborV3/Animation/02_AShan/Stage22/",root="Assets/New_Model/HarborV3/02_AShan/Moves02/";
+if(Application.isPlaying||EditorApplication.isCompiling)return "busy";
+var log=new List<string>();
+var rows=File.ReadAllLines(source+"Victim24.csv").Skip(1).Select(l=>l.Split(',')).ToArray();if(rows.Length!=24)return "count";
+foreach(var group in rows.GroupBy(r=>r[0].Split('_')[1])){
+ var unit=group.First()[0].Split(new[]{"_V02"},StringSplitOptions.None)[0];
+ var dst=root+unit+"_V02.fbx";
+ File.Copy(source+"V02/"+unit+".fbx",dst,true);AssetDatabase.ImportAsset(dst,ImportAssetOptions.ForceSynchronousImport);
+ var imp=(ModelImporter)AssetImporter.GetAtPath(dst);imp.animationType=ModelImporterAnimationType.Generic;imp.avatarSetup=ModelImporterAvatarSetup.CreateFromThisModel;imp.animationCompression=ModelImporterAnimationCompression.Off;
+ imp.importAnimation=true;imp.importCameras=false;imp.importLights=false;imp.materialImportMode=ModelImporterMaterialImportMode.None;
+ var take=imp.defaultClipAnimations.First().takeName;
+ imp.clipAnimations=group.Select(r=>new ModelImporterClipAnimation{name=r[0],takeName=take,firstFrame=int.Parse(r[1]),lastFrame=int.Parse(r[1])+int.Parse(r[2]),loopTime=false,keepOriginalPositionY=true,keepOriginalPositionXZ=true,keepOriginalOrientation=true}).ToArray();
+ imp.SaveAndReimport();
+ var clips=AssetDatabase.LoadAllAssetsAtPath(dst).OfType<AnimationClip>().Where(c=>c.name.StartsWith(unit+"_V02")).ToArray();
+ if(clips.Length!=4)throw new Exception(unit+" clip count "+clips.Length);
+ var path=AssetDatabase.GetAssetPath(Resources.Load<GameObject>("_2DFighter/Characters/"+group.Key));
+ var model=PrefabUtility.LoadPrefabContents(path);
+ try{
+ var bank=model.GetComponent<HarborReactions>();
+ var old=bank.victims.Where(c=>!c.name.Contains("_V02")).ToArray();
+ var hip=model.GetComponentsInChildren<Transform>(true).Single(x=>x.name=="J_pelvis");
+ foreach(var clip in clips){
+ var r=group.Single(v=>v[0]==clip.name);if(Mathf.Abs(clip.length*60-int.Parse(r[2]))>.03f)throw new Exception(clip.name+" "+clip.length);
+ clip.SampleAnimation(model,0);var p=hip.position;clip.SampleAnimation(model,(int.Parse(r[3])-1)/60f);var q=hip.position;
+ if(Vector3.Distance(p,q)<.1f)throw new Exception(clip.name+" no movement");log.Add(clip.name+","+clip.length+","+Vector3.Distance(p,q));}
+ }finally{PrefabUtility.UnloadPrefabContents(model);}
+ model=PrefabUtility.LoadPrefabContents(path);
+ try{var bank=model.GetComponent<HarborReactions>();bank.victims=bank.victims.Where(c=>!c.name.Contains("_V02")).Concat(clips).ToArray();PrefabUtility.SaveAsPrefabAsset(model,path,out var saved);if(!saved)throw new Exception(path);}
+ finally{PrefabUtility.UnloadPrefabContents(model);}
+}
+File.WriteAllLines(source+"ReceiverImport.csv",log);return log.Count;

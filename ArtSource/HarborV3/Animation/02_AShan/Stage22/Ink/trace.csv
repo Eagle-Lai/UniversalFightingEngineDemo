@@ -1,0 +1,87 @@
+-1,,667,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),10.00
+0,21,667,setup,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.36
+0,21,670,edge21,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.40
+0,21,670,sendF,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.40
+0,21,671,state,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.40
+0,21,671,send,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.40
+0,21,672,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.40
+0,21,673,state,,AShan_21(Clone),0,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.40
+0,21,677,hand(1.25| 5.49| 0.66)chest(1.15| 3.57| 0.20)radius0.8,,AShan_21(Clone),4,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.40
+0,21,678,state,,AShan_C21(Clone),0,0,,Stance1,02_AShan_C21(Clone),09_MoChao_AS00(Clone),2.40
+0,21,681,state,,AShan_C21(Clone),2,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+0,21,691,pair,,AShan_C21(Clone),12,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+0,21,693,hit1_AShan_C21(Clone),,AShan_C21(Clone),15,1,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+0,21,721,state,,,,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+0,21,721,end,,,,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+0,21,722,state,,,,0,,Stance1,02_AShan_C21(Clone),09_MoChao_AS00(Clone),5.84
+1,21,740,setup,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.47
+1,21,743,edge21,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.47
+1,21,743,sendF,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.47
+1,21,744,state,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.47
+1,21,744,send,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.47
+1,21,745,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.47
+1,21,746,state,,AShan_21(Clone),0,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+1,21,750,hand(1.22| 5.49| 0.66)chest(1.33| 3.46| 0.20)radius0.8,,AShan_21(Clone),4,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+1,21,751,hand(1.23| 5.49| 0.66)chest(1.34| 3.45| 0.19)radius0.8,,AShan_21(Clone),5,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+1,21,752,hand(1.23| 5.49| 0.67)chest(1.35| 3.44| 0.19)radius0.8,,AShan_21(Clone),6,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+1,21,753,hand(1.23| 5.49| 0.68)chest(1.36| 3.44| 0.19)radius0.8,,AShan_21(Clone),7,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+1,21,775,state,,,,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+1,21,775,end,,,,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.47
+2,21,793,setup,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.57
+2,21,797,edge21,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.57
+2,21,797,sendF,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.57
+2,21,798,state,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.57
+2,21,798,send,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.57
+2,21,799,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.57
+2,21,800,state,,AShan_21(Clone),0,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.57
+2,21,804,hand(1.17| 5.49| 0.66)chest(1.14| 3.80| 0.10)radius0.8,,AShan_21(Clone),4,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.57
+2,21,805,state,,AShan_C21(Clone),0,0,,Stance1,02_AShan_C21(Clone),09_MoChao_AS00(Clone),2.57
+2,21,808,state,,AShan_C21(Clone),2,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+2,21,818,pair,,AShan_C21(Clone),12,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+2,21,820,hit1_AShan_C21(Clone),,AShan_C21(Clone),15,1,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+2,21,848,state,,,,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+2,21,848,end,,,,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+2,21,849,state,,,,0,,Stance1,02_AShan_C21(Clone),09_MoChao_AS00(Clone),5.84
+3,21,866,setup,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.68
+3,21,870,edge21,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.68
+3,21,870,sendF,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.68
+3,21,872,state,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.68
+3,21,872,send,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.68
+3,21,872,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.68
+3,21,874,state,,AShan_21(Clone),0,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,878,hand(1.11| 5.49| 0.66)chest(1.44| 3.45| 0.19)radius0.8,,AShan_21(Clone),4,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,879,hand(1.12| 5.49| 0.66)chest(1.45| 3.44| 0.19)radius0.8,,AShan_21(Clone),5,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,880,hand(1.12| 5.49| 0.67)chest(1.46| 3.44| 0.19)radius0.8,,AShan_21(Clone),6,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,881,hand(1.12| 5.49| 0.68)chest(1.47| 3.43| 0.18)radius0.8,,AShan_21(Clone),7,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,882,hand(1.12| 5.48| 0.71)chest(1.48| 3.43| 0.18)radius0.8,,AShan_21(Clone),8,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,903,state,,,,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+3,21,903,end,,,,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.68
+4,21,921,setup,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.78
+4,21,925,edge21,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.78
+4,21,925,sendF,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.78
+4,21,926,state,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.78
+4,21,926,send,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.78
+4,21,927,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.78
+4,21,928,state,,AShan_21(Clone),0,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.78
+4,21,932,hand(1.06| 5.49| 0.66)chest(1.23| 3.81| 0.10)radius0.8,,AShan_21(Clone),4,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.78
+4,21,933,state,,AShan_C21(Clone),0,0,,Stance1,02_AShan_C21(Clone),09_MoChao_AS00(Clone),2.78
+4,21,936,state,,AShan_C21(Clone),2,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+4,21,946,pair,,AShan_C21(Clone),12,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+4,21,948,hit1_AShan_C21(Clone),,AShan_C21(Clone),15,1,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+4,21,976,state,,,,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+4,21,976,end,,,,0,09_MoChao_V02C21(Clone),Stance1,02_AShan_C21(Clone),09_MoChao_V02C21(Clone),3.44
+4,21,977,state,,,,0,,Stance1,02_AShan_C21(Clone),09_MoChao_AS00(Clone),5.84
+5,21,994,setup,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.89
+5,21,998,edge21,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.89
+5,21,998,sendF,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.89
+5,21,999,state,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.89
+5,21,999,send,F,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1000,state,,,,0,,Stance1,02_AShan_AS00(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1001,state,,AShan_21(Clone),0,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1005,hand(1.01| 5.49| 0.66)chest(1.54| 3.46| 0.20)radius0.8,,AShan_21(Clone),4,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1006,hand(1.02| 5.49| 0.66)chest(1.55| 3.45| 0.19)radius0.8,,AShan_21(Clone),5,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1007,hand(1.02| 5.49| 0.67)chest(1.56| 3.44| 0.19)radius0.8,,AShan_21(Clone),6,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1008,hand(1.02| 5.49| 0.68)chest(1.57| 3.44| 0.19)radius0.8,,AShan_21(Clone),7,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1009,hand(1.02| 5.48| 0.71)chest(1.58| 3.43| 0.18)radius0.8,,AShan_21(Clone),8,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1030,state,,,,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89
+5,21,1030,end,,,,0,,Stance1,02_AShan_21(Clone),09_MoChao_AS00(Clone),2.89

@@ -1,0 +1,57 @@
+using UFE3D;
+using FPLibrary;
+using System.IO;
+using System.Collections.Generic;
+var p=UFE.GetControlsScript(1);var q=UFE.GetControlsScript(2);if(!p||!q||!p.harbor||p.harbor.slot!=6)return "wait";
+var path="ArtSource/HarborV3/Animation/02_AShan/Stage22/RUN/";Directory.CreateDirectory(path);
+var a=p.character.GetComponent<Animator>();
+string Clip()=>a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name;
+void Log(string msg){File.AppendAllText(path+"events.csv",UFE.currentFrame+","+msg+","+p.lifeInfo.currentValue+","+q.lifeInfo.currentValue+","+q.comboHits+","+p.currentMove?.name+","+p.currentMove?.currentFrame+","+Clip()+","+p.MoveSet.currentCombatStance+"\n");}
+void Photo(string msg){
+ var cam=Camera.main??Camera.allCameras.First();var rt=RenderTexture.GetTemporary(800,450,24);var old=RenderTexture.active;var target=cam.targetTexture;var tex=new Texture2D(800,450,TextureFormat.RGB24,false);
+ try{cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,800,450),0,0);tex.Apply();File.WriteAllBytes(path+msg+".jpg",tex.EncodeToJPG(92));}
+ finally{cam.targetTexture=target;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);}
+}
+
+
+if(UFE.gameMode.ToString()=="TrainingMode")return "training";
+AShanKey22.Focus();AShanKey22.mode=0;
+long start=UFE.currentFrame,sent=0;int last=-1,images=0,combo=0;bool photo=false;
+string before="";var used=new HashSet<string>();
+void Hit(HitBox b,MoveInfo m,Hit h,ControlsScript who){Log("hit"+who.playerNum+"_"+m?.name);photo=true;combo=Math.Max(combo,q.comboHits);}
+void Block(HitBox b,MoveInfo m,Hit h,ControlsScript who){Log("block"+who.playerNum+"_"+m?.name);}
+UFE.OnBlock+=Block;UFE.OnHit+=Hit;
+EditorApplication.CallbackFunction tick=null;
+void Stop(){EditorApplication.update-=tick;UFE.OnBlock-=Block;UFE.OnHit-=Hit;if(AShanKey22.held!="")AShanKey22.Send("");File.WriteAllText(path+"done",combo.ToString());}
+tick=()=>{try{
+ if(!Application.isPlaying||!p||!q||UFE.currentFrame-start>5400||UFE.IsPaused()||File.Exists(path+"stop")){Stop();return;}
+ long f=UFE.currentFrame;if(last==Time.frameCount)return;last=Time.frameCount;
+ if(photo){photo=false;if(images<25)Photo("hit_"+(++images)+"_"+f);}
+ var m=p.currentMove;var key=m?.name??"";var state=AShanKey22.Raw()+"_"+key+"_"+q.currentMove?.name;
+ if(state!=before){before=state;Log("raw_"+state);}
+ if(f-sent<1)return;
+ string next="";
+ if(!p.isDead&&!q.isDead&&!UFE.MatchManager.lockInputs){
+ float dist=Math.Abs(p.transform.position.x-q.transform.position.x);
+ if(!m){
+ used.Clear();
+ if(p.stunTime>0||q.currentMove!=null&&dist>4.1)next="A";
+ else if(dist>3.0)next="D";
+ else if(AShanKey22.held!="T")next="T";
+ }else{
+ int t=m.currentFrame;
+ if(!m.hitConfirmOnStrike&&t>10)next="A";
+ if(m.hitConfirmOnStrike){
+ if(key.Contains("_A01(")&&t>=10&&used.Add("Y"))next="Y";
+ if(key.Contains("_A02(")&&t>=7&&used.Add("DT"))next="DT";
+ if(key.Contains("_23(")&&t>=11){
+ if(used.Add("S"))next="S";else if(t<12||used.Add("SD"))next="SD";else if(used.Add("DG"))next="DG";}
+ if(key.Contains("_38(")&&t>=9&&used.Add("T"))next="T";
+ }
+ }
+ }
+ if(p.mirror>0)next=next.Replace("A","#").Replace("D","A").Replace("#","D");
+ if(AShanKey22.held!=next){AShanKey22.Send(next);sent=f;Log("send_"+next);}
+ if(p.isDead||q.isDead){Photo("round_"+f);Log("KO");Stop();}
+}catch(Exception ex){File.WriteAllText(path+"error",ex.ToString());Stop();}};
+EditorApplication.update+=tick;return UFE.gameMode.ToString();

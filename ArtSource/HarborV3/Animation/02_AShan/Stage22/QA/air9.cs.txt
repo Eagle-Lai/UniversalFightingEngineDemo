@@ -1,0 +1,79 @@
+using UFE3D;
+using FPLibrary;
+using System.IO;
+using System.Collections.Generic;
+var p=UFE.GetControlsScript(1);var q=UFE.GetControlsScript(2);if(!p||!q||!p.harbor||p.harbor.slot!=6)return "wait";
+var path="ArtSource/HarborV3/Animation/02_AShan/Stage22/RUN/";Directory.CreateDirectory(path);
+var a=p.character.GetComponent<Animator>();
+string Clip()=>a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name;
+void Log(string msg){File.AppendAllText(path+"events.csv",UFE.currentFrame+","+msg+","+p.lifeInfo.currentValue+","+q.lifeInfo.currentValue+","+q.comboHits+","+p.currentMove?.name+","+p.currentMove?.currentFrame+","+Clip()+","+p.MoveSet.currentCombatStance+"\n");}
+void Photo(string msg){
+ var cam=Camera.main??Camera.allCameras.First();var rt=RenderTexture.GetTemporary(800,450,24);var old=RenderTexture.active;var target=cam.targetTexture;var tex=new Texture2D(800,450,TextureFormat.RGB24,false);
+ try{cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,800,450),0,0);tex.Apply();File.WriteAllBytes(path+msg+".jpg",tex.EncodeToJPG(92));}
+ finally{cam.targetTexture=target;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);}
+}
+
+var plan="PLAN".Split(' ');int i=-1,j=0,k=0,fr=-1,delay=0;long sent=-1,start=0,wait=0;string[] list=null;string last="",prev="",test="";bool end=false;
+var ms=p.MoveSet.attackMoves;
+string Seq(string id){
+ int n=int.Parse(id.Replace("A","").Replace("B","").Replace("X",""));
+ if(id.Contains("X"))return new[]{"TU","YG","UG"}[n];
+ var key="TYUGHJ";
+ if(n<=18)return (n<=6?"":n<=12?"S,S":"W,W,W,W,W,,")+key[(n-1)%6];
+ if(n<23)return new[]{"D,,D","A,,A","F","AF"}[n-19];
+ if(n<=34)return (n<29?"D":"A")+key[(n-23)%6];
+ if(n<=52)return (n<=40?"S,SD,D":n<=44||n>50?"S,SA,A":"D,S,SD")+key[n>=45&&n<=50?n-45:(n-35)%6];
+ if(n<=58||n==65||n==66)return "W,W,W,W,W,,"+(n<=58?"S,SD,D"+key[n-53]:"S,SA,A"+key[n-65]);
+ if(n<65)return "S,,S"+key[n-59];
+ if(n<=78)return "TGJ"[(n-67)%3].ToString();
+ return new[]{"S,SD,DF","S,SA,AF","D,S,SDF","S,,SF","S,SD,D,S,SD,DT","S,SA,A,S,SA,AG","S,SD,D,S,SD,DU","S,SA,A,S,SA,AJ","S,SD,D,S,SD,DF","S,SA,A,S,SA,AF"}[n-79];
+}
+bool seqAir()=>test[0]=='A'||test[0]=='B';
+void L(string m){File.AppendAllText(path+"trace.csv",i+","+test+","+UFE.currentFrame+","+m+","+AShanKey22.Raw()+","+p.currentMove?.name+","+p.currentMove?.currentFrame+","+q.comboHits+","+q.currentMove?.name+","+p.MoveSet.currentCombatStance+","+Clip()+","+q.character.GetComponent<Animator>().GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name+","+Math.Abs(p.transform.position.x-q.transform.position.x).ToString("F2")+","+p.transform.position.y+","+q.transform.position.y+"\n");}
+bool photo=false;
+void HitEvent(HitBox b,MoveInfo m,Hit h,ControlsScript who){if(p&&q){L("hit"+who.playerNum+"_"+m?.name);photo=true;}}
+MobileHome.keyboardPartner22=true;AShanKey22.Focus();AShanKey22.mode=0;
+UFE.OnHit+=HitEvent;
+EditorApplication.CallbackFunction act=null;
+void Stop(){MobileHome.keyboardPartner22=false;EditorApplication.update-=act;UFE.OnHit-=HitEvent;if(AShanKey22.held!="")AShanKey22.Send("");File.WriteAllText(path+"done",i.ToString());}
+act=()=>{try{
+ if(!Application.isPlaying||!p||!q||File.Exists(path+"stop")){Stop();return;}
+ if(Time.frameCount==fr)return;fr=Time.frameCount;
+ long f=UFE.currentFrame;var m=p.currentMove;string code=m?.name?.Replace("AShan_","").Replace("(Clone)","")??"";
+ var state=code+"_"+q.currentMove?.name+"_"+AShanKey22.Raw()+"_"+p.MoveSet.currentCombatStance;
+ if(state!=last){L("state");last=state;}
+ if(m!=null&&m.currentFrame==m.startUpFrames+1)L("active");if(photo){photo=false;if(seqAir()||test.Split('-').Length>=3||test.StartsWith("B38")||test.StartsWith("62"))Photo(i+"_"+code+"_"+f);}
+ if((code.StartsWith("C")||code.StartsWith("E"))&&m.currentFrame>=9&&prev!=code){L("pair");Photo(i+"_"+code);prev=code;}
+ if(list==null){
+ if(f<wait||m!=null||q.currentMove!=null||q.stunTime>0||!p.Physics.IsGrounded()||!q.Physics.IsGrounded()||q.currentState==PossibleStates.Down)return;
+ if(++i>=plan.Length){Stop();return;}
+ test=plan[i];list=test.Split('-');j=k=0;prev="";start=f;delay=5;
+ foreach(var gauge in p.gaugeInfos)gauge.currentValue=gauge.maxValue;
+ double dist=DIST;
+ p.SetPosition(new FPVector((Fix64)(dist*.5*p.mirror),0,0));q.SetPosition(new FPVector((Fix64)(-dist*.5*p.mirror),0,0));L("setup");
+ }
+ string next="";
+ if(f==sent)return;
+ if(!AShanKey22.Raw().OrderBy(x=>x).SequenceEqual(AShanKey22.held.OrderBy(x=>x))&&f-start<120)return;
+ if(delay>0)delay--;
+ else if(j<list.Length){
+ string[] seq=Seq(list[j]).Split(',');
+ if(j==0&&seq.Contains("W"))seq=Enumerable.Repeat("W",8+i%6).Concat(new[]{"",seq.Last()}).ToArray();
+ if(j>0&&seq.Contains("W"))seq=seq.SkipWhile(x=>x=="W"||x=="").ToArray();
+ if(j==0&&!seq.Contains("W")&&seq.Length>1)seq=seq.Take(seq.Length-1).SelectMany(x=>new[]{x,x}).Concat(seq.Skip(seq.Length-1)).ToArray();
+ if(k!=0||j==0||code==list[j-1]&&m.frameLinks.Length>0&&m.currentFrame>=m.frameLinks[0].activeFramesBegins-((code=="A02"||code=="B02"||code=="A01"||code=="B01"&&test!="B01-B08")?1:LEAD)-(seq.Length-1)){
+ if(j==0||k<seq.Length-1||m==null||m.currentFrame>=m.frameLinks[0].activeFramesBegins-((code=="A02"||code=="B02"||code=="A01"||code=="B01"&&test!="B01-B08")?1:LEAD))next=seq[k++];else next=seq[k-1];if(k>=seq.Length){L("edge"+list[j]);k=0;j++;delay=2;}
+ }
+ }
+ if(p.mirror>0)next=next.Replace("A","#").Replace("D","A").Replace("#","D");
+ if(test.StartsWith("41-")&&j==0&&k>=2)next+="K";
+ if(test.StartsWith("41-")&&j==1&&delay==2)next+="KL";
+ if(test.StartsWith("41-")&&j==1&&delay==1)next+="KL";
+ if((next=="W"&&k>3+i%3)||(test=="47"&&j==0&&delay>0))next+="I";
+ if(new[]{"21","22","51","52"}.Contains(test)&&j==1&&delay==2)next+="O";
+ if(j>0&&delay==1&&test=="B01-B08"&&code=="B01")next="SY";
+ if(next!=AShanKey22.held){sent=f;AShanKey22.Send(next);L("send"+next);}
+ if(f-start>220||delay==0&&m==null&&f-start>32&&p.Physics.IsGrounded()&&k==0){L("end");list=null;wait=f+18;}
+ }catch(Exception ex){File.WriteAllText(path+"error",ex.ToString());Stop();}
+};
+EditorApplication.update+=act;return plan.Length;

@@ -1,0 +1,13 @@
+315  /  / 
+320 T /  / 
+321 T / T / 
+324 T / T / AShan_A01(Clone)
+326  / T / AShan_A01(Clone)
+328  /  / AShan_A01(Clone)
+343  /  / 
+350 G /  / 
+351 G / G / 
+353 G / G / AShan_A04(Clone)
+354  / G / AShan_A04(Clone)
+356  /  / AShan_A04(Clone)
+367  /  / 
