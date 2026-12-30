@@ -1,0 +1,167 @@
+{
+ "arm_Lmid": [
+  0.5681726063525508,
+  1.4311760478833548
+ ],
+ "arm_Rmid": [
+  0.5681927012578958,
+  1.4311703839338972
+ ],
+ "trousers_Lmid": [
+  0.4614760333949815,
+  1.5087672060627417
+ ],
+ "trousers_Rmid": [
+  0.45510997712895424,
+  1.4870391779360377
+ ],
+ "arm_L": [
+  0.5493730551891012,
+  1.5233162269433649
+ ],
+ "arm_R": [
+  0.5493995789001515,
+  1.5232867588683001
+ ],
+ "trousers_Llow": [
+  0.2721848953771223,
+  1.593327218326258
+ ],
+ "trousers_Rlow": [
+  0.267610839292938,
+  1.5508488256388782
+ ],
+ "bonesCm": 0.012346185147663745,
+ "unitySurfaceCm": 0.021405581741195945,
+ "outside": 0.0,
+ "missing": 0.0,
+ "footMotionCm": 4.8608192937655925,
+ "frames": 7036,
+ "floorCm": -0.00267578216153197,
+ "collisions": 0,
+ "flip": 0,
+ "subframes": 10709,
+ "subfloor": [
+  "48",
+  "6.5",
+  "-0.02795198",
+  "35446"
+ ],
+ "below1mm": 0,
+ "fullMotion": {
+  "A07": 13,
+  "A08": 21,
+  "B06": 37,
+  "B08": 23,
+  "36": 20,
+  "40": 27,
+  "59": 17,
+  "60": 17,
+  "61": 33,
+  "88": 75,
+  "AS00": 132,
+  "AS04": 32,
+  "BS00": 132,
+  "S03": 20
+ },
+ "samplesPerDirection": 7036,
+ "states": 197,
+ "slots": 332,
+ "source": "daacd60c86571b9a628875bbc64c6194eee4b51f512c4a934c36b0b87b3e73c4",
+ "peakSurfaceMm": {
+  "arm_L": 0.103936,
+  "arm_R": 0.105286,
+  "trousers_L": 0.23421999999999998,
+  "trousers_R": 0.210781,
+  "glove_L": 0.11199300000000001,
+  "glove_R": 0.11513300000000001,
+  "lamp_case_L": 0.111213,
+  "lamp_case_R": 0.115321
+ },
+ "playPhotos": 1388,
+ "checkFrames": {
+  "UnityFull": 197,
+  "Extra14": 197,
+  "JointFinal": 197,
+  "MayaSubframes": 10901,
+  "UnityBetween": 10901,
+  "UnityStress": 121,
+  "StressProbes": 121,
+  "GlassCheck": 197,
+  "StressTest": 121,
+  "UnityClipsSelf": 7036,
+  "UnityStressSelf": 121,
+  "MayaClipsSelf": 7036,
+  "MayaStressSelf": 121
+ },
+ "stressMaxMm": 0.025075025042292698,
+ "bakedFbx": {
+  "Moves02/Motion.fbx": "f61230aa1775cc922ccb8bc0b9cd432ad6c8da005037cb9176e1f3384a6cfd71",
+  "Moves02/AShan.fbx": "f68e4310a20ae8bd52dadcdbfb58e322e61c4de30148acf6a711f045dd870a51",
+  "02_AShan.fbx": "f68e4310a20ae8bd52dadcdbfb58e322e61c4de30148acf6a711f045dd870a51",
+  "02_AShan_Motion.fbx": "9a21de5a50c7de7eab87d31f9b457d74161c3bf7e459ecbbad1706e563143ab7"
+ },
+ "seamsMaxCm": 0.001470179,
+ "pairCount": 455,
+ "lampLengthDriftCm": 8.348877145181177e-14,
+ "mayaMcp": true,
+ "editor": "2022.3.62f2c1 / Windows / TwoBones / Intel Arc 130T / AShanMotion",
+ "extraMinFloorMm": -0.5368159618228674,
+ "lengths": {
+  "maxLengthDeviationMm": 0.0003675699062455351,
+  "maxElbowDeg": 92.37711542122238,
+  "maxKneeDeg": 111.68822878754531,
+  "Rig14": {
+   "reviewStartDeg": [
+    0.0,
+    5.34,
+    0.0,
+    5.34
+   ],
+   "reviewMaxDeg": [
+    131.93,
+    99.46,
+    131.97,
+    110.79
+   ],
+   "AS00": [
+    104.25,
+    49.14,
+    103.3,
+    53.48
+   ],
+   "BS00": [
+    108.13,
+    65.72,
+    103.32,
+    60.23
+   ]
+  },
+  "Rebuild15": {
+   "reviewStartDeg": [
+    0.0,
+    5.34,
+    0.0,
+    5.34
+   ],
+   "reviewMaxDeg": [
+    65.0,
+    15.15,
+    73.0,
+    15.14
+   ],
+   "AS00": [
+    79.88,
+    25.45,
+    85.31,
+    27.21
+   ],
+   "BS00": [
+    88.89,
+    40.87,
+    78.23,
+    38.53
+   ]
+  }
+ }
+}
