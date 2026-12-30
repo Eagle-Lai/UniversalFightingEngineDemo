@@ -1,0 +1,21 @@
+{
+  "02_AShan.ma": {
+    "sha256": "65ec9c91dfcd18bfa010e681825c6e870e40f0fda94f81756d702d9b9bcfadb6",
+    "textures": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Lights.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "meshes": 68
+  },
+  "02_AShan.fbx": {
+    "sha256": "64cb90af816e48b70c74068241ae000bf7a0d71b233de4fb56ca793e83cd55e9",
+    "textures": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "meshes": 68
+  }
+}

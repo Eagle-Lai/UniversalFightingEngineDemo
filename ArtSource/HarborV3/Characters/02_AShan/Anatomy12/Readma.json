@@ -1,0 +1,366 @@
+{
+  "arm_R": {
+    "count": 864,
+    "changed": 864,
+    "maxCm": 7.867654236655522,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "axisAngleDegrees": 10.862935149739494,
+      "forearmDepthCm": 4.014376320565741,
+      "forearmRingOffsetMaxCm": 0.5385265410369484,
+      "elbow": [
+        -31.654747406641643,
+        109.83232180277507,
+        -0.482444421077768
+      ],
+      "wrist": [
+        -40.835935751597084,
+        85.47309907277425,
+        3.5319318994879723
+      ]
+    },
+    "current": {
+      "axisAngleDegrees": 0.9371078245110525,
+      "forearmDepthCm": 0.15691067961355049,
+      "forearmRingOffsetMaxCm": 0.3562470510425265,
+      "elbow": [
+        -27.013476292292278,
+        108.46815363566081,
+        -0.1740093349168698
+      ],
+      "wrist": [
+        -35.252161184946694,
+        82.86705176035564,
+        -0.017098655303319294
+      ]
+    }
+  },
+  "shoulder_cap_R": {
+    "count": 25,
+    "changed": 25,
+    "maxCm": 0.6543090906202751,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "glove_R": {
+    "count": 342,
+    "changed": 342,
+    "maxCm": 10.425641110067785,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "thumb_R": {
+    "count": 196,
+    "changed": 196,
+    "maxCm": 9.485470903844886,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "index_R": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.216239462265573,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 8.456913430081654,
+      "palmwardCm": 2.489208024311424
+    },
+    "current": {
+      "rootToTipCm": 8.12807265057847,
+      "palmwardCm": 0.7602833118344324
+    }
+  },
+  "middle_R": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.234564217825172,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 9.164439669585736,
+      "palmwardCm": 3.0202178790473924
+    },
+    "current": {
+      "rootToTipCm": 8.772217400345353,
+      "palmwardCm": 0.8928189265192602
+    }
+  },
+  "ringFinger_R": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.391877288528617,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 8.892937643715381,
+      "palmwardCm": 3.849337951611615
+    },
+    "current": {
+      "rootToTipCm": 8.309013471865647,
+      "palmwardCm": 1.2350617662998808
+    }
+  },
+  "little_R": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.458642913930966,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 7.93544266677718,
+      "palmwardCm": 4.318295454803813
+    },
+    "current": {
+      "rootToTipCm": 7.065127690533222,
+      "palmwardCm": 1.5781329311972352
+    }
+  },
+  "trousers_R": {
+    "count": 1388,
+    "changed": 716,
+    "maxCm": 1.6372236982328396,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "kneeFrontZ": 10.664865493774414,
+      "kneeWidth": 14.68182897567749,
+      "widthBelowKnee": 14.638738632202148
+    },
+    "current": {
+      "kneeFrontZ": 11.029696464538574,
+      "kneeWidth": 14.879332542419434,
+      "widthBelowKnee": 14.013196468353271
+    }
+  },
+  "lamp_case_R": {
+    "count": 262,
+    "changed": 262,
+    "maxCm": 7.869491523394651,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "lamp_glass_R": {
+    "count": 164,
+    "changed": 164,
+    "maxCm": 7.390189284821157,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "cuff_R": {
+    "count": 174,
+    "changed": 174,
+    "maxCm": 8.342877925346079,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "interDigit_R": 0,
+  "digitPairs_R": 0,
+  "arm_L": {
+    "count": 864,
+    "changed": 864,
+    "maxCm": 7.867654236655522,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "axisAngleDegrees": 10.862935149739494,
+      "forearmDepthCm": 4.014376320565741,
+      "forearmRingOffsetMaxCm": 0.5385265410369484,
+      "elbow": [
+        31.654747406641643,
+        109.83232180277507,
+        -0.482444421077768
+      ],
+      "wrist": [
+        40.835935751597084,
+        85.47309907277425,
+        3.5319318994879723
+      ]
+    },
+    "current": {
+      "axisAngleDegrees": 0.9371078245110525,
+      "forearmDepthCm": 0.15691067961355049,
+      "forearmRingOffsetMaxCm": 0.3562470510425265,
+      "elbow": [
+        27.013476292292278,
+        108.46815363566081,
+        -0.1740093349168698
+      ],
+      "wrist": [
+        35.252161184946694,
+        82.86705176035564,
+        -0.017098655303319294
+      ]
+    }
+  },
+  "shoulder_cap_L": {
+    "count": 25,
+    "changed": 25,
+    "maxCm": 0.6543090906202751,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "glove_L": {
+    "count": 342,
+    "changed": 342,
+    "maxCm": 10.42568052974558,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "thumb_L": {
+    "count": 196,
+    "changed": 196,
+    "maxCm": 9.485318604814095,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "index_L": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.134479030109317,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 8.46064569120189,
+      "palmwardCm": 2.5021460090604366
+    },
+    "current": {
+      "rootToTipCm": 8.12807265057847,
+      "palmwardCm": 0.7603098050330034
+    }
+  },
+  "middle_L": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.088759076739542,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 9.165320663138743,
+      "palmwardCm": 3.0233443014448373
+    },
+    "current": {
+      "rootToTipCm": 8.772217397522203,
+      "palmwardCm": 0.8928270797173017
+    }
+  },
+  "ringFinger_L": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.249290331435226,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 8.892310429108027,
+      "palmwardCm": 3.847437781060118
+    },
+    "current": {
+      "rootToTipCm": 8.309013474796137,
+      "palmwardCm": 1.2350523186503424
+    }
+  },
+  "little_L": {
+    "count": 230,
+    "changed": 230,
+    "maxCm": 9.361708502895741,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "rootToTipCm": 7.9336909633369475,
+      "palmwardCm": 4.315251720077498
+    },
+    "current": {
+      "rootToTipCm": 7.065127694127528,
+      "palmwardCm": 1.5781080504580105
+    }
+  },
+  "trousers_L": {
+    "count": 1388,
+    "changed": 715,
+    "maxCm": 1.6429613315573335,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0,
+    "prior": {
+      "kneeFrontZ": 10.661231994628906,
+      "kneeWidth": 14.677480697631836,
+      "widthBelowKnee": 14.636009216308594
+    },
+    "current": {
+      "kneeFrontZ": 11.025628089904785,
+      "kneeWidth": 14.881305694580078,
+      "widthBelowKnee": 14.00881576538086
+    }
+  },
+  "lamp_case_L": {
+    "count": 262,
+    "changed": 262,
+    "maxCm": 7.869477303729206,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "lamp_glass_L": {
+    "count": 164,
+    "changed": 164,
+    "maxCm": 7.390198998387733,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "cuff_L": {
+    "count": 174,
+    "changed": 174,
+    "maxCm": 8.342794237083286,
+    "selfhits": 0,
+    "previousHits": 0,
+    "flat": 0,
+    "previousFlat": 0
+  },
+  "interDigit_L": 0,
+  "digitPairs_L": 0
+}

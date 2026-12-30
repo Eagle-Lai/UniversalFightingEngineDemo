@@ -1,0 +1,30 @@
+{
+  "winch_barrel": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 4.216240855231342,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "anchor_flukes": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.7292574928629039,
+    "pivot_error_cm": 7.105427357601002e-15,
+    "restore_error_cm": 0.0
+  },
+  "tusk_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.03003315690369003,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "tusk_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.08267489037794656,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  }
+}

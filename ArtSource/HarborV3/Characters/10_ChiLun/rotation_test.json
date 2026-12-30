@@ -1,0 +1,65 @@
+{
+  "brake_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 2.588637093557268,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "rotor_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 2.6526867046245868,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "rotor_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 2.6526867046245868,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "heel_wheel_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 1.1395989221081146,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "heel_wheel_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 1.1395989221081146,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "cooler_1": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.9460720213701312,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "cooler_2": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.8654558181937351,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "cooler_3": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.7603349374987742,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "cooler_4": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.6735744298023664,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  }
+}

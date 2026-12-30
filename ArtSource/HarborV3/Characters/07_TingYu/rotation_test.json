@@ -1,0 +1,65 @@
+{
+  "lamp_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 1.3857689846221308,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "Umbrella": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 4.229590281492816,
+    "pivot_error_cm": 3.552713678800501e-15,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_01_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.05883588545224197,
+    "pivot_error_cm": 1.517719948885615e-14,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_02_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.04891778282979566,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_03_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.03799870943692254,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_04_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.046014477387676736,
+    "pivot_error_cm": 8.881784197001252e-16,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_05_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.039548284421597,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_06_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.021328023164062467,
+    "pivot_error_cm": 8.881784197001252e-16,
+    "restore_error_cm": 0.0
+  },
+  "parasol_rib_07_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.04305872316476782,
+    "pivot_error_cm": 3.552713678800501e-15,
+    "restore_error_cm": 0.0
+  }
+}

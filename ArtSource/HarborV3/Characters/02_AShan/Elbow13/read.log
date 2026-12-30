@@ -1,0 +1,6 @@
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Characters/02_AShan/Elbow13/02_AShan_Elbow13.ma line 105950: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.071 �롣
+ma {'meshes': 68, 'vertices': 34808, 'quads': 31703, 'tris': 66382, 'uv': 40571, 'normalErrors': 0, 'invalidTangent': 0, 'locators': 53, 'joints': 0, 'skin': 0, 'curves': 0, 'textures': ['02_AShan_BaseColor.png', '02_AShan_Lights.png', '02_AShan_Normal.png', '02_AShan_ORM.png'], 'maxErrorCm': 3.921401782419743e-06, 'sha256': 'cf493a279c993e0dae4d1e37dfc3ec55ab269f127cd631b145791823c67d6401'}
+Logfile: "D:\UniversalFightingEngineDemo\Temp\AShanElbow13App\FBX\Logs\2020.3.6\maya2025imp.log"
+�ļ���ȡ����ʱ��Ϊ  0.96 �롣
+fbx {'meshes': 68, 'vertices': 34808, 'quads': 31703, 'tris': 66382, 'uv': 40571, 'normalErrors': 0, 'invalidTangent': 0, 'locators': 0, 'joints': 0, 'skin': 0, 'curves': 0, 'textures': ['02_AShan_BaseColor.png', '02_AShan_Normal.png', '02_AShan_ORM.png'], 'maxErrorCm': 3.921401782419743e-06, 'sha256': '885424bd0a24c7d634c91fddb611114e2dbdbfeba5590e47c6d2658a9c214d27'}

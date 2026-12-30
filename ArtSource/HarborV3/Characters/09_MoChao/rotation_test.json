@@ -1,0 +1,51 @@
+{
+  "pen_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.9087610120306716,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "disc_L": {
+    "axis": "Y",
+    "degrees": 12,
+    "vertex0_displacement_cm": 2.626005637208589,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "roll_case": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 12.808156314548592,
+    "pivot_error_cm": 3.552713678800501e-15,
+    "restore_error_cm": 0.0
+  },
+  "tendril_inner_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.5157748546358998,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "tendril_inner_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.50868222549447,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "tendril_outer_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.49759301815086576,
+    "pivot_error_cm": 3.552713678800501e-15,
+    "restore_error_cm": 0.0
+  },
+  "tendril_outer_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.44792208844338877,
+    "pivot_error_cm": 3.552713678800501e-15,
+    "restore_error_cm": 0.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "MA": {
+    "meshes": 68,
+    "vertices": 34808,
+    "quads": 31703,
+    "tris": 66382,
+    "uv": 40571,
+    "normalErrors": 0,
+    "invalidTangent": 0,
+    "locators": 53,
+    "joints": 0,
+    "skin": 0,
+    "curves": 0,
+    "textures": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Lights.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "maxErrorCm": 4.072605140508829e-06,
+    "sha256": "daacd60c86571b9a628875bbc64c6194eee4b51f512c4a934c36b0b87b3e73c4"
+  },
+  "FBX": {
+    "meshes": 68,
+    "vertices": 34808,
+    "quads": 31703,
+    "tris": 66382,
+    "uv": 40571,
+    "normalErrors": 0,
+    "invalidTangent": 0,
+    "locators": 0,
+    "joints": 0,
+    "skin": 0,
+    "curves": 0,
+    "textures": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "maxErrorCm": 4.072605140508829e-06,
+    "sha256": "fdd433b9a51bc65ca6b410fc9ff77a0f09626cfc88a3b6c801168a5f50762e34"
+  }
+}

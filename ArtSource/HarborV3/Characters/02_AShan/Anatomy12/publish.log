@@ -1,0 +1,7 @@
+����: file: D:/UniversalFightingEngineDemo/Temp/AShanRest12Package/02_AShan/02_AShan.ma line 105023: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.085 �롣
+isolated 02_AShan.ma {'sha256': '65ec9c91dfcd18bfa010e681825c6e870e40f0fda94f81756d702d9b9bcfadb6', 'textures': ['02_AShan_BaseColor.png', '02_AShan_Lights.png', '02_AShan_Normal.png', '02_AShan_ORM.png'], 'meshes': 68}
+Logfile: "D:\UniversalFightingEngineDemo\Temp\AShanRest12App\FBX\Logs\2020.3.6\maya2025imp.log"
+�ļ���ȡ����ʱ��Ϊ  0.94 �롣
+isolated 02_AShan.fbx {'sha256': '64cb90af816e48b70c74068241ae000bf7a0d71b233de4fb56ca793e83cd55e9', 'textures': ['02_AShan_BaseColor.png', '02_AShan_Normal.png', '02_AShan_ORM.png'], 'meshes': 68}
+static only, published

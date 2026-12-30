@@ -1,0 +1,35 @@
+{
+ "MA": {
+  "meshes": 68,
+  "vertices": 34808,
+  "quads": 31703,
+  "tris": 66382,
+  "uv": 40571,
+  "normalErrors": 0,
+  "invalidTangent": 0,
+  "locators": 53,
+  "textures": [
+   "02_AShan_BaseColor.png",
+   "02_AShan_Lights.png",
+   "02_AShan_Normal.png",
+   "02_AShan_ORM.png"
+  ],
+  "relativeFiles": true
+ },
+ "FBX": {
+  "meshes": 68,
+  "vertices": 34808,
+  "quads": 31703,
+  "tris": 66382,
+  "uv": 40571,
+  "normalErrors": 0,
+  "invalidTangent": 0,
+  "locators": 0,
+  "textures": [
+   "02_AShan_BaseColor.png",
+   "02_AShan_Normal.png",
+   "02_AShan_ORM.png"
+  ],
+  "relativeFiles": true
+ }
+}

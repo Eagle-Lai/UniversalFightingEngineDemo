@@ -1,0 +1,44 @@
+{
+  "redDrum": {
+    "axis": "Z",
+    "degrees": 12,
+    "vertex0_displacement_cm": 2.3597629730132312,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "blueDrum": {
+    "axis": "Z",
+    "degrees": 12,
+    "vertex0_displacement_cm": 2.359762973013232,
+    "pivot_error_cm": 0.0,
+    "restore_error_cm": 0.0
+  },
+  "hair_ponytail": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.8451571804155632,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "tassel_L": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.41947086699451247,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  },
+  "tassel_mid": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.04152803895159319,
+    "pivot_error_cm": 3.552713678800501e-15,
+    "restore_error_cm": 0.0
+  },
+  "tassel_R": {
+    "axis": "X",
+    "degrees": 12,
+    "vertex0_displacement_cm": 0.4954221910519776,
+    "pivot_error_cm": 1.7763568394002505e-15,
+    "restore_error_cm": 0.0
+  }
+}
