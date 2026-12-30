@@ -1,10 +1,8 @@
 * text=auto
 *.bat text eol=crlf
-
 # Config/Export.ps1 verifies these generated files by hash.
 Assets/GameConfig/Generated/**/*.cs -text
 Assets/GameConfig/Resources/Luban/**/*.json -text
-
 # Unity assets and source workbooks
 *.[fF][bB][xX] binary
 *.png binary
@@ -18,3 +16,7 @@ Assets/GameConfig/Resources/Luban/**/*.json -text
 *.otf binary
 *.pdf binary
 *.zip binary
+Docs/雾港夜赛六名新角色_Maya分件造型参考_V3.zip filter=lfs diff=lfs merge=lfs -text
+Docs/雾港夜赛六名新角色_Maya轮廓与定位参考包.zip filter=lfs diff=lfs merge=lfs -text
+Docs/雾港夜赛六名新角色_高清动作设计稿_V3.zip filter=lfs diff=lfs merge=lfs -text
+Docs/雾港夜赛六名新角色Maya建模三视图/98_雾港夜赛_V3_偏写实三视图与Maya参考.zip filter=lfs diff=lfs merge=lfs -text
