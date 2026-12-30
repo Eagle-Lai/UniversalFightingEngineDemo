@@ -1,0 +1,5 @@
+4454,begin,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+4454,input_AShan_59,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+4457,state,1000,1230,0,AShan_59(Clone),2,02_AShan_59(Clone),Stance1
+4472,state,1000,1230,0,,,02_AShan_59(Clone),Stance2
+4615,end,1000,1230,0,,,02_AShan_BS00(Clone),Stance2

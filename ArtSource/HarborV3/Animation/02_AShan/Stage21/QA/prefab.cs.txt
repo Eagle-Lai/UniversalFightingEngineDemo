@@ -1,0 +1,19 @@
+using UFE3D;
+const string root="Assets/New_Model/HarborV3/02_AShan/Moves02/";
+const string target="Assets/HarborV3/Resources/AShan21.prefab";
+if(EditorApplication.isPlayingOrWillChangePlaymode||System.IO.File.Exists(target))return "busy";
+var model=PrefabUtility.LoadPrefabContents(root+"AShan.prefab");
+try{
+ var animator=model.GetComponent<Animator>();
+ var kit=model.AddComponent<AShanCombat>();kit.clips=animator.runtimeAnimatorController.animationClips.Distinct().ToArray();
+ kit.catalog=AssetDatabase.LoadAssetAtPath<TextAsset>(root+"combat.json");
+ if(kit.clips.Length!=197||!kit.catalog)throw new Exception("missing clips");
+ animator.runtimeAnimatorController=null;
+ var original=Resources.Load<GameObject>("_2DFighter/Characters/LanShan").GetComponent<HitBoxesScript>();
+ var boxes=model.AddComponent<HitBoxesScript>();EditorUtility.CopySerialized(original,boxes);
+ var joints=model.GetComponentsInChildren<Transform>(true).ToDictionary(t=>t.name);
+ foreach(var h in boxes.hitBoxes){h.position=joints[h.position.name];h._radius*= (FPLibrary.Fix64).91;}
+ var bank=model.AddComponent<HarborReactions>();bank.victims=kit.clips.Where(c=>c.name.StartsWith("02_AShan_V")).ToArray();
+ var smr=model.GetComponent<SkinnedMeshRenderer>();smr.quality=SkinQuality.Bone4;smr.updateWhenOffscreen=true;
+ model.name="AShan21";PrefabUtility.SaveAsPrefabAsset(model,target,out var saved);return new[]{saved.ToString(),bank.victims.Length.ToString(),boxes.hitBoxes.Length.ToString(),animator.avatar.name};
+}finally{PrefabUtility.UnloadPrefabContents(model);}

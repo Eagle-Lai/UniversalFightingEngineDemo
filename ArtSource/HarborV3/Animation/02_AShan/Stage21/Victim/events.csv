@@ -1,0 +1,6 @@
+16685,begin,1000,12.3,0,,,02_AShan_AS00(Clone),Stance1
+16685,state,1000,12.3,0,,,02_AShan_AS00(Clone),Stance1
+16695,state,1000,12.3,0,02_AShan_V06C21(Clone),1,02_AShan_V06C21(Clone),Stance1
+16709,hitP2_抵舷,850,12.3,0,02_AShan_V06C21(Clone),15,02_AShan_V06C21(Clone),Stance1
+16747,state,850,12.3,0,,,02_AShan_AS00(Clone),Stance1
+16846,end,850,12.3,0,,,02_AShan_AS00(Clone),Stance1

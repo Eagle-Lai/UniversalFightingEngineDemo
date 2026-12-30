@@ -1,0 +1,30 @@
+using UFE3D;
+using FPLibrary;
+using System.IO;
+using System.Collections.Generic;
+var p=UFE.GetControlsScript(1);if(!p||p.harbor?.slot!=6||UFE.gameMode.ToString()!="TrainingMode")return "wait";
+var set=p.MoveSet;var actor=p.character;var a=actor.GetComponent<Animator>();var bank=actor.GetComponent<HarborReactions>();
+var dir="ArtSource/HarborV3/Animation/02_AShan/Stage21/";var seen=new HashSet<string>();var lines=new List<string>();var mesh=new Mesh();var sk=actor.GetComponent<SkinnedMeshRenderer>();
+void Play(string key,AnimationClip clip,string type){
+ if(!clip||!seen.Add(clip.name))return;
+ set.PlayAnimation(key,0,(Fix64).5);a.Update(0);
+ var current=a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name;sk.BakeMesh(mesh);
+ var good=current!=null&&current.StartsWith(clip.name+"(")&&mesh.vertexCount==41651&&mesh.bounds.size.sqrMagnitude>0;
+ lines.Add(clip.name+","+type+","+key+","+current+","+good+","+mesh.vertexCount);
+}
+try{
+ foreach(var stance in new[]{CombatStances.Stance1,CombatStances.Stance2}){
+  set.ChangeMoveStances(stance,true);
+  foreach(var m in set.attackMoves)Play(m.id,m.animData.clip,"move");
+  foreach(var f in typeof(BasicMoves).GetFields()){
+   if(!(f.GetValue(set.basicMoves) is BasicMoveInfo bm))continue;
+   for(int i=0;i<bm.animData.Length;i++)if(bm.animData[i]?.clip)Play(set.GetAnimationString(bm,i),bm.animData[i].clip,"basic");
+  }
+ }
+ foreach(var clip in bank.victims){
+  var m=bank.Reaction(clip.name.Split('_').Last());
+  typeof(MoveSetScript).GetMethod("AttachAnimation",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(set,new object[]{clip,m.id,(Fix64)1,m.wrapMode,m.animData.length});
+  Play(m.id,clip,"victim");
+ }
+}finally{Object.Destroy(mesh);set.ChangeMoveStances(CombatStances.Stance1,true);set.PlayBasicMove(set.basicMoves.idle,true);File.WriteAllLines(dir+"Live.csv",lines);}
+return new[]{lines.Count.ToString(),lines.Count(l=>l.Contains(",True,")).ToString(),lines.FirstOrDefault(),lines.LastOrDefault()};

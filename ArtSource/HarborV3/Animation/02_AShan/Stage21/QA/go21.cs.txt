@@ -1,0 +1,14 @@
+using System.Reflection;
+var home=Object.FindObjectOfType<MobileHome>();if(!home||!Application.isPlaying)return "busy";
+var t=home.GetType();var flags=BindingFlags.Instance|BindingFlags.NonPublic;
+var page=t.GetField("page",flags).GetValue(home).ToString();
+if(page!="Home")return page;
+var pref=new[]{"Fight11.left0","Fight11.right0"};var keys=pref.Select(x=>PlayerPrefs.HasKey(x)).ToArray();var values=pref.Select(x=>PlayerPrefs.GetInt(x)).ToArray();
+try{
+t.GetField("mode",flags).SetValue(home,0);
+t.GetProperty("P1",flags).SetValue(home,2);t.GetProperty("P2",flags).SetValue(home,6);
+t.GetField("practice",flags).SetValue(home,true);
+t.GetMethod("StartRequest",flags).Invoke(home,new object[]{true});
+
+return t.GetField("page",flags).GetValue(home).ToString();
+}finally{for(int i=0;i<2;i++){if(keys[i])PlayerPrefs.SetInt(pref[i],values[i]);else PlayerPrefs.DeleteKey(pref[i]);}PlayerPrefs.Save();}

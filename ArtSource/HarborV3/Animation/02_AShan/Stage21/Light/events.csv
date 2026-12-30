@@ -1,0 +1,7 @@
+3642,begin,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+3642,input_AShan_36,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+3642,state,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+3648,state,1000,1230,0,AShan_36(Clone),5,02_AShan_36(Clone),Stance1
+3662,hitP1_,1000,1157,1,,,02_AShan_36(Clone),Stance1
+3663,state,1000,1157,1,,,02_AShan_36(Clone),Stance1
+3803,end,1000,1157,0,,,02_AShan_AS00(Clone),Stance1

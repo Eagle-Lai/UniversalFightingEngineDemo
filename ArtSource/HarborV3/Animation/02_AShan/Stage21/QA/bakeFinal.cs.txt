@@ -1,0 +1,54 @@
+using UFE3D;
+using FPLibrary;
+using System.IO;
+using System.Collections.Generic;
+var p=UFE.GetControlsScript(1);if(!p||p.harbor?.slot!=6||UFE.gameMode.ToString()!="TrainingMode")return "wait";
+var set=p.MoveSet;var actor=p.character;var a=actor.GetComponent<Animator>();var bank=actor.GetComponent<HarborReactions>();
+var dir="ArtSource/HarborV3/Animation/02_AShan/Stage21/";var seen=new HashSet<string>();var lines=new List<string>();var mesh=new Mesh();var sk=actor.GetComponent<SkinnedMeshRenderer>();
+var rows=JsonUtility.FromJson<AShanMotionDesk.Data>(actor.GetComponent<AShanCombat>().catalog.text).rows;
+Directory.CreateDirectory(dir+"Play");var verts=new List<Vector3>(41651);var data=new float[5876*3];var bytes=new byte[data.Length*4];
+var fs=new FileStream("Temp/AShan21Fixed.bin",FileMode.Create,FileAccess.Write);
+var src=Camera.main??Camera.allCameras.First();var cameraObj=new GameObject("UFE21Capture");var cam=cameraObj.AddComponent<Camera>();cam.CopyFrom(src);cam.enabled=false;
+var rt=RenderTexture.GetTemporary(384,384,24);var old=RenderTexture.active;var tex=new Texture2D(384,384,TextureFormat.RGB24,false);
+cam.targetTexture=rt;cam.orthographic=true;cam.orthographicSize=4.7f;cam.transform.rotation=Quaternion.identity;
+void Play(string key,AnimationClip clip,string type){
+ if(!clip||!seen.Add(clip.name))return;
+ set.PlayAnimation(key,0,(Fix64).5);a.Update(0);
+ var current=a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name;sk.BakeMesh(mesh);
+ var good=current!=null&&current.StartsWith(clip.name+"(")&&mesh.vertexCount==41651&&mesh.bounds.size.sqrMagnitude>0;
+ int idx=Array.FindIndex(rows,x=>x.key==clip.name);var r=rows[idx];int pick=Math.Max(1,r.first>0?r.first:r.total/2);
+ int state=a.GetCurrentAnimatorStateInfo(0).fullPathHash;
+ fs.Position=(long)rows.Take(idx).Sum(row=>row.total)*bytes.Length;
+ for(int frame=0;frame<r.total;frame++){
+  a.Play(state,0,frame/(60f*clip.length));a.Update(0);sk.BakeMesh(mesh);mesh.GetVertices(verts);
+  var c=a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip;
+  if(!c||!c.name.StartsWith(clip.name+"("))good=false;
+  int j=0;
+  for(int t=0;t<5876;t++){
+   var v=verts[t<2300?700+t:37357+t-2300];data[j++]=-25*v.x;data[j++]=25*v.y;data[j++]=25*v.z;
+  }
+  Buffer.BlockCopy(data,0,bytes,0,bytes.Length);fs.Write(bytes,0,bytes.Length);
+  if(false){
+   cam.transform.position=actor.transform.position+new Vector3(mesh.bounds.center.x,mesh.bounds.center.y,-14);
+   cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,384,384),0,0);tex.Apply();
+   File.WriteAllBytes(dir+"Play/"+idx.ToString("000")+"_"+r.id+"_"+pick+".jpg",tex.EncodeToJPG(93));
+  }
+ }
+ lines.Add(clip.name+","+type+","+key+","+current+","+good+","+mesh.vertexCount);
+}
+try{
+ foreach(var stance in new[]{CombatStances.Stance1,CombatStances.Stance2}){
+  set.ChangeMoveStances(stance,true);
+  foreach(var m in set.attackMoves)Play(m.id,m.animData.clip,"move");
+  foreach(var f in typeof(BasicMoves).GetFields()){
+   if(!(f.GetValue(set.basicMoves) is BasicMoveInfo bm))continue;
+   for(int i=0;i<bm.animData.Length;i++)if(bm.animData[i]?.clip)Play(set.GetAnimationString(bm,i),bm.animData[i].clip,"basic");
+  }
+ }
+ foreach(var clip in bank.victims){
+  var m=bank.Reaction(clip.name.Split('_').Last());
+  typeof(MoveSetScript).GetMethod("AttachAnimation",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance).Invoke(set,new object[]{clip,m.id,(Fix64)1,m.wrapMode,m.animData.length});
+  Play(m.id,clip,"victim");
+ }
+}finally{fs.Dispose();cam.targetTexture=null;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);Object.Destroy(cameraObj);Object.Destroy(mesh);set.ChangeMoveStances(CombatStances.Stance1,true);set.PlayBasicMove(set.basicMoves.idle,true);File.WriteAllLines(dir+"FinalBake.csv",lines);}
+return new[]{lines.Count.ToString(),lines.Count(l=>l.Contains(",True,")).ToString(),lines.FirstOrDefault(),lines.LastOrDefault()};

@@ -1,0 +1,13 @@
+13247,begin,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+13247,input_AShan_A04,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+13247,state,1000,1230,0,,,02_AShan_AS00(Clone),Stance1
+13250,state,1000,1230,0,AShan_A04(Clone),2,02_AShan_A04(Clone),Stance1
+13252,hitP1_点足,1000,1194,1,AShan_A04(Clone),5,02_AShan_A04(Clone),Stance1
+13262,input_AShan_A05,1000,1194,1,AShan_A04(Clone),7,02_AShan_A04(Clone),Stance1
+13263,state,1000,1194,1,AShan_A05(Clone),0,02_AShan_A05(Clone),Stance1
+13270,hitP1_试膝,1000,1133.2,2,AShan_A05(Clone),8,02_AShan_A05(Clone),Stance1
+13282,input_AShan_35,1000,1133.2,2,AShan_A05(Clone),10,02_AShan_A05(Clone),Stance1
+13283,state,1000,1133.2,2,AShan_35(Clone),0,02_AShan_35(Clone),Stance1
+13292,hitP1_慢光,1000,1073.8,3,AShan_35(Clone),10,02_AShan_35(Clone),Stance1
+13313,state,1000,1073.8,3,,,02_AShan_35(Clone),Stance1
+13408,end,1000,1073.8,0,,,02_AShan_AS00(Clone),Stance1

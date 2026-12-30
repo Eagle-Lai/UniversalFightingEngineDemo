@@ -1,0 +1,45 @@
+using UFE3D;
+using FPLibrary;
+using System.IO;
+using System.Collections.Generic;
+var p=UFE.GetControlsScript(1);var q=UFE.GetControlsScript(2);if(!p||!q||!p.harbor||p.harbor.slot!=6)return "wait";
+var path="ArtSource/HarborV3/Animation/02_AShan/Stage21/RUN/";Directory.CreateDirectory(path);
+var a=p.character.GetComponent<Animator>();
+string Clip()=>a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name;
+void Log(string msg){File.AppendAllText(path+"events.csv",UFE.currentFrame+","+msg+","+p.lifeInfo.currentValue+","+q.lifeInfo.currentValue+","+q.comboHits+","+p.currentMove?.name+","+p.currentMove?.currentFrame+","+Clip()+","+p.MoveSet.currentCombatStance+"\n");}
+void Photo(string msg){
+ var cam=Camera.main??Camera.allCameras.First();var rt=RenderTexture.GetTemporary(800,450,24);var old=RenderTexture.active;var target=cam.targetTexture;var tex=new Texture2D(800,450,TextureFormat.RGB24,false);
+ try{cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,800,450),0,0);tex.Apply();File.WriteAllBytes(path+msg+".jpg",tex.EncodeToJPG(92));}
+ finally{cam.targetTexture=target;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);}
+}
+int photos=0;bool pending=false;
+void HitEvent(HitBox b,MoveInfo m,Hit h,ControlsScript who){if(p&&q){Log("hitP"+who.playerNum+"_"+m?.moveName);pending=true;}}
+void Press(int key,int dir=5){
+ var now=new Dictionary<InputReferences,InputEvents>();var prev=new Dictionary<InputReferences,InputEvents>();
+ void Add(InputType t,int i,InputEvents v){var r=new InputReferences{inputType=t,engineRelatedButton=ButtonPress.Button1+i};now[r]=v;prev[r]=new InputEvents(false);}
+ Add(InputType.HorizontalAxis,0,new InputEvents((Fix64)(((dir-1)%3-1)*-p.mirror)));Add(InputType.VerticalAxis,0,new InputEvents((Fix64)((dir-1)/3-1)));
+ for(int k=0;k<6;k++)Add(InputType.Button,k,new InputEvents((key&(1<<k))!=0));
+ var req=p.harbor.Read(prev,now);if(req==null){if(key!=0)Log("unread");return;}var parsed=p.harbor.ParseInput(req);
+ Log((parsed==null?"denied_":"input_")+req.name);
+ if(parsed!=null){p.storedMove=parsed;p.storedMoveTime=(Fix64)UFE.config.executionBufferTime/UFE.config.fps;}
+}
+UFE.OnHit+=HitEvent;
+var db=GameConfig.GameTables.Models;
+var aa=db.MoveSet("_2DFighter/AShan/A");var bb=db.MoveSet("_2DFighter/AShan/B");
+var moves=aa.attackMoves.Concat(bb.attackMoves).Distinct().Where(m=>" 47 62 75 B15 ".Contains(" "+m.name.Split('_').Last()+" ")).OrderBy(x=>x.name).ToArray();moves=Enumerable.Range(0,4).SelectMany(x=>moves).ToArray();
+long last=UFE.currentFrame-150;int i=0;string code="";string prev="";bool seen=false;
+EditorApplication.CallbackFunction action=null;
+action=()=>{
+ if(!Application.isPlaying||!p||!q||i>=moves.Length&&UFE.currentFrame-last>115){EditorApplication.update-=action;UFE.OnHit-=HitEvent;if(p&&q)Log("done");return;}
+ if(!UFE.gameRunning||UFE.IsPaused())return;
+ var f=UFE.currentFrame-last;
+ if(i>0&&f>0&&!seen&&Clip()!=null&&Clip().StartsWith("02_AShan_"+code+"(")){seen=true;Log("play_"+code);}
+ if(p.currentMove!=null&&p.currentMove.currentFrame>=6&&p.currentMove.currentFrame<=12){var h=p.currentMove.hits.First();var pt=p.HitBoxes.hitBoxes.First(v=>v.bodyPart==h.hurtBoxes[0].bodyPart).position.position;var head=q.HitBoxes.hitBoxes.First(v=>v.bodyPart==UFE3D.BodyPart.head).position.position;Log("at"+pt.ToString()+"to"+head.ToString());}if(pending){pending=false;if(photos++<140)Photo(code+"_"+photos);}
+ if(i>=moves.Length||f<12||f<130&&(p.currentMove!=null||q.stunTime>0||q.currentState==PossibleStates.Down||!q.Physics.IsGrounded()||q.currentMove!=null))return;
+ var next=moves[i++];last=UFE.currentFrame;code=next.name.Split('_').Last();seen=false;
+ p.MoveSet.ChangeMoveStances(bb.attackMoves.Contains(next)&&!aa.attackMoves.Contains(next)?CombatStances.Stance2:CombatStances.Stance1);
+ var distance=(code=="62"?new[]{4.2,4.65,5.0,5.36}:new[]{1.14,1.48,1.74,1.96})[(i-1)/4];int sign=-p.mirror;
+ p.SetPosition(new FPVector((Fix64)(-distance*sign),0,0));q.SetPosition(new FPVector((Fix64)(distance*sign),0,0));
+ if(" 47 55 75 A14 B15 ".Contains(" "+code+" ")){q.SetPosition(new FPVector((Fix64)(distance*sign),(Fix64)3.4,0));}Log("cast_"+code);p.CastMove(next,true,true);
+};
+EditorApplication.update+=action;return moves.Length;

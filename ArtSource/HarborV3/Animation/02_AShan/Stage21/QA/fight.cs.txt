@@ -1,0 +1,41 @@
+using UFE3D;
+using FPLibrary;
+using System.IO;
+using System.Collections.Generic;
+var p=UFE.GetControlsScript(1);var q=UFE.GetControlsScript(2);if(!p||!q||!p.harbor||p.harbor.slot!=6)return "wait";
+var path="ArtSource/HarborV3/Animation/02_AShan/Stage21/RUN/";Directory.CreateDirectory(path);
+var a=p.character.GetComponent<Animator>();
+string Clip()=>a.GetCurrentAnimatorClipInfo(0).FirstOrDefault().clip?.name;
+void Log(string msg){File.AppendAllText(path+"events.csv",UFE.currentFrame+","+msg+","+p.lifeInfo.currentValue+","+q.lifeInfo.currentValue+","+q.comboHits+","+p.currentMove?.name+","+p.currentMove?.currentFrame+","+Clip()+","+p.MoveSet.currentCombatStance+"\n");}
+void Photo(string msg){
+ var cam=Camera.main??Camera.allCameras.First();var rt=RenderTexture.GetTemporary(800,450,24);var old=RenderTexture.active;var target=cam.targetTexture;var tex=new Texture2D(800,450,TextureFormat.RGB24,false);
+ try{cam.targetTexture=rt;cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,800,450),0,0);tex.Apply();File.WriteAllBytes(path+msg+".jpg",tex.EncodeToJPG(92));}
+ finally{cam.targetTexture=target;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);}
+}
+int photos=0;bool pending=false;
+void HitEvent(HitBox b,MoveInfo m,Hit h,ControlsScript who){if(p&&q){Log("hitP"+who.playerNum+"_"+m?.moveName);pending=true;}}
+void Press(int key,int dir=5){
+ var now=new Dictionary<InputReferences,InputEvents>();var prev=new Dictionary<InputReferences,InputEvents>();
+ void Add(InputType t,int i,InputEvents v){var r=new InputReferences{inputType=t,engineRelatedButton=ButtonPress.Button1+i};now[r]=v;prev[r]=new InputEvents(false);}
+ Add(InputType.HorizontalAxis,0,new InputEvents((Fix64)(((dir-1)%3-1)*-p.mirror)));Add(InputType.VerticalAxis,0,new InputEvents((Fix64)((dir-1)/3-1)));
+ for(int k=0;k<6;k++)Add(InputType.Button,k,new InputEvents((key&(1<<k))!=0));
+ var req=p.harbor.Read(prev,now);if(req==null){if(key!=0)Log("unread");return;}var parsed=p.harbor.ParseInput(req);
+ Log((parsed==null?"denied_":"input_")+req.name);
+ if(parsed!=null){p.storedMove=parsed;p.storedMoveTime=(Fix64)UFE.config.executionBufferTime/UFE.config.fps;}
+}
+UFE.OnHit+=HitEvent;long start=UFE.currentFrame;string prior="";var once=new HashSet<string>();int count=0;
+EditorApplication.CallbackFunction act=null;
+act=()=>{
+ if(!Application.isPlaying||!p||!q||UFE.currentFrame-start>160||count++>2500){EditorApplication.update-=act;UFE.OnHit-=HitEvent;if(p&&q)Log("end");return;}
+ var m=p.currentMove;var code=m?.name??"idle";
+ if(code!=prior){prior=code;Log("state");}
+ if(pending&&photos<14){pending=false;Photo("hit"+photos++); }
+ if(m!=null&&m.hitConfirmOnStrike&&m.frameLinks.Any(l=>m.currentFrame>=l.activeFramesBegins&&m.currentFrame<=l.activeFramesEnds)&&once.Add(code)){
+  if(code.StartsWith("AShan_A01"))Press(2);
+  else if(code.StartsWith("AShan_A02"))Press(1,6);
+  else if(code.StartsWith("AShan_23")){Press(0,2);Press(0,3);Press(8,6);}
+  else if(code.StartsWith("AShan_38"))Press(1);
+ }
+};
+EditorApplication.update+=act;
+p.SetPosition(new FPVector((Fix64)(-1.3),0,0));q.SetPosition(new FPVector((Fix64)1.3,0,0));Log("begin");Press(1);return "start";

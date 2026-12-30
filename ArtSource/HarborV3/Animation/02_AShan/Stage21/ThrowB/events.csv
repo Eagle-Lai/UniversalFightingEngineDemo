@@ -1,0 +1,8 @@
+5773,begin,1000,1230,0,,,02_AShan_BS00(Clone),Stance2
+5773,input_AShan_21,1000,1230,0,,,02_AShan_BS00(Clone),Stance2
+5773,state,1000,1230,0,,,02_AShan_BS00(Clone),Stance2
+5776,state,1000,1230,0,AShan_21(Clone),2,02_AShan_21(Clone),Stance2
+5779,state,1000,1230,0,AShan_C21(Clone),0,02_AShan_C21(Clone),Stance2
+5794,hitP1_搭肩急停,1000,1080,1,AShan_C21(Clone),15,02_AShan_C21(Clone),Stance2
+5822,state,1000,1080,0,,,02_AShan_C21(Clone),Stance2
+5934,end,1000,1080,0,,,02_AShan_BS00(Clone),Stance2
