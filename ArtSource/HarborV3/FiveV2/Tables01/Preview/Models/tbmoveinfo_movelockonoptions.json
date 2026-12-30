@@ -1,0 +1,326 @@
+[
+  {
+    "owner": "0969ff37bc7b1a949aeccdb96b1a982e",
+    "slot": "lockOnTargets[0]",
+    "title": "FireBall",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 4,
+    "v_targetSwitchType": "NearestTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "08a36eaa6abf8274abdd472a99152506",
+    "slot": "lockOnTargets[0]",
+    "title": "KickJumpingHeavy",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 2,
+    "v_targetSwitchType": "NearestTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "3a8053516c0a0c146805395c6fbccf75",
+    "slot": "lockOnTargets[0]",
+    "title": "KickStandingHeavy",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 2,
+    "v_targetSwitchType": "NearestTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "ff01e5d848489ee4fb97ea97a0635f7b",
+    "slot": "lockOnTargets[0]",
+    "title": "Launcher",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 2,
+    "v_targetSwitchType": "NearestTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "f94a98649bc7242419bb92f095012626",
+    "slot": "lockOnTargets[0]",
+    "title": "PunchJumpingHeavy",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "NoTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "2d701c40286c80a41a1d439f96e591c2",
+    "slot": "lockOnTargets[0]",
+    "title": "PunchJumpingLight",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 2,
+    "v_targetSwitchType": "NoTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "e615ebed3ebb6ce4188b368278862ad4",
+    "slot": "lockOnTargets[0]",
+    "title": "PunchStandingHeavy",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 2,
+    "v_targetSwitchType": "NearestTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "c5fae89b67a5d1249acffcd327a61b7b",
+    "slot": "lockOnTargets[0]",
+    "title": "PunchStandingLight",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 2,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "e95c84c0c7f531c46b8fd333bcdeee04",
+    "slot": "lockOnTargets[0]",
+    "title": "SuperJump",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "NoTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "b123aec90cdb91e4d80e2c3bc25a5ab1",
+    "slot": "lockOnTargets[0]",
+    "title": "WallLauncher",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 3,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "bbe75bfd1568b384fb97670376096378",
+    "slot": "lockOnTargets[0]",
+    "title": "Assist_Call",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "753da80383f8dc24f893b2ff34498ab0",
+    "slot": "lockOnTargets[0]",
+    "title": "Crouch_N2",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 7,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "0d85ffba7add2b4429cd670533361a16",
+    "slot": "lockOnTargets[0]",
+    "title": "Dash_BB",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "f85478028deacca48aeb658e20fbe123",
+    "slot": "lockOnTargets[0]",
+    "title": "Dash_FF",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "7aca7af4aecb2724ba35b1dffd24721e",
+    "slot": "lockOnTargets[0]",
+    "title": "Jump_N1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "188fd9b997c1d764ca9758db7a597f2a",
+    "slot": "lockOnTargets[0]",
+    "title": "Jump_N3",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "560562820cd1a0041bf238449e59797f",
+    "slot": "lockOnTargets[0]",
+    "title": "S_Stand_DF1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 25,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "546d40fe7ef3c6c4c9e6a1dfc2984154",
+    "slot": "lockOnTargets[0]",
+    "title": "S_Stand_DF1DF1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 25,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "df6efc908e395ee419dddee366b9a441",
+    "slot": "lockOnTargets[0]",
+    "title": "S_Stand_DF1DF1DF1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 26,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "c52ebeb1dfebc304c9ba192c3a1d9f2e",
+    "slot": "lockOnTargets[0]",
+    "title": "S_Stand_DF2",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 36,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "97a41f10cbb8c4049b6fc07a6795b66b",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_DF1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 35,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "54d0f33ae41fdde47baa3163a49c78e9",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_DF1DF1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 35,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "48db3ae4582a11547909b59d8e41bd02",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_DF1DF1DF1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 39,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "37186c0d25230c347935d97c22690566",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_DF2",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 43,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "2e6c65b73b53e2f4fa47ae1578775800",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_F3",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "8165544af1cdc744b866ef35fe6c2548",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_FDF3",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "c8450fd191fb7c145b353619ef66354f",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_N1",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "ea906ecc8aacb6d4a9bf5cc6290a34ad",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_N2",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "9305647139b30a649af3f344de7ddb8c",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_N22",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "b7cb0f24c0b1f8a4bb8edcc929e53e5a",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_N3",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "7650b9de3fc799149a362115ad435c3e",
+    "slot": "lockOnTargets[0]",
+    "title": "Stand_Super_E12",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "28c45fb400c0f924c915882bc538214c",
+    "slot": "lockOnTargets[0]",
+    "title": "ThrowAttempt",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 6,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "72d5a2a4642c6e44f97fa8a9b3888cf7",
+    "slot": "lockOnTargets[0]",
+    "title": "ThrowConfirm",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "72d5a2a4642c6e44f97fa8a9b3888cf7",
+    "slot": "lockOnTargets[1]",
+    "title": "ThrowConfirm",
+    "v_activeFramesBegin": 60,
+    "v_activeFramesEnds": 104,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "86e7904c6bb90e6468d6ede5497e0962",
+    "slot": "lockOnTargets[0]",
+    "title": "ThrowReaction",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 1,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  },
+  {
+    "owner": "92097f3fb0fae3b41bccf8ec736a4c93",
+    "slot": "lockOnTargets[0]",
+    "title": "WallLauncher",
+    "v_activeFramesBegin": 0,
+    "v_activeFramesEnds": 24,
+    "v_targetSwitchType": "CurrentTarget",
+    "v_rotationSpeed": "0"
+  }
+]

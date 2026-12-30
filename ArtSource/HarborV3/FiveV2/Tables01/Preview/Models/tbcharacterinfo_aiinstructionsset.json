@@ -1,0 +1,261 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Ellen",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Ellen",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Ellen",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Ethan",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Mecanim_Bot",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Mecanim_Bot",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Mecanim_Bot",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Mike",
+    "v_aiInfo": "50d4630698994bd45b6f19bf649b3a90",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Mike",
+    "v_aiInfo": "0cbb4bf9fc37e2540a4b1900a715cbb1",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Mike",
+    "v_aiInfo": "17d8c9859bca4a548a7621c06d6cfebf",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Robot_Kyle",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Robot_Kyle",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Robot_Kyle",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Suzan",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "aiInstructionsSet[1]",
+    "title": "Suzan",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "aiInstructionsSet[2]",
+    "title": "Suzan",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Robot_KyleArena",
+    "v_aiInfo": "5c7f03bfedfeaca42a91e28c053f9ce0",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Ethan3D",
+    "v_aiInfo": "67e0b6fafa88c46488258f82530ab56a",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "aiInstructionsSet[0]",
+    "title": "Robot_Kyle3D",
+    "v_aiInfo": "791c92735d87af04e9d26344289ea785",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "aiInstructionsSet[0]",
+    "title": "LanShan",
+    "v_aiInfo": "194d8c5ad8534c040aa61e79540c24de",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "aiInstructionsSet[1]",
+    "title": "LanShan",
+    "v_aiInfo": "4d6caeb33e108b54daba946ff823de6d",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "aiInstructionsSet[2]",
+    "title": "LanShan",
+    "v_aiInfo": "208c8f84c4af06b42b150183c9e3d3a3",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "aiInstructionsSet[0]",
+    "title": "TingYu",
+    "v_aiInfo": "50d4630698994bd45b6f19bf649b3a90",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "aiInstructionsSet[1]",
+    "title": "TingYu",
+    "v_aiInfo": "0cbb4bf9fc37e2540a4b1900a715cbb1",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "aiInstructionsSet[2]",
+    "title": "TingYu",
+    "v_aiInfo": "17d8c9859bca4a548a7621c06d6cfebf",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "aiInstructionsSet[0]",
+    "title": "ZhuOu",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "aiInstructionsSet[1]",
+    "title": "ZhuOu",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "aiInstructionsSet[2]",
+    "title": "ZhuOu",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "aiInstructionsSet[0]",
+    "title": "MoChao",
+    "v_aiInfo": "ef28c073dc08bbe4f8b4cf92580451b7",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "aiInstructionsSet[1]",
+    "title": "MoChao",
+    "v_aiInfo": "a7ae757e249c795408f54543437cc8e6",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "aiInstructionsSet[2]",
+    "title": "MoChao",
+    "v_aiInfo": "c87f87e2febcfca4f81838365ed72a16",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "aiInstructionsSet[0]",
+    "title": "ChiLun",
+    "v_aiInfo": "381a98fe3348ea640801d8072511a960",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "aiInstructionsSet[1]",
+    "title": "ChiLun",
+    "v_aiInfo": "388fce0a954ca8544a84bdd1c4b66fba",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "aiInstructionsSet[2]",
+    "title": "ChiLun",
+    "v_aiInfo": "68a028838c8be5947880fd975acc4ca7",
+    "v_behavior": "Defensive"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "aiInstructionsSet[0]",
+    "title": "ShuangPai",
+    "v_aiInfo": "50d4630698994bd45b6f19bf649b3a90",
+    "v_behavior": "Aggressive"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "aiInstructionsSet[1]",
+    "title": "ShuangPai",
+    "v_aiInfo": "0cbb4bf9fc37e2540a4b1900a715cbb1",
+    "v_behavior": "Balanced"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "aiInstructionsSet[2]",
+    "title": "ShuangPai",
+    "v_aiInfo": "17d8c9859bca4a548a7621c06d6cfebf",
+    "v_behavior": "Defensive"
+  }
+]

@@ -1,0 +1,826 @@
+[
+  {
+    "owner": "acb4d7a241211504aa0fee49b458dbd4",
+    "slot": "meterSettings[0]",
+    "title": "Assist_Call",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "9248942738b045444ac31f453cf4f4c9",
+    "slot": "meterSettings[0]",
+    "title": "Assist_Call_Super2_DF4",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "4ff8210b96b80eb49a738f5ec697bc1a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "d4bd5e580de9ab840aae07e0b7f055a7",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a320b3894d27c7140a5cca16ec987e8d",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8c1f520baa592954a9d9f02af4a2c46a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b15991d4951e91b488417c315b33356a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_F3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "069844d353e0db9498fc08cfd2a8fad2",
+    "slot": "meterSettings[0]",
+    "title": "Stand_FDF3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6cfa48615d6100d4290c3f5d2fca0895",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "eb94b041344f1f742b76d44a04b3893e",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N22",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "73b0ef5d2134fcb46979206907fd2e34",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "meterSettings[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "d8c6f26a92c1051468eb9f2e5e54fb1e",
+    "slot": "meterSettings[0]",
+    "title": "HouyokuSen",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a1dcede3ea039844a952770ab0eb3427",
+    "slot": "meterSettings[0]",
+    "title": "Hyakuretsukyaku",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "39b2646b1ec5cbf41ac71a8cf5e80697",
+    "slot": "meterSettings[0]",
+    "title": "SpinningOrb",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b27d4e6a2973c1a47a13969a087e1eff",
+    "slot": "meterSettings[0]",
+    "title": "DragonPunchHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "fc9a298c598c2444a8c17295d747ee8f",
+    "slot": "meterSettings[0]",
+    "title": "DragonPunchLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "f19a4a004a16491468eae2f9f9f88a94",
+    "slot": "meterSettings[0]",
+    "title": "DragonPunchMedium",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "cccdfa34dc64a614193a8ff42a3fc2c8",
+    "slot": "meterSettings[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6713053791658224b9ba2423839bb21e",
+    "slot": "meterSettings[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "5444367db5d545d47868869e1a091fcd",
+    "slot": "meterSettings[0]",
+    "title": "FireBallMedium",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8c986580fbdc05e41b5171055f8baf72",
+    "slot": "meterSettings[0]",
+    "title": "MetsuShoryuken",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8c36bc67aa9f6a34da526ae64c16569d",
+    "slot": "meterSettings[0]",
+    "title": "ShinkuHadoken",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a1c40a7517d836b45ad094cf9a454b8a",
+    "slot": "meterSettings[0]",
+    "title": "Shinryuken",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "74dbc0b5bb182b84980cb5441a1b901f",
+    "slot": "meterSettings[0]",
+    "title": "Shouryuu-ReppaStart",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "44d4c4fbbdc1ca74384ec8d2d4d10b81",
+    "slot": "meterSettings[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "61605bd8baf05b041a05edd5c2b6c2a3",
+    "slot": "meterSettings[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "323c6b97238aecf4183ea690a681635a",
+    "slot": "meterSettings[0]",
+    "title": "Focus Cancel",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ad8e56a260bd08b41865c65791498d28",
+    "slot": "meterSettings[0]",
+    "title": "PowerHit",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "0969ff37bc7b1a949aeccdb96b1a982e",
+    "slot": "meterSettings[0]",
+    "title": "FireBall",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "bbe75bfd1568b384fb97670376096378",
+    "slot": "meterSettings[0]",
+    "title": "Assist_Call",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "97a41f10cbb8c4049b6fc07a6795b66b",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "54d0f33ae41fdde47baa3163a49c78e9",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "48db3ae4582a11547909b59d8e41bd02",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF1DF1DF1",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "37186c0d25230c347935d97c22690566",
+    "slot": "meterSettings[0]",
+    "title": "Stand_DF2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "2e6c65b73b53e2f4fa47ae1578775800",
+    "slot": "meterSettings[0]",
+    "title": "Stand_F3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "8165544af1cdc744b866ef35fe6c2548",
+    "slot": "meterSettings[0]",
+    "title": "Stand_FDF3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ea906ecc8aacb6d4a9bf5cc6290a34ad",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N2",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "9305647139b30a649af3f344de7ddb8c",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N22",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b7cb0f24c0b1f8a4bb8edcc929e53e5a",
+    "slot": "meterSettings[0]",
+    "title": "Stand_N3",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "7650b9de3fc799149a362115ad435c3e",
+    "slot": "meterSettings[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "5401bdd6e2ed45c459f17a12787badd1",
+    "slot": "meterSettings[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "aec7d37e93b33d3488040e4a7e8c3e75",
+    "slot": "meterSettings[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "f13d7ab877f92f8e9d2c490b91c39f92",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_79",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "af722f9f944937a48f249a0483948271",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_80",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "adc1cf4e111ef47a6db8994969d71cc9",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_81",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "cd65b8894be4b513ac02d9ff97e734ec",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_82",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "3ad47efa054b3013695c9397f748f2f7",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_83",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "71fb4b6706ac360ec8af319d45f8acd0",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_84",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "7bf3b73ec2c19bcd677c65790a13e50b",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_85",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "bf1757b5304b52bc669c6e4830b8de51",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_86",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "fb986c1a751cc169d7aed3dbf23031e9",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_87",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "e56ba155ea1756a72cadd0b1851652e9",
+    "slot": "meterSettings[0]",
+    "title": "LanShan_88",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "af8fc5a53016bcdddc09e35485e1d387",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_87",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6434772f06ec4c8b93c82676cf6bdb97",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_79",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "f2633fd0cd6c892713a93b7f085474b1",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_80",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6cc1ad0ac5a8c6887dc4f507ebe70f77",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_81",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "7abc5dc93e3946cba2219a8578014e79",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_82",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "52244397e86aa94dde9acec004145525",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_83",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "239dbb9a345984675a4ac4077f492913",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_84",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "3bcb3db0cef4a9c67759cc57d285e022",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_85",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "2fb43e49450ac5a4ef63ea8696692298",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_86",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "4b6e9082063267a25bb16ee86db574a1",
+    "slot": "meterSettings[0]",
+    "title": "TingYu_88",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "392cf9c40b3fc0d35a34d7cdac4d7763",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_87",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a6e41636227601eb77ce20478e120343",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_79",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "39e0e9409a8042c5acf0a704a296a4da",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_80",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "7823012e289c67cd544802f9b8a5092c",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_81",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "499d8f2648b921962b16c4df881a8c10",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_82",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "a3f502d92f0d97c4df9a32bcdfd74113",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_83",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "877e3516622c34ec9cb60aa85e452fcd",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_84",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "574801c8283f0c459036ed07afc24b01",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_85",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ff20d69a54620ce0fa041e7652fd5a04",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_86",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "c067c0125fe6da7ef097040b29c25d00",
+    "slot": "meterSettings[0]",
+    "title": "ZhuOu_88",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "55ee1ac9d4196fb60e3419364edefac8",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_79",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "e02671b48feb065b13d4a1a83e5b0ae0",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_80",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "0d75b7d4964dd929a4e180f83a1b955d",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_81",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "231ee47d66c9449e2de2dd7bf7bc726d",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_82",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b45a691e2353224c1cfc93a6718429e3",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_83",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "bd06204d2487ca03d7807531fed9319e",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_84",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "5d6590cf489e2c2a3e1fc2b90cb842ee",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_85",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "bf9e9e928cb57ed97e30a4d392b91322",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_86",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "d9a68e79991bd4bcc7304394b650c57a",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_87",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "449bcc5e63c2591e0ff988e7ed55c17f",
+    "slot": "meterSettings[0]",
+    "title": "MoChao_88",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "cd800aa178b5d329947f1c3b734a0692",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_87",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6d5bbe08c05ef08206c14e41368531d0",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_79",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "28d94dd657f48ec5760864b954a0b504",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_80",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ee55ce680824add31d9d23df523cd544",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_81",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "4b474a77377408f1dcb70fe870602972",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_82",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "21711709a9c037af872dcc8cb5e72791",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_83",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "2c8d00c400c2dc0cb24b962ad3e5f6d1",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_84",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "1fc168c4d3fa9bf45467c523e69257be",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_85",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "5aefe2f5887689c64ff168c0d169b9b6",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_86",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "62cd7b084c79174c4d9f977f59f9e920",
+    "slot": "meterSettings[0]",
+    "title": "ChiLun_88",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "858f80f8d2247718308ad8a8fd1dc2df",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_87",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "005e6c7519b968ef32f8b8fae5dde822",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_79",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "e0bf67ec209ed7994e5948c21de72079",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_80",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "898b9f19bd4876cb78fe27802437e97d",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_81",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "488107f4de377c8793f4f683f753c5a0",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_82",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b6f3ede1e1b081f8d6e649ad0365b720",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_83",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "986ccf33c3d30eca3d946f46daa5bc60",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_84",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "ccae3702214102c35dd504b87f0febf9",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_85",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "6d1ded6c434fb93d6ed0e5dc8d28988b",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_86",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  },
+  {
+    "owner": "b50ecb5a78df88497f0b6df372ea3a48",
+    "slot": "meterSettings[0]",
+    "title": "ShuangPai_88",
+    "v_castingFrame": 1,
+    "v_meterAdjustment": "1",
+    "v_editorToggle": false
+  }
+]

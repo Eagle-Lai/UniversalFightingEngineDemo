@@ -1,0 +1,90 @@
+[
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[0]",
+    "title": "Config_2D_Fighter",
+    "v_modeName": "~sTag%20Battle%20%28DBZF%5CMarvel%29%20-%202D%203v3%20Tag%20Team",
+    "v_teams": "2",
+    "v_teamsToggle": true
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[1]",
+    "title": "Config_2D_Fighter",
+    "v_modeName": "Scramble (SFxTK) - 2D 2v2 Team Fight",
+    "v_teams": "2",
+    "v_teamsToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[2]",
+    "title": "Config_2D_Fighter",
+    "v_modeName": "Dynamic Battle (SFA3) - 2D 2v1 Boss Fight",
+    "v_teams": "2",
+    "v_teamsToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[3]",
+    "title": "Config_2D_Fighter",
+    "v_modeName": "Tag Boss (MvC3) - 2D 3v1 Boss Fight",
+    "v_teams": "2",
+    "v_teamsToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[0]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_modeName": "~sTag%20Battle%20%28DBZF%5CMarvel%29%20-%202D%203v3%20Tag%20Team",
+    "v_teams": "2",
+    "v_teamsToggle": true
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[1]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_modeName": "Scramble (SFxTK) - 2D 2v2 Team Fight",
+    "v_teams": "2",
+    "v_teamsToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[2]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_modeName": "Dynamic Battle (SFA3) - 2D 2v1 Boss Fight",
+    "v_teams": "2",
+    "v_teamsToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[3]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_modeName": "Tag Boss (MvC3) - 2D 3v1 Boss Fight",
+    "v_teams": "2",
+    "v_teamsToggle": false
+  },
+  {
+    "owner": "6658258e2d94bac4c843b490f9e1492b",
+    "slot": "teamModes[0]",
+    "title": "Config_3D_Arena",
+    "v_modeName": "Tag Battle (Tekken TT) - 3D 2v2 Tag Team",
+    "v_teams": "2",
+    "v_teamsToggle": true
+  },
+  {
+    "owner": "ac4cefb9aebe4804d95758e685976738",
+    "slot": "teamModes[0]",
+    "title": "Config_3D_Fighter_T1",
+    "v_modeName": "Tag Battle (Tekken TT) - 3D 2v2 Tag Team",
+    "v_teams": "2",
+    "v_teamsToggle": true
+  },
+  {
+    "owner": "a2ccf44f26f118f4393b4ea73b4ababa",
+    "slot": "teamModes[0]",
+    "title": "Config_3D_Fighter_T2",
+    "v_modeName": "Tag Battle (Tekken TT) - 3D 2v2 Tag Team",
+    "v_teams": "2",
+    "v_teamsToggle": true
+  }
+]

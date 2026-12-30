@@ -1,0 +1,4125 @@
+{
+ "unit": "03_FeiZhe",
+ "rows": [
+  {
+   "id": "AS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "守住中线",
+   "start": 1,
+   "key": "03_FeiZhe_AS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚蓄劲",
+   "start": 134,
+   "key": "03_FeiZhe_BS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS01",
+   "name": "呼吸",
+   "total": 135,
+   "kind": "基础",
+   "at": [],
+   "body": "肩沉肋扩",
+   "start": 267,
+   "key": "03_FeiZhe_AS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS01",
+   "name": "呼吸",
+   "total": 135,
+   "kind": "基础",
+   "at": [],
+   "body": "呼气压髋",
+   "start": 403,
+   "key": "03_FeiZhe_BS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚领步",
+   "start": 539,
+   "key": "03_FeiZhe_AS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚推跨",
+   "start": 588,
+   "key": "03_FeiZhe_BS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚先撤",
+   "start": 637,
+   "key": "03_FeiZhe_AS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚蹬离",
+   "start": 686,
+   "key": "03_FeiZhe_BS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "双肘守腹",
+   "start": 735,
+   "key": "03_FeiZhe_AS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝压低",
+   "start": 768,
+   "key": "03_FeiZhe_BS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS05",
+   "name": "起跳",
+   "total": 4,
+   "kind": "基础",
+   "at": [],
+   "body": "压踝蹬直",
+   "start": 801,
+   "key": "03_FeiZhe_AS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS05",
+   "name": "起跳",
+   "total": 4,
+   "kind": "基础",
+   "at": [],
+   "body": "后胯先起",
+   "start": 806,
+   "key": "03_FeiZhe_BS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS06",
+   "name": "落地",
+   "total": 5,
+   "kind": "基础",
+   "at": [],
+   "body": "前掌先着",
+   "start": 811,
+   "key": "03_FeiZhe_AS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS06",
+   "name": "落地",
+   "total": 5,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝吸震",
+   "start": 817,
+   "key": "03_FeiZhe_BS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "双膝微收",
+   "start": 823,
+   "key": "03_FeiZhe_AS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "上臂护头",
+   "start": 884,
+   "key": "03_FeiZhe_BS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "后足推地",
+   "start": 945,
+   "key": "03_FeiZhe_AS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "前肩领身",
+   "start": 1004,
+   "key": "03_FeiZhe_BS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "双臂护面",
+   "start": 1063,
+   "key": "03_FeiZhe_AS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "侧腰回摆",
+   "start": 1120,
+   "key": "03_FeiZhe_BS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "膝盖朝前",
+   "start": 1177,
+   "key": "03_FeiZhe_AS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "髋向后坐",
+   "start": 1228,
+   "key": "03_FeiZhe_BS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "前足找地",
+   "start": 1279,
+   "key": "03_FeiZhe_AS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "跨步制动",
+   "start": 1330,
+   "key": "03_FeiZhe_BS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S00",
+   "name": "站防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1381,
+   "key": "03_FeiZhe_S00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S01",
+   "name": "蹲防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1454,
+   "key": "03_FeiZhe_S01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S02",
+   "name": "站挡",
+   "total": 18,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1527,
+   "key": "03_FeiZhe_S02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S03",
+   "name": "蹲挡",
+   "total": 20,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1546,
+   "key": "03_FeiZhe_S03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S04",
+   "name": "头轻",
+   "total": 19,
+   "kind": "基础",
+   "at": [],
+   "body": "头偏向无甲侧，发梢扫过脸侧",
+   "start": 1567,
+   "key": "03_FeiZhe_S04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S05",
+   "name": "头重",
+   "total": 31,
+   "kind": "基础",
+   "at": [],
+   "body": "头偏向无甲侧，发梢扫过脸侧",
+   "start": 1587,
+   "key": "03_FeiZhe_S05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S06",
+   "name": "胸轻",
+   "total": 21,
+   "kind": "基础",
+   "at": [],
+   "body": "头偏向无甲侧，发梢扫过脸侧",
+   "start": 1619,
+   "key": "03_FeiZhe_S06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S07",
+   "name": "胸重",
+   "total": 35,
+   "kind": "基础",
+   "at": [],
+   "body": "头偏向无甲侧，发梢扫过脸侧",
+   "start": 1641,
+   "key": "03_FeiZhe_S07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S08",
+   "name": "腹轻",
+   "total": 22,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1677,
+   "key": "03_FeiZhe_S08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S09",
+   "name": "腹重",
+   "total": 37,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1700,
+   "key": "03_FeiZhe_S09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S10",
+   "name": "腿伤",
+   "total": 26,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1738,
+   "key": "03_FeiZhe_S10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S11",
+   "name": "蹲伤",
+   "total": 27,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1765,
+   "key": "03_FeiZhe_S11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S12",
+   "name": "浮空",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1793,
+   "key": "03_FeiZhe_S12",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S13",
+   "name": "后飞",
+   "total": 44,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1842,
+   "key": "03_FeiZhe_S13",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S14",
+   "name": "翻转",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1887,
+   "key": "03_FeiZhe_S14",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S15",
+   "name": "弹地",
+   "total": 38,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1938,
+   "key": "03_FeiZhe_S15",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S16",
+   "name": "弹墙",
+   "total": 40,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 1977,
+   "key": "03_FeiZhe_S16",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S17",
+   "name": "空中受击",
+   "total": 30,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2018,
+   "key": "03_FeiZhe_S17",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S18",
+   "name": "仰倒",
+   "total": 55,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2049,
+   "key": "03_FeiZhe_S18",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S19",
+   "name": "俯倒",
+   "total": 57,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2105,
+   "key": "03_FeiZhe_S19",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S20",
+   "name": "仰卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "收肩避开尖角，以背阔肌接地",
+   "start": 2163,
+   "key": "03_FeiZhe_S20",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S21",
+   "name": "俯卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "收肩避开尖角，以背阔肌接地",
+   "start": 2244,
+   "key": "03_FeiZhe_S21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S22",
+   "name": "仰起",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "收肩避开尖角，以背阔肌接地",
+   "start": 2325,
+   "key": "03_FeiZhe_S22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S23",
+   "name": "俯起",
+   "total": 75,
+   "kind": "基础",
+   "at": [],
+   "body": "收肩避开尖角，以背阔肌接地",
+   "start": 2398,
+   "key": "03_FeiZhe_S23",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "A01",
+   "name": "裁指",
+   "total": 14,
+   "kind": "中38",
+   "at": [
+    5
+   ],
+   "body": "掌尖裁肩",
+   "input": "站1",
+   "block": "+1",
+   "follow": "A02·A08\n中 7～10",
+   "damage": [
+    38
+   ],
+   "start": 2474,
+   "key": "03_FeiZhe_A01",
+   "first": 5,
+   "raw": 38,
+   "links": [
+    "A02",
+    "A08"
+   ],
+   "lo": 7,
+   "hi": 10
+  },
+  {
+   "id": "A02",
+   "name": "穿针",
+   "total": 22,
+   "kind": "中66",
+   "at": [
+    8
+   ],
+   "body": "指节点肋",
+   "input": "站2",
+   "block": "-2",
+   "follow": "23·38\n中 10～13",
+   "damage": [
+    66
+   ],
+   "start": 2489,
+   "key": "03_FeiZhe_A02",
+   "first": 8,
+   "raw": 66,
+   "links": [
+    "23",
+    "38"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A03",
+   "name": "破面",
+   "total": 35,
+   "kind": "中102",
+   "at": [
+    13
+   ],
+   "body": "后掌推胸",
+   "input": "站3",
+   "block": "-8",
+   "follow": "45\n中 15～18",
+   "damage": [
+    102
+   ],
+   "start": 2512,
+   "key": "03_FeiZhe_A03",
+   "first": 13,
+   "raw": 102,
+   "links": [
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "A04",
+   "name": "点绯",
+   "total": 15,
+   "kind": "低38",
+   "at": [
+    6
+   ],
+   "body": "绷脚点胫",
+   "input": "站4",
+   "block": "+1",
+   "follow": "A05\n中 8～11",
+   "damage": [
+    38
+   ],
+   "start": 2548,
+   "key": "03_FeiZhe_A04",
+   "first": 6,
+   "raw": 38,
+   "links": [
+    "A05"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A05",
+   "name": "绕膝",
+   "total": 24,
+   "kind": "中66",
+   "at": [
+    10
+   ],
+   "body": "收膝绕腰",
+   "input": "站5",
+   "block": "-2",
+   "follow": "35·39\n中 12～15",
+   "damage": [
+    66
+   ],
+   "start": 2564,
+   "key": "03_FeiZhe_A05",
+   "first": 10,
+   "raw": 66,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A06",
+   "name": "劈扇",
+   "total": 36,
+   "kind": "中102",
+   "at": [
+    14
+   ],
+   "body": "侧腿劈开",
+   "input": "站6",
+   "block": "-8",
+   "follow": "39\n中 16～19",
+   "damage": [
+    102
+   ],
+   "start": 2589,
+   "key": "03_FeiZhe_A06",
+   "first": 14,
+   "raw": 102,
+   "links": [
+    "39"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "A07",
+   "name": "翻腕",
+   "total": 14,
+   "kind": "中38",
+   "at": [
+    5
+   ],
+   "body": "掌背翻打",
+   "input": "蹲1",
+   "block": "+1",
+   "follow": "A08\n中 7～10",
+   "damage": [
+    38
+   ],
+   "start": 2626,
+   "key": "03_FeiZhe_A07",
+   "first": 5,
+   "raw": 38,
+   "links": [
+    "A08"
+   ],
+   "lo": 7,
+   "hi": 10
+  },
+  {
+   "id": "A08",
+   "name": "托掌",
+   "total": 22,
+   "kind": "中66",
+   "at": [
+    8
+   ],
+   "body": "托手击腹",
+   "input": "蹲2",
+   "block": "-2",
+   "follow": "38·45\n中 10～13",
+   "damage": [
+    66
+   ],
+   "start": 2641,
+   "key": "03_FeiZhe_A08",
+   "first": 8,
+   "raw": 66,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A09",
+   "name": "抬刃",
+   "total": 35,
+   "kind": "浮102",
+   "at": [
+    13
+   ],
+   "body": "抬臂挑空",
+   "input": "蹲3",
+   "block": "-8",
+   "follow": "45\n中 15～18",
+   "damage": [
+    102
+   ],
+   "start": 2664,
+   "key": "03_FeiZhe_A09",
+   "first": 13,
+   "raw": 102,
+   "links": [
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "A10",
+   "name": "试踝",
+   "total": 15,
+   "kind": "低38",
+   "at": [
+    6
+   ],
+   "body": "足尖擦靴",
+   "input": "蹲4",
+   "block": "+1",
+   "follow": "A11\n中 8～11",
+   "damage": [
+    38
+   ],
+   "start": 2700,
+   "key": "03_FeiZhe_A10",
+   "first": 6,
+   "raw": 38,
+   "links": [
+    "A11"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A11",
+   "name": "切跟",
+   "total": 23,
+   "kind": "低66",
+   "at": [
+    9
+   ],
+   "body": "内膝切跟",
+   "input": "蹲5",
+   "block": "-2",
+   "follow": "24·40\n中 11～14",
+   "damage": [
+    66
+   ],
+   "start": 2716,
+   "key": "03_FeiZhe_A11",
+   "first": 9,
+   "raw": 66,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A12",
+   "name": "展扫",
+   "total": 35,
+   "kind": "扫102",
+   "at": [
+    13
+   ],
+   "body": "收髋扫倒",
+   "input": "蹲6",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    102
+   ],
+   "start": 2740,
+   "key": "03_FeiZhe_A12",
+   "first": 13,
+   "raw": 102,
+   "links": []
+  },
+  {
+   "id": "A13",
+   "name": "空裁",
+   "total": 15,
+   "kind": "上38",
+   "at": [
+    6
+   ],
+   "body": "斜掌切肩",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 8～11",
+   "damage": [
+    38
+   ],
+   "start": 2776,
+   "key": "03_FeiZhe_A13",
+   "first": 6,
+   "raw": 38,
+   "links": [
+    "53"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A14",
+   "name": "破风",
+   "total": 22,
+   "kind": "上66",
+   "at": [
+    8
+   ],
+   "body": "前臂破风",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 10～13",
+   "damage": [
+    66
+   ],
+   "start": 2792,
+   "key": "03_FeiZhe_A14",
+   "first": 8,
+   "raw": 66,
+   "links": [
+    "54"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A15",
+   "name": "展臂",
+   "total": 33,
+   "kind": "上102",
+   "at": [
+    11
+   ],
+   "body": "展臂压顶",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 13～16",
+   "damage": [
+    102
+   ],
+   "start": 2815,
+   "key": "03_FeiZhe_A15",
+   "first": 11,
+   "raw": 102,
+   "links": [
+    "55"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "A16",
+   "name": "屈膝",
+   "total": 15,
+   "kind": "上38",
+   "at": [
+    6
+   ],
+   "body": "收膝碰胸",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 8～11",
+   "damage": [
+    38
+   ],
+   "start": 2849,
+   "key": "03_FeiZhe_A16",
+   "first": 6,
+   "raw": 38,
+   "links": [
+    "56"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A17",
+   "name": "飞折",
+   "total": 24,
+   "kind": "上66",
+   "at": [
+    10
+   ],
+   "body": "弹脚扇肩",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 12～15",
+   "damage": [
+    66
+   ],
+   "start": 2865,
+   "key": "03_FeiZhe_A17",
+   "first": 10,
+   "raw": 66,
+   "links": [
+    "57"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A18",
+   "name": "截顶",
+   "total": 34,
+   "kind": "上102",
+   "at": [
+    12
+   ],
+   "body": "直腿落顶",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 14～17",
+   "damage": [
+    102
+   ],
+   "start": 2890,
+   "key": "03_FeiZhe_A18",
+   "first": 12,
+   "raw": 102,
+   "links": [
+    "58"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "19",
+   "name": "撇掌",
+   "total": 18,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "后足蹬地逼近",
+   "input": "前前",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2925,
+   "key": "03_FeiZhe_19",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "20",
+   "name": "削肩",
+   "total": 21,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "屈膝撤离投距",
+   "input": "后后",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2944,
+   "key": "03_FeiZhe_20",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "21",
+   "name": "斜斩",
+   "total": 30,
+   "kind": "投",
+   "at": [
+    6
+   ],
+   "body": "脚尖绊膝推肩",
+   "input": "合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2966,
+   "key": "03_FeiZhe_21",
+   "first": 6,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "22",
+   "name": "绯尖",
+   "total": 31,
+   "kind": "投",
+   "at": [
+    7
+   ],
+   "body": "手腕牵引转腰",
+   "input": "后合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2997,
+   "key": "03_FeiZhe_22",
+   "first": 7,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "B01",
+   "name": "挂弧",
+   "total": 16,
+   "kind": "中42",
+   "at": [
+    6
+   ],
+   "body": "撇腕弹胸",
+   "input": "站1",
+   "block": "+0",
+   "follow": "B02·B08\n中 8～11",
+   "damage": [
+    42
+   ],
+   "start": 3029,
+   "key": "03_FeiZhe_B01",
+   "first": 6,
+   "raw": 42,
+   "links": [
+    "B02",
+    "B08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "B02",
+   "name": "大回环",
+   "total": 24,
+   "kind": "中70",
+   "at": [
+    9
+   ],
+   "body": "掌缘斩肩",
+   "input": "站2",
+   "block": "-3",
+   "follow": "23·38\n中 11～14",
+   "damage": [
+    70
+   ],
+   "start": 3046,
+   "key": "03_FeiZhe_B02",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "23",
+    "38"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "B03",
+   "name": "扣指",
+   "total": 37,
+   "kind": "中106",
+   "at": [
+    14
+   ],
+   "body": "旋身横掌",
+   "input": "站3",
+   "block": "-9",
+   "follow": "45\n中 16～19",
+   "damage": [
+    106
+   ],
+   "start": 3071,
+   "key": "03_FeiZhe_B03",
+   "first": 14,
+   "raw": 106,
+   "links": [
+    "45"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "B04",
+   "name": "藏肘",
+   "total": 18,
+   "kind": "低42",
+   "at": [
+    8
+   ],
+   "body": "脚尖绷直",
+   "input": "站4",
+   "block": "+0",
+   "follow": "B05\n中 10～13",
+   "damage": [
+    42
+   ],
+   "start": 3109,
+   "key": "03_FeiZhe_B04",
+   "first": 8,
+   "raw": 42,
+   "links": [
+    "B05"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B05",
+   "name": "抛袖",
+   "total": 25,
+   "kind": "中70",
+   "at": [
+    10
+   ],
+   "body": "外脚挂腰",
+   "input": "站5",
+   "block": "-3",
+   "follow": "35·39\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 3128,
+   "key": "03_FeiZhe_B05",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B06",
+   "name": "燕足",
+   "total": 42,
+   "kind": "中106",
+   "at": [
+    15
+   ],
+   "body": "开髋扫肩",
+   "input": "站6",
+   "block": "-13",
+   "follow": "39\n中 17～20",
+   "damage": [
+    106
+   ],
+   "start": 3154,
+   "key": "03_FeiZhe_B06",
+   "first": 15,
+   "raw": 106,
+   "links": [
+    "39"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "B07",
+   "name": "绞膝",
+   "total": 16,
+   "kind": "中42",
+   "at": [
+    6
+   ],
+   "body": "指背低弹",
+   "input": "蹲1",
+   "block": "+0",
+   "follow": "B08\n中 8～11",
+   "damage": [
+    42
+   ],
+   "start": 3197,
+   "key": "03_FeiZhe_B07",
+   "first": 6,
+   "raw": 42,
+   "links": [
+    "B08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "B08",
+   "name": "风轮",
+   "total": 25,
+   "kind": "中70",
+   "at": [
+    10
+   ],
+   "body": "藏肘撞肋",
+   "input": "蹲2",
+   "block": "-3",
+   "follow": "38·45\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 3214,
+   "key": "03_FeiZhe_B08",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B09",
+   "name": "掠眉",
+   "total": 36,
+   "kind": "浮106",
+   "at": [
+    13
+   ],
+   "body": "翻掌上扬",
+   "input": "蹲3",
+   "block": "-9",
+   "follow": "45\n中 15～18",
+   "damage": [
+    106
+   ],
+   "start": 3240,
+   "key": "03_FeiZhe_B09",
+   "first": 13,
+   "raw": 106,
+   "links": [
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "B10",
+   "name": "折肘",
+   "total": 17,
+   "kind": "低42",
+   "at": [
+    7
+   ],
+   "body": "燕步触足",
+   "input": "蹲4",
+   "block": "+0",
+   "follow": "B11\n中 9～12",
+   "damage": [
+    42
+   ],
+   "start": 3277,
+   "key": "03_FeiZhe_B10",
+   "first": 7,
+   "raw": 42,
+   "links": [
+    "B11"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B11",
+   "name": "双刃",
+   "total": 25,
+   "kind": "低70",
+   "at": [
+    10
+   ],
+   "body": "旋踝勾胫",
+   "input": "蹲5",
+   "block": "-3",
+   "follow": "24·40\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 3295,
+   "key": "03_FeiZhe_B11",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B12",
+   "name": "截膝",
+   "total": 38,
+   "kind": "扫106",
+   "at": [
+    15
+   ],
+   "body": "低身风轮",
+   "input": "蹲6",
+   "block": "-9",
+   "follow": "—",
+   "damage": [
+    106
+   ],
+   "start": 3321,
+   "key": "03_FeiZhe_B12",
+   "first": 15,
+   "raw": 106,
+   "links": []
+  },
+  {
+   "id": "B13",
+   "name": "旋剪",
+   "total": 16,
+   "kind": "上42",
+   "at": [
+    6
+   ],
+   "body": "后掌掠眉",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 8～11",
+   "damage": [
+    42
+   ],
+   "start": 3360,
+   "key": "03_FeiZhe_B13",
+   "first": 6,
+   "raw": 42,
+   "links": [
+    "53"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "B14",
+   "name": "落绯",
+   "total": 24,
+   "kind": "上70",
+   "at": [
+    9
+   ],
+   "body": "收肘压胸",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 11～14",
+   "damage": [
+    70
+   ],
+   "start": 3377,
+   "key": "03_FeiZhe_B14",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "54"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "B15",
+   "name": "折进",
+   "total": 35,
+   "kind": "上106",
+   "at": [
+    12
+   ],
+   "body": "双臂交剪",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 14～17",
+   "damage": [
+    106
+   ],
+   "start": 3402,
+   "key": "03_FeiZhe_B15",
+   "first": 12,
+   "raw": 106,
+   "links": [
+    "55"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "B16",
+   "name": "滑撤",
+   "total": 18,
+   "kind": "上42",
+   "at": [
+    8
+   ],
+   "body": "斜膝截肩",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 10～13",
+   "damage": [
+    42
+   ],
+   "start": 3438,
+   "key": "03_FeiZhe_B16",
+   "first": 8,
+   "raw": 42,
+   "links": [
+    "56"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B17",
+   "name": "勾腿",
+   "total": 25,
+   "kind": "上70",
+   "at": [
+    10
+   ],
+   "body": "剪腿切胸",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 3457,
+   "key": "03_FeiZhe_B17",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "57"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B18",
+   "name": "转背",
+   "total": 36,
+   "kind": "上106",
+   "at": [
+    13
+   ],
+   "body": "落足劈肩",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 15～18",
+   "damage": [
+    106
+   ],
+   "start": 3483,
+   "key": "03_FeiZhe_B18",
+   "first": 13,
+   "raw": 106,
+   "links": [
+    "58"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "23",
+   "name": "斜刺",
+   "total": 32,
+   "kind": "中89",
+   "at": [
+    12
+   ],
+   "body": "转髋，前掌抢步",
+   "input": "前1",
+   "block": "-8",
+   "follow": "38·45\n中 14～17",
+   "damage": [
+    89
+   ],
+   "start": 3520,
+   "key": "03_FeiZhe_23",
+   "first": 12,
+   "raw": 89,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "24",
+   "name": "送肩",
+   "total": 24,
+   "kind": "中96",
+   "at": [
+    7
+   ],
+   "body": "转髋，前肘推胸",
+   "input": "前2",
+   "block": "-3",
+   "follow": "38·45\n中 9～12",
+   "damage": [
+    96
+   ],
+   "start": 3553,
+   "key": "03_FeiZhe_24",
+   "first": 7,
+   "raw": 96,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "25",
+   "name": "掌刃",
+   "total": 26,
+   "kind": "上68",
+   "at": [
+    8
+   ],
+   "body": "转髋，跨步劈肩",
+   "input": "前3",
+   "block": "-6",
+   "follow": "79\n中 10～13",
+   "damage": [
+    68
+   ],
+   "start": 3578,
+   "key": "03_FeiZhe_25",
+   "first": 8,
+   "raw": 68,
+   "links": [
+    "79"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "26",
+   "name": "追足",
+   "total": 28,
+   "kind": "低75",
+   "at": [
+    9
+   ],
+   "body": "转髋，垫步切胫",
+   "input": "前4",
+   "block": "-7",
+   "follow": "40\n中 11～14",
+   "damage": [
+    75
+   ],
+   "start": 3605,
+   "key": "03_FeiZhe_26",
+   "first": 9,
+   "raw": 75,
+   "links": [
+    "40"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "27",
+   "name": "交膝",
+   "total": 30,
+   "kind": "浮82",
+   "at": [
+    10
+   ],
+   "body": "转髋，抬膝挑腹",
+   "input": "前5",
+   "block": "-8",
+   "follow": "45\n中 12～15",
+   "damage": [
+    82
+   ],
+   "start": 3634,
+   "key": "03_FeiZhe_27",
+   "first": 10,
+   "raw": 82,
+   "links": [
+    "45"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "28",
+   "name": "侧劈",
+   "total": 28,
+   "kind": "上89",
+   "at": [
+    11
+   ],
+   "body": "转髋，越步压顶",
+   "input": "前6",
+   "block": "-5",
+   "follow": "83\n中 13～16",
+   "damage": [
+    89
+   ],
+   "start": 3665,
+   "key": "03_FeiZhe_28",
+   "first": 11,
+   "raw": 89,
+   "links": [
+    "83"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "29",
+   "name": "反撇",
+   "total": 30,
+   "kind": "中96",
+   "at": [
+    12
+   ],
+   "body": "转髋，撤掌回点",
+   "input": "后1",
+   "block": "-4",
+   "follow": "38\n中 14～17",
+   "damage": [
+    96
+   ],
+   "start": 3694,
+   "key": "03_FeiZhe_29",
+   "first": 12,
+   "raw": 96,
+   "links": [
+    "38"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "30",
+   "name": "收肘",
+   "total": 26,
+   "kind": "中68",
+   "at": [
+    7
+   ],
+   "body": "转髋，后仰截胸",
+   "input": "后2",
+   "block": "-7",
+   "follow": "45\n中 9～12",
+   "damage": [
+    68
+   ],
+   "start": 3725,
+   "key": "03_FeiZhe_30",
+   "first": 7,
+   "raw": 68,
+   "links": [
+    "45"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "31",
+   "name": "削顶",
+   "total": 28,
+   "kind": "浮75",
+   "at": [
+    8
+   ],
+   "body": "转髋，抬肘截跳",
+   "input": "后3",
+   "block": "-8",
+   "follow": "45\n中 10～13",
+   "damage": [
+    75
+   ],
+   "start": 3752,
+   "key": "03_FeiZhe_31",
+   "first": 8,
+   "raw": 75,
+   "links": [
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "32",
+   "name": "藏踝",
+   "total": 26,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "转髋，撤步点踝",
+   "input": "后4",
+   "block": "-5",
+   "follow": "40\n中 11～14",
+   "damage": [
+    82
+   ],
+   "start": 3781,
+   "key": "03_FeiZhe_32",
+   "first": 9,
+   "raw": 82,
+   "links": [
+    "40"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "33",
+   "name": "弹膝",
+   "total": 28,
+   "kind": "中89",
+   "at": [
+    10
+   ],
+   "body": "转髋，提膝拦路",
+   "input": "后5",
+   "block": "-6",
+   "follow": "38\n中 12～15",
+   "damage": [
+    89
+   ],
+   "start": 3808,
+   "key": "03_FeiZhe_33",
+   "first": 10,
+   "raw": 89,
+   "links": [
+    "38"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "34",
+   "name": "回马",
+   "total": 30,
+   "kind": "倒96",
+   "at": [
+    11
+   ],
+   "body": "转髋，旋踵推远",
+   "input": "后6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 3837,
+   "key": "03_FeiZhe_34",
+   "first": 11,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "35",
+   "name": "弧珠",
+   "total": 25,
+   "kind": "弹68",
+   "at": [
+    3
+   ],
+   "body": "掌背转出小旋球",
+   "input": "236/1",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 3868,
+   "key": "03_FeiZhe_35",
+   "first": 3,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "36",
+   "name": "双弧",
+   "total": 47,
+   "kind": "弹75",
+   "at": [
+    3,
+    25
+   ],
+   "body": "两腕错开送双球",
+   "input": "236/2",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    37,
+    38
+   ],
+   "start": 3894,
+   "key": "03_FeiZhe_36",
+   "first": 3,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "37",
+   "name": "掌风",
+   "total": 26,
+   "kind": "中82",
+   "at": [
+    8
+   ],
+   "body": "转身掌风贴胸",
+   "input": "236/3",
+   "block": "-6",
+   "follow": "70·71·72\n见派生表",
+   "damage": [
+    82
+   ],
+   "start": 3942,
+   "key": "03_FeiZhe_37",
+   "first": 8,
+   "raw": 82,
+   "links": [
+    "70",
+    "71",
+    "72"
+   ]
+  },
+  {
+   "id": "38",
+   "name": "绯连踢",
+   "total": 32,
+   "kind": "中89",
+   "at": [
+    5,
+    9,
+    13
+   ],
+   "body": "脚尖连点腰侧",
+   "input": "236/4",
+   "block": "-7",
+   "follow": "67·68·69·79·83\n中 15～19",
+   "damage": [
+    29,
+    29,
+    31
+   ],
+   "start": 3969,
+   "key": "03_FeiZhe_38",
+   "first": 5,
+   "raw": 89,
+   "links": [
+    "67",
+    "68",
+    "69",
+    "79",
+    "83"
+   ],
+   "lo": 15,
+   "hi": 19
+  },
+  {
+   "id": "39",
+   "name": "越肩",
+   "total": 38,
+   "kind": "上96",
+   "at": [
+    14
+   ],
+   "body": "膝越肩后劈下",
+   "input": "236/5",
+   "block": "-10",
+   "follow": "88\n中 16～19",
+   "damage": [
+    96
+   ],
+   "start": 4002,
+   "key": "03_FeiZhe_39",
+   "first": 14,
+   "raw": 96,
+   "links": [
+    "88"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "40",
+   "name": "落剪",
+   "total": 28,
+   "kind": "扫68",
+   "at": [
+    11
+   ],
+   "body": "屈髋脚跟画圆",
+   "input": "236/6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4041,
+   "key": "03_FeiZhe_40",
+   "first": 11,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "41",
+   "name": "合扇",
+   "total": 30,
+   "kind": "中75",
+   "at": [
+    12
+   ],
+   "body": "双臂合拢夹击",
+   "input": "214/1",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4070,
+   "key": "03_FeiZhe_41",
+   "first": 12,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "42",
+   "name": "反扇",
+   "total": 26,
+   "kind": "中82",
+   "at": [
+    7
+   ],
+   "body": "拧腰反扇面门",
+   "input": "214/2",
+   "block": "-7",
+   "follow": "79\n中 9～12",
+   "damage": [
+    82
+   ],
+   "start": 4101,
+   "key": "03_FeiZhe_42",
+   "first": 7,
+   "raw": 82,
+   "links": [
+    "79"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "43",
+   "name": "断线",
+   "total": 28,
+   "kind": "上89",
+   "at": [
+    8
+   ],
+   "body": "过肩肘尖下落",
+   "input": "214/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4128,
+   "key": "03_FeiZhe_43",
+   "first": 8,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "44",
+   "name": "绕跟",
+   "total": 26,
+   "kind": "低96",
+   "at": [
+    9
+   ],
+   "body": "足背绕向后跟",
+   "input": "214/4",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4157,
+   "key": "03_FeiZhe_44",
+   "first": 9,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "45",
+   "name": "立旋",
+   "total": 26,
+   "kind": "浮68",
+   "at": [
+    8
+   ],
+   "body": "直腿从下旋起",
+   "input": "623/1",
+   "block": "-6",
+   "follow": "73·74·75·81·87\n中 10～14",
+   "damage": [
+    68
+   ],
+   "start": 4184,
+   "key": "03_FeiZhe_45",
+   "first": 8,
+   "raw": 68,
+   "links": [
+    "73",
+    "74",
+    "75",
+    "81",
+    "87"
+   ],
+   "lo": 10,
+   "hi": 14
+  },
+  {
+   "id": "46",
+   "name": "升剪",
+   "total": 30,
+   "kind": "浮75",
+   "at": [
+    11
+   ],
+   "body": "双脚剪起肩线",
+   "input": "623/2",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4211,
+   "key": "03_FeiZhe_46",
+   "first": 11,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "47",
+   "name": "绯轮",
+   "total": 40,
+   "kind": "浮82",
+   "at": [
+    12,
+    16,
+    20
+   ],
+   "body": "竖身旋踢两圈",
+   "input": "623/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    27,
+    27,
+    28
+   ],
+   "start": 4242,
+   "key": "03_FeiZhe_47",
+   "first": 12,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "48",
+   "name": "搭桥",
+   "total": 24,
+   "kind": "中89",
+   "at": [
+    7
+   ],
+   "body": "脚背从外侧切入",
+   "input": "623/4",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4283,
+   "key": "03_FeiZhe_48",
+   "first": 7,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "49",
+   "name": "横膝",
+   "total": 26,
+   "kind": "中96",
+   "at": [
+    8
+   ],
+   "body": "髋骨领膝横击",
+   "input": "623/5",
+   "block": "-4",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4308,
+   "key": "03_FeiZhe_49",
+   "first": 8,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "50",
+   "name": "断轴",
+   "total": 28,
+   "kind": "倒68",
+   "at": [
+    9
+   ],
+   "body": "后脚劈向锁骨",
+   "input": "623/6",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4335,
+   "key": "03_FeiZhe_50",
+   "first": 9,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "51",
+   "name": "绞腿",
+   "total": 38,
+   "kind": "投",
+   "at": [
+    9
+   ],
+   "body": "髋侧夹住上臂",
+   "input": "214/5",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4364,
+   "key": "03_FeiZhe_51",
+   "first": 9,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "52",
+   "name": "折扇",
+   "total": 40,
+   "kind": "投",
+   "at": [
+    11
+   ],
+   "body": "借肩旋身带倒",
+   "input": "214/6",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4403,
+   "key": "03_FeiZhe_52",
+   "first": 11,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "53",
+   "name": "空裁掌",
+   "total": 27,
+   "kind": "上89",
+   "at": [
+    12
+   ],
+   "body": "转髋，空掌向前",
+   "input": "空前1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4444,
+   "key": "03_FeiZhe_53",
+   "first": 12,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "54",
+   "name": "扇面",
+   "total": 22,
+   "kind": "上96",
+   "at": [
+    7
+   ],
+   "body": "转髋，俯身穿拳",
+   "input": "空前2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4472,
+   "key": "03_FeiZhe_54",
+   "first": 7,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "55",
+   "name": "双削",
+   "total": 23,
+   "kind": "上68",
+   "at": [
+    8
+   ],
+   "body": "转髋，双手劈顶",
+   "input": "空前3",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4495,
+   "key": "03_FeiZhe_55",
+   "first": 8,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "56",
+   "name": "跃膝",
+   "total": 24,
+   "kind": "上75",
+   "at": [
+    9
+   ],
+   "body": "转髋，空膝侧撞",
+   "input": "空前4",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4519,
+   "key": "03_FeiZhe_56",
+   "first": 9,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "57",
+   "name": "天剪",
+   "total": 25,
+   "kind": "上82",
+   "at": [
+    10
+   ],
+   "body": "转髋，拧髋横踢",
+   "input": "空前5",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 4544,
+   "key": "03_FeiZhe_57",
+   "first": 10,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "58",
+   "name": "沉刃",
+   "total": 26,
+   "kind": "上89",
+   "at": [
+    11
+   ],
+   "body": "转髋，踵部下压",
+   "input": "空前6",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4570,
+   "key": "03_FeiZhe_58",
+   "first": 11,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "59",
+   "name": "展肩",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "换支撑脚入展折",
+   "input": "22/1",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4597,
+   "key": "03_FeiZhe_59",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "60",
+   "name": "收肩",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "收手回收折",
+   "input": "22/2",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4615,
+   "key": "03_FeiZhe_60",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "61",
+   "name": "弧步",
+   "total": 26,
+   "kind": "中75",
+   "at": [
+    8
+   ],
+   "body": "弧步掌根点胸",
+   "input": "22/3",
+   "block": "-6",
+   "follow": "85\n中 10～13",
+   "damage": [
+    75
+   ],
+   "start": 4633,
+   "key": "03_FeiZhe_61",
+   "first": 8,
+   "raw": 75,
+   "links": [
+    "85"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "62",
+   "name": "反环",
+   "total": 26,
+   "kind": "中82",
+   "at": [
+    7
+   ],
+   "body": "反身脚尖扫肩",
+   "input": "22/4",
+   "block": "-7",
+   "follow": "76·77·78·83\n中 9～13",
+   "damage": [
+    82
+   ],
+   "start": 4660,
+   "key": "03_FeiZhe_62",
+   "first": 7,
+   "raw": 82,
+   "links": [
+    "76",
+    "77",
+    "78",
+    "83"
+   ],
+   "lo": 9,
+   "hi": 13
+  },
+  {
+   "id": "63",
+   "name": "拖地",
+   "total": 30,
+   "kind": "低89",
+   "at": [
+    10
+   ],
+   "body": "拖后腿削踝",
+   "input": "22/5",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4687,
+   "key": "03_FeiZhe_63",
+   "first": 10,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "64",
+   "name": "抛刃",
+   "total": 28,
+   "kind": "浮96",
+   "at": [
+    11
+   ],
+   "body": "掌背掀下颌",
+   "input": "22/6",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4718,
+   "key": "03_FeiZhe_64",
+   "first": 11,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "65",
+   "name": "拧腰",
+   "total": 27,
+   "kind": "上68",
+   "at": [
+    12
+   ],
+   "body": "转髋，翻肘护背",
+   "input": "空后1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4747,
+   "key": "03_FeiZhe_65",
+   "first": 12,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "66",
+   "name": "退剪",
+   "total": 22,
+   "kind": "上75",
+   "at": [
+    7
+   ],
+   "body": "转髋，回身收膝",
+   "input": "空后2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4775,
+   "key": "03_FeiZhe_66",
+   "first": 7,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "67",
+   "name": "追加",
+   "total": 20,
+   "kind": "中70",
+   "at": [
+    6
+   ],
+   "body": "脚背再点胸口",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 4798,
+   "key": "03_FeiZhe_67",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "79"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "68",
+   "name": "抹踝",
+   "total": 26,
+   "kind": "低80",
+   "at": [
+    8
+   ],
+   "body": "脚背抹过前踝",
+   "input": "接4",
+   "block": "-6",
+   "follow": "83\n中 10～13",
+   "damage": [
+    80
+   ],
+   "start": 4819,
+   "key": "03_FeiZhe_68",
+   "first": 8,
+   "raw": 80,
+   "links": [
+    "83"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "69",
+   "name": "翻瓣",
+   "total": 36,
+   "kind": "上113",
+   "at": [
+    11
+   ],
+   "body": "翻髋腿劈头顶",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 4846,
+   "key": "03_FeiZhe_69",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "70",
+   "name": "换掌",
+   "total": 20,
+   "kind": "中70",
+   "at": [
+    6
+   ],
+   "body": "贴肘留人",
+   "input": "接1",
+   "block": "-2",
+   "follow": "83\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 4883,
+   "key": "03_FeiZhe_70",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "83"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "71",
+   "name": "挑足",
+   "total": 26,
+   "kind": "低80",
+   "at": [
+    8
+   ],
+   "body": "伸腿打低",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    80
+   ],
+   "start": 4904,
+   "key": "03_FeiZhe_71",
+   "first": 8,
+   "raw": 80,
+   "links": []
+  },
+  {
+   "id": "72",
+   "name": "踏额",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "抬手砸落",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 4931,
+   "key": "03_FeiZhe_72",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "73",
+   "name": "连旋",
+   "total": 20,
+   "kind": "浮70",
+   "at": [
+    6
+   ],
+   "body": "上挑续浮",
+   "input": "接1",
+   "block": "-2",
+   "follow": "87\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 4968,
+   "key": "03_FeiZhe_73",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "87"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "74",
+   "name": "空剪",
+   "total": 26,
+   "kind": "中80",
+   "at": [
+    8
+   ],
+   "body": "飞膝追身",
+   "input": "接4",
+   "block": "-6",
+   "follow": "85\n中 10～13",
+   "damage": [
+    80
+   ],
+   "start": 4989,
+   "key": "03_FeiZhe_74",
+   "first": 8,
+   "raw": 80,
+   "links": [
+    "85"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "75",
+   "name": "沉落",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "下压落地",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 5016,
+   "key": "03_FeiZhe_75",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "76",
+   "name": "绕身",
+   "total": 20,
+   "kind": "中70",
+   "at": [
+    6
+   ],
+   "body": "贴身推远",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 5053,
+   "key": "03_FeiZhe_76",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "79"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "77",
+   "name": "破底",
+   "total": 26,
+   "kind": "低80",
+   "at": [
+    8
+   ],
+   "body": "蹭足破站",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    80
+   ],
+   "start": 5074,
+   "key": "03_FeiZhe_77",
+   "first": 8,
+   "raw": 80,
+   "links": []
+  },
+  {
+   "id": "78",
+   "name": "断绸",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "冲肩收尾",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 5101,
+   "key": "03_FeiZhe_78",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "79",
+   "name": "绯光",
+   "total": 32,
+   "kind": "中126",
+   "at": [
+    8,
+    12
+   ],
+   "body": "掌腿同侧追身",
+   "input": "236合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    63,
+    63
+   ],
+   "start": 5138,
+   "key": "03_FeiZhe_79",
+   "first": 8,
+   "raw": 126,
+   "links": []
+  },
+  {
+   "id": "80",
+   "name": "伏刃",
+   "total": 34,
+   "kind": "扫132",
+   "at": [
+    10,
+    14
+   ],
+   "body": "弹踢扫踝",
+   "input": "214合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    66,
+    66
+   ],
+   "start": 5171,
+   "key": "03_FeiZhe_80",
+   "first": 10,
+   "raw": 132,
+   "links": []
+  },
+  {
+   "id": "81",
+   "name": "高轮",
+   "total": 31,
+   "kind": "浮129",
+   "at": [
+    7,
+    11
+   ],
+   "body": "转体升膝",
+   "input": "623合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    64,
+    65
+   ],
+   "start": 5206,
+   "key": "03_FeiZhe_81",
+   "first": 7,
+   "raw": 129,
+   "links": []
+  },
+  {
+   "id": "82",
+   "name": "抽身",
+   "total": 26,
+   "kind": "中100",
+   "at": [
+    6
+   ],
+   "body": "收髋反踢",
+   "input": "22合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    100
+   ],
+   "start": 5238,
+   "key": "03_FeiZhe_82",
+   "first": 6,
+   "raw": 100,
+   "links": []
+  },
+  {
+   "id": "83",
+   "name": "百折",
+   "total": 49,
+   "kind": "中199",
+   "at": [
+    10,
+    16,
+    22
+   ],
+   "body": "单脚三连踢",
+   "input": "双前1",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    66,
+    66,
+    67
+   ],
+   "start": 5265,
+   "key": "03_FeiZhe_83",
+   "first": 10,
+   "raw": 199,
+   "links": []
+  },
+  {
+   "id": "84",
+   "name": "连扇",
+   "total": 50,
+   "kind": "低204",
+   "at": [
+    11,
+    17,
+    23
+   ],
+   "body": "蹲身剪扫",
+   "input": "双后4",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    68,
+    68,
+    68
+   ],
+   "start": 5315,
+   "key": "03_FeiZhe_84",
+   "first": 11,
+   "raw": 204,
+   "links": []
+  },
+  {
+   "id": "85",
+   "name": "红弧",
+   "total": 57,
+   "kind": "中212",
+   "at": [
+    12,
+    18,
+    24,
+    30
+   ],
+   "body": "手掌带腿画弧",
+   "input": "双前3",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    53,
+    53,
+    53,
+    53
+   ],
+   "start": 5366,
+   "key": "03_FeiZhe_85",
+   "first": 12,
+   "raw": 212,
+   "links": []
+  },
+  {
+   "id": "86",
+   "name": "双燕",
+   "total": 52,
+   "kind": "倒221",
+   "at": [
+    13,
+    19,
+    25
+   ],
+   "body": "两膝接劈腿",
+   "input": "双后6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    73,
+    73,
+    75
+   ],
+   "start": 5424,
+   "key": "03_FeiZhe_86",
+   "first": 13,
+   "raw": 221,
+   "links": []
+  },
+  {
+   "id": "87",
+   "name": "千绯连舞",
+   "total": 68,
+   "kind": "倒323",
+   "at": [
+    9,
+    15,
+    21,
+    27,
+    33
+   ],
+   "body": "旋踢两圈",
+   "input": "双前合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    64,
+    64,
+    64,
+    64,
+    67
+   ],
+   "start": 5477,
+   "key": "03_FeiZhe_87",
+   "first": 9,
+   "raw": 323,
+   "links": []
+  },
+  {
+   "id": "88",
+   "name": "朱翼收锋",
+   "total": 76,
+   "kind": "倒348",
+   "at": [
+    11,
+    17,
+    23,
+    29,
+    35,
+    41
+   ],
+   "body": "前后交剪",
+   "input": "双后合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    58,
+    58,
+    58,
+    58,
+    58,
+    58
+   ],
+   "start": 5546,
+   "key": "03_FeiZhe_88",
+   "first": 11,
+   "raw": 348,
+   "links": []
+  },
+  {
+   "id": "C21",
+   "name": "绊膝送客",
+   "total": 34,
+   "kind": "确认",
+   "at": [
+    16
+   ],
+   "body": "脚尖绊膝推肩",
+   "landing": "前 1.2",
+   "damage": [
+    105
+   ],
+   "distance": 0.85,
+   "start": 5623,
+   "key": "03_FeiZhe_C21",
+   "first": 16,
+   "raw": 105,
+   "links": []
+  },
+  {
+   "id": "E21",
+   "name": "抬膝解绊",
+   "total": 18,
+   "kind": "拆投",
+   "at": [],
+   "body": "E21 抬膝解绊\n18 帧",
+   "start": 5658,
+   "key": "03_FeiZhe_E21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C22",
+   "name": "绕背引摔",
+   "total": 39,
+   "kind": "确认",
+   "at": [
+    20
+   ],
+   "body": "手腕牵引转腰",
+   "landing": "换 1.1",
+   "damage": [
+    123
+   ],
+   "distance": 0.8,
+   "start": 5677,
+   "key": "03_FeiZhe_C22",
+   "first": 20,
+   "raw": 123,
+   "links": []
+  },
+  {
+   "id": "E22",
+   "name": "抽腕退步",
+   "total": 20,
+   "kind": "拆投",
+   "at": [],
+   "body": "E22 抽腕退步\n20 帧",
+   "start": 5717,
+   "key": "03_FeiZhe_E22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C51",
+   "name": "双腿锁腕",
+   "total": 44,
+   "kind": "确认",
+   "at": [
+    24
+   ],
+   "body": "髋侧夹住上臂",
+   "landing": "前 1.6",
+   "damage": [
+    141
+   ],
+   "distance": 1.05,
+   "start": 5738,
+   "key": "03_FeiZhe_C51",
+   "first": 24,
+   "raw": 141,
+   "links": []
+  },
+  {
+   "id": "E51",
+   "name": "屈肘收胸",
+   "total": 22,
+   "kind": "拆投",
+   "at": [],
+   "body": "E51 屈肘收胸\n22 帧",
+   "start": 5783,
+   "key": "03_FeiZhe_E51",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C52",
+   "name": "肩上回轮",
+   "total": 49,
+   "kind": "确认",
+   "at": [
+    28
+   ],
+   "body": "借肩旋身带倒",
+   "landing": "换 1.4",
+   "damage": [
+    159
+   ],
+   "distance": 0.95,
+   "start": 5806,
+   "key": "03_FeiZhe_C52",
+   "first": 28,
+   "raw": 159,
+   "links": []
+  },
+  {
+   "id": "E52",
+   "name": "护肩顶开",
+   "total": 24,
+   "kind": "拆投",
+   "at": [],
+   "body": "E52 护肩顶开\n24 帧",
+   "start": 5856,
+   "key": "03_FeiZhe_E52",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C21",
+   "name": "受投 · 夹肘推离",
+   "total": 36,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "两腕合在肘外",
+   "start": 5881,
+   "key": "03_FeiZhe_V00C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C22",
+   "name": "受投 · 抓腕转背",
+   "total": 41,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "右掌扣肘跨脚",
+   "start": 5918,
+   "key": "03_FeiZhe_V00C22",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C51",
+   "name": "受投 · 绳圈兜腰",
+   "total": 46,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "双臂合腰屈膝起身",
+   "start": 5960,
+   "key": "03_FeiZhe_V00C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C52",
+   "name": "受投 · 钟口压肩",
+   "total": 51,
+   "at": [
+    30
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "前肩接腹旋半周",
+   "start": 6007,
+   "key": "03_FeiZhe_V00C52",
+   "first": 30,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C21",
+   "name": "受投 · 挽袖推开",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "扣袖后前推",
+   "start": 6059,
+   "key": "03_FeiZhe_V01C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C22",
+   "name": "受投 · 扯肩背送",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨过前脚转髋",
+   "start": 6095,
+   "key": "03_FeiZhe_V01C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C51",
+   "name": "受投 · 夹腰抬砧",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "屈膝托腰抬至胸口",
+   "start": 6136,
+   "key": "03_FeiZhe_V01C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C52",
+   "name": "受投 · 揽臂翻炉",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背贴肋侧转肩",
+   "start": 6182,
+   "key": "03_FeiZhe_V01C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C21",
+   "name": "受投 · 搭肩急停",
+   "total": 33,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "手掌搭肩顺势推离",
+   "start": 6233,
+   "key": "03_FeiZhe_V02C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C22",
+   "name": "受投 · 牵腕折返",
+   "total": 38,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "贴臂绕到侧后",
+   "start": 6267,
+   "key": "03_FeiZhe_V02C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C51",
+   "name": "受投 · 扣腰滑行",
+   "total": 43,
+   "at": [
+    23
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰滑行两步",
+   "start": 6306,
+   "key": "03_FeiZhe_V02C51",
+   "first": 23,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C52",
+   "name": "受投 · 穿步回抛",
+   "total": 48,
+   "at": [
+    27
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "跨过外脚翻肩",
+   "start": 6350,
+   "key": "03_FeiZhe_V02C52",
+   "first": 27,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C21",
+   "name": "受投 · 绊膝送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "脚尖绊膝推肩",
+   "start": 6399,
+   "key": "03_FeiZhe_V03C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C22",
+   "name": "受投 · 绕背引摔",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "手腕牵引转腰",
+   "start": 6434,
+   "key": "03_FeiZhe_V03C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C51",
+   "name": "受投 · 双腿锁腕",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "髋侧夹住上臂",
+   "start": 6474,
+   "key": "03_FeiZhe_V03C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C52",
+   "name": "受投 · 肩上回轮",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "借肩旋身带倒",
+   "start": 6519,
+   "key": "03_FeiZhe_V03C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C21",
+   "name": "受投 · 挽爪推离",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "前掌压腕后推",
+   "start": 6569,
+   "key": "03_FeiZhe_V04C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C22",
+   "name": "受投 · 背身掷出",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨步扳肩后送",
+   "start": 6605,
+   "key": "03_FeiZhe_V04C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C51",
+   "name": "受投 · 扛肩落石",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "掌托腰背扛肩",
+   "start": 6646,
+   "key": "03_FeiZhe_V04C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C52",
+   "name": "受投 · 反腰翻岭",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "转身以髋为轴",
+   "start": 6692,
+   "key": "03_FeiZhe_V04C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C21",
+   "name": "受投 · 引肘送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "左掌托肘右掌送背",
+   "start": 6743,
+   "key": "03_FeiZhe_V05C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C22",
+   "name": "受投 · 转肩过渡",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "撤前脚牵腕转肩",
+   "start": 6778,
+   "key": "03_FeiZhe_V05C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C51",
+   "name": "受投 · 绕腰借潮",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰绕步向前托",
+   "start": 6818,
+   "key": "03_FeiZhe_V05C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C52",
+   "name": "受投 · 回身渡岸",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背向来势牵臂过肩",
+   "start": 6863,
+   "key": "03_FeiZhe_V05C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C21",
+   "name": "受投 · 抵舷",
+   "total": 43,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前方一身",
+   "body": "推胸落膝",
+   "start": 6913,
+   "key": "03_FeiZhe_V06C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C22",
+   "name": "受投 · 出港",
+   "total": 46,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "左肩背弓",
+   "start": 6957,
+   "key": "03_FeiZhe_V06C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C51",
+   "name": "受投 · 落锚",
+   "total": 55,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抬腰转半圈",
+   "start": 7004,
+   "key": "03_FeiZhe_V06C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C52",
+   "name": "受投 · 归坞",
+   "total": 61,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "拧腰过双肩",
+   "start": 7060,
+   "key": "03_FeiZhe_V06C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C21",
+   "name": "受投 · 顺风",
+   "total": 40,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "拉腕踩住伞柄",
+   "start": 7122,
+   "key": "03_FeiZhe_V07C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C22",
+   "name": "受投 · 灯背",
+   "total": 43,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肩背抵住伞轴",
+   "start": 7163,
+   "key": "03_FeiZhe_V07C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C51",
+   "name": "受投 · 折篷",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "膝顶接翻腕",
+   "start": 7207,
+   "key": "03_FeiZhe_V07C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C52",
+   "name": "受投 · 廊雨",
+   "total": 52,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "伞面转出半圆",
+   "start": 7256,
+   "key": "03_FeiZhe_V07C52",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C21",
+   "name": "受投 · 抛索",
+   "total": 38,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "原侧两身",
+   "body": "抓肘向前弓身",
+   "start": 7309,
+   "key": "03_FeiZhe_V08C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C22",
+   "name": "受投 · 离船",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肋后托起轻抛",
+   "start": 7348,
+   "key": "03_FeiZhe_V08C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C51",
+   "name": "受投 · 上岸",
+   "total": 46,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抱腰再拉过膝",
+   "start": 7390,
+   "key": "03_FeiZhe_V08C51",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C52",
+   "name": "受投 · 送风",
+   "total": 53,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "起跳后翻摔落",
+   "start": 7437,
+   "key": "03_FeiZhe_V08C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C21",
+   "name": "受投 · 平摊",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "翻转半幅卷轴",
+   "start": 7491,
+   "key": "03_FeiZhe_V09C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C22",
+   "name": "受投 · 反拓",
+   "total": 44,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "图筒抵背旋身",
+   "start": 7533,
+   "key": "03_FeiZhe_V09C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C51",
+   "name": "受投 · 归标",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "标侧两身",
+   "body": "推肘向标侧抛",
+   "start": 7578,
+   "key": "03_FeiZhe_V09C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C52",
+   "name": "受投 · 压印",
+   "total": 54,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "合卷压在胸口",
+   "start": 7627,
+   "key": "03_FeiZhe_V09C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C21",
+   "name": "受投 · 紧固",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "扭回前轮向前推",
+   "start": 7682,
+   "key": "03_FeiZhe_V10C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C22",
+   "name": "受投 · 换向",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "提过腰线甩落",
+   "start": 7722,
+   "key": "03_FeiZhe_V10C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C51",
+   "name": "受投 · 卸载",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "压肘过膝排热",
+   "start": 7765,
+   "key": "03_FeiZhe_V10C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C52",
+   "name": "受投 · 冲出",
+   "total": 52,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "后转半圈击背",
+   "start": 7814,
+   "key": "03_FeiZhe_V10C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C21",
+   "name": "受投 · 错步",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "交腕绊腿向前送",
+   "start": 7867,
+   "key": "03_FeiZhe_V11C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C22",
+   "name": "受投 · 反敲",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "弯腰以背上抛",
+   "start": 7907,
+   "key": "03_FeiZhe_V11C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C51",
+   "name": "受投 · 入水",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "踩肩顶膝转落",
+   "start": 7950,
+   "key": "03_FeiZhe_V11C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C52",
+   "name": "受投 · 换舟",
+   "total": 51,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "甩向后侧补一响",
+   "start": 7999,
+   "key": "03_FeiZhe_V11C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  }
+ ],
+ "name": "绯折",
+ "characterName": "Mecanim Bot",
+ "stanceA": "收折",
+ "stanceB": "展折",
+ "gauge": "折势",
+ "hp": 1090,
+ "forward": 8.0,
+ "back": 8.1,
+ "jump": 39,
+ "weight": 265,
+ "jumpForward": 14,
+ "jumpBack": 11,
+ "takeoff": 4,
+ "land": 5,
+ "air": 3,
+ "executionTiming": 0.28,
+ "notes": [
+  "前掌压在肩甲下方，膝盖向内。腿收回原脚印，可以保持贴身。|肩甲侧开，支撑足外旋。站重腿多打 0.24 身，回转慢 4 帧。|贴近支撑脚能让远端踢击落空。挡住第一圈后别急着跳，等她髋部重新打开。|0／3|38、40、45 的末击命中各加一。同一连段重复同号不再加。|62 花一层，在 F7 反身踢肩，可接短踢、扫腿或压顶。|红肩甲三道折面依次反光。扫腿时肩尖压低，过顶时露出腋下白带。",
+  "38 也可站 4 后 12 帧内再按两次 4，首腿收回时转入且不重播首腿。36 在 F3、25 发两球，第一球慢，第二球快，各命中一次。|87 允许蓄后 35 帧后前后前加 6 代替双前合，仍花 100 气。展折的 B06 近端 0.35 身无框，外脚才有伤害。|38@中 37@触 45@中 62@中"
+ ],
+ "branches": [
+  [
+   "前招",
+   "开放条件",
+   "接 1",
+   "接 4",
+   "接 6"
+  ],
+  [
+   "38 绯连踢",
+   "末击中 F15～19",
+   "67 追加",
+   "68 抹踝",
+   "69 翻瓣"
+  ],
+  [
+   "37 掌风",
+   "命中或挡住后 4 步",
+   "70 换掌",
+   "71 挑足",
+   "72 踏额"
+  ],
+  [
+   "45 立旋",
+   "末击中 F10～14",
+   "73 连旋",
+   "74 空剪",
+   "75 沉落"
+  ],
+  [
+   "62 反环",
+   "末击中 F9～13",
+   "76 绕身",
+   "77 破底",
+   "78 断绸"
+  ]
+ ],
+ "checks": [
+  [
+   "条件",
+   "操作",
+   "预期"
+  ],
+  [
+   "折势不足",
+   "清空资源，再按 22/4",
+   "拒绝 62，不改架，不吞下次普通腿。"
+  ],
+  [
+   "首击被防",
+   "令木桩蹲防 A10，再按蹲 5",
+   "硬直未结束不得取消。恢复后独立出招另记。"
+  ],
+  [
+   "专项",
+   "贴身及腿尖各试 B06",
+   "内圈不扣血，外圈正确格挡。"
+  ]
+ ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "owner": "d6338f103bbb0da46ba6acf3b027f17a",
+    "slot": "moveSetReferences[0]",
+    "title": "Ellen",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CEllen"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "moveSetReferences[0]",
+    "title": "Ethan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CEthan_Stance_1"
+  },
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "moveSetReferences[1]",
+    "title": "Ethan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CEthan_Stance_2"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "moveSetReferences[0]",
+    "title": "Mecanim_Bot",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CMecanim_Bot"
+  },
+  {
+    "owner": "54057043117984643925ed339c232c0d",
+    "slot": "moveSetReferences[0]",
+    "title": "Mike",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CMike"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "moveSetReferences[0]",
+    "title": "Robot_Kyle",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CRobot_Kyle"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "moveSetReferences[0]",
+    "title": "Suzan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_2DFighter%5CMoveSets%5CMecanim_Bot"
+  },
+  {
+    "owner": "a3d533cb3aac77749a1894bf08b8ef41",
+    "slot": "moveSetReferences[0]",
+    "title": "Robot_KyleArena",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DArena%5CMoveSets%5CRobot_Kyle"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "moveSetReferences[0]",
+    "title": "Ethan3D",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DFighter%5CMoveSets%5CEthan_Stance_1"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "moveSetReferences[1]",
+    "title": "Ethan3D",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DFighter%5CMoveSets%5CEthan_Stance_2"
+  },
+  {
+    "owner": "56b90e0e72e9aa5408f34fa9179b76ad",
+    "slot": "moveSetReferences[0]",
+    "title": "Robot_Kyle3D",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "~s_3DFighter%5CMoveSets%5CRobot_Kyle"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "moveSetReferences[0]",
+    "title": "LanShan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/LanShan/A"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "moveSetReferences[1]",
+    "title": "LanShan",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/LanShan/B"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "moveSetReferences[0]",
+    "title": "TingYu",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/TingYu/A"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "moveSetReferences[1]",
+    "title": "TingYu",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/TingYu/B"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "moveSetReferences[0]",
+    "title": "ZhuOu",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/ZhuOu/A"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "moveSetReferences[1]",
+    "title": "ZhuOu",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/ZhuOu/B"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "moveSetReferences[0]",
+    "title": "MoChao",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/MoChao/A"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "moveSetReferences[1]",
+    "title": "MoChao",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/MoChao/B"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "moveSetReferences[0]",
+    "title": "ChiLun",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/ChiLun/A"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "moveSetReferences[1]",
+    "title": "ChiLun",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/ChiLun/B"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "moveSetReferences[0]",
+    "title": "ShuangPai",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/ShuangPai/A"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "moveSetReferences[1]",
+    "title": "ShuangPai",
+    "v_storageType": "ResourcesFolder",
+    "v_reference": "~null",
+    "v_resourcePath": "_2DFighter/ShuangPai/B"
+  }
+]

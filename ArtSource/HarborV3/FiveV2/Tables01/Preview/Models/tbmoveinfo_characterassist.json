@@ -1,0 +1,46 @@
+[
+  {
+    "owner": "acb4d7a241211504aa0fee49b458dbd4",
+    "slot": "characterAssist[0]",
+    "title": "Assist_Call",
+    "v__spawnPosition": "0,8,1.399999976158",
+    "v_castingFrame": 8,
+    "v_characterInfo": "f0ed0d0ea0c86e24e8af99019d695928",
+    "v_enterMove": "a61035af151de9e4fa8115d8199e2572",
+    "v_exitMove": "0dfa710ec70ef42429c2fc269305abc6",
+    "v_animationPreview": false
+  },
+  {
+    "owner": "9248942738b045444ac31f453cf4f4c9",
+    "slot": "characterAssist[0]",
+    "title": "Assist_Call_Super2_DF4",
+    "v__spawnPosition": "-7,2,1.399999976158",
+    "v_castingFrame": 0,
+    "v_characterInfo": "f0ed0d0ea0c86e24e8af99019d695928",
+    "v_enterMove": "1509ed23960c9c14780e2aadcf10d6db",
+    "v_exitMove": "0dfa710ec70ef42429c2fc269305abc6",
+    "v_animationPreview": false
+  },
+  {
+    "owner": "9248942738b045444ac31f453cf4f4c9",
+    "slot": "characterAssist[1]",
+    "title": "Assist_Call_Super2_DF4",
+    "v__spawnPosition": "-6,0,1.600000023842",
+    "v_castingFrame": 2,
+    "v_characterInfo": "54057043117984643925ed339c232c0d",
+    "v_enterMove": "bae9635c3cc5d2041b80afe7dc1628a3",
+    "v_exitMove": "81c326b65dafe2f4d872e527080ac60f",
+    "v_animationPreview": false
+  },
+  {
+    "owner": "bbe75bfd1568b384fb97670376096378",
+    "slot": "characterAssist[0]",
+    "title": "Assist_Call",
+    "v__spawnPosition": "0,8,1.399999976158",
+    "v_castingFrame": 8,
+    "v_characterInfo": "f0ed0d0ea0c86e24e8af99019d695928",
+    "v_enterMove": "a61035af151de9e4fa8115d8199e2572",
+    "v_exitMove": "0dfa710ec70ef42429c2fc269305abc6",
+    "v_animationPreview": false
+  }
+]

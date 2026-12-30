@@ -1,0 +1,4119 @@
+{
+ "unit": "05_TaoXi",
+ "rows": [
+  {
+   "id": "AS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "守住中线",
+   "start": 1,
+   "key": "05_TaoXi_AS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚蓄劲",
+   "start": 134,
+   "key": "05_TaoXi_BS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS01",
+   "name": "呼吸",
+   "total": 134,
+   "kind": "基础",
+   "at": [],
+   "body": "肩沉肋扩",
+   "start": 267,
+   "key": "05_TaoXi_AS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS01",
+   "name": "呼吸",
+   "total": 134,
+   "kind": "基础",
+   "at": [],
+   "body": "呼气压髋",
+   "start": 402,
+   "key": "05_TaoXi_BS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚领步",
+   "start": 537,
+   "key": "05_TaoXi_AS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚推跨",
+   "start": 586,
+   "key": "05_TaoXi_BS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚先撤",
+   "start": 635,
+   "key": "05_TaoXi_AS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚蹬离",
+   "start": 684,
+   "key": "05_TaoXi_BS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "双肘守腹",
+   "start": 733,
+   "key": "05_TaoXi_AS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝压低",
+   "start": 766,
+   "key": "05_TaoXi_BS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS05",
+   "name": "起跳",
+   "total": 4,
+   "kind": "基础",
+   "at": [],
+   "body": "压踝蹬直",
+   "start": 799,
+   "key": "05_TaoXi_AS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS05",
+   "name": "起跳",
+   "total": 4,
+   "kind": "基础",
+   "at": [],
+   "body": "后胯先起",
+   "start": 804,
+   "key": "05_TaoXi_BS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS06",
+   "name": "落地",
+   "total": 6,
+   "kind": "基础",
+   "at": [],
+   "body": "前掌先着",
+   "start": 809,
+   "key": "05_TaoXi_AS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS06",
+   "name": "落地",
+   "total": 6,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝吸震",
+   "start": 816,
+   "key": "05_TaoXi_BS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "双膝微收",
+   "start": 823,
+   "key": "05_TaoXi_AS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "上臂护头",
+   "start": 884,
+   "key": "05_TaoXi_BS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "后足推地",
+   "start": 945,
+   "key": "05_TaoXi_AS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "前肩领身",
+   "start": 1004,
+   "key": "05_TaoXi_BS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "双臂护面",
+   "start": 1063,
+   "key": "05_TaoXi_AS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "侧腰回摆",
+   "start": 1120,
+   "key": "05_TaoXi_BS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "膝盖朝前",
+   "start": 1177,
+   "key": "05_TaoXi_AS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "髋向后坐",
+   "start": 1228,
+   "key": "05_TaoXi_BS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "前足找地",
+   "start": 1279,
+   "key": "05_TaoXi_AS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "跨步制动",
+   "start": 1330,
+   "key": "05_TaoXi_BS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S00",
+   "name": "站防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1381,
+   "key": "05_TaoXi_S00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S01",
+   "name": "蹲防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1454,
+   "key": "05_TaoXi_S01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S02",
+   "name": "站挡",
+   "total": 18,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1527,
+   "key": "05_TaoXi_S02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S03",
+   "name": "蹲挡",
+   "total": 20,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1546,
+   "key": "05_TaoXi_S03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S04",
+   "name": "头轻",
+   "total": 19,
+   "kind": "基础",
+   "at": [],
+   "body": "脸转向受击反侧，发卷滞后两帧",
+   "start": 1567,
+   "key": "05_TaoXi_S04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S05",
+   "name": "头重",
+   "total": 31,
+   "kind": "基础",
+   "at": [],
+   "body": "脸转向受击反侧，发卷滞后两帧",
+   "start": 1587,
+   "key": "05_TaoXi_S05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S06",
+   "name": "胸轻",
+   "total": 21,
+   "kind": "基础",
+   "at": [],
+   "body": "脸转向受击反侧，发卷滞后两帧",
+   "start": 1619,
+   "key": "05_TaoXi_S06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S07",
+   "name": "胸重",
+   "total": 35,
+   "kind": "基础",
+   "at": [],
+   "body": "脸转向受击反侧，发卷滞后两帧",
+   "start": 1641,
+   "key": "05_TaoXi_S07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S08",
+   "name": "腹轻",
+   "total": 22,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1677,
+   "key": "05_TaoXi_S08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S09",
+   "name": "腹重",
+   "total": 37,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1700,
+   "key": "05_TaoXi_S09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S10",
+   "name": "腿伤",
+   "total": 26,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1738,
+   "key": "05_TaoXi_S10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S11",
+   "name": "蹲伤",
+   "total": 27,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1765,
+   "key": "05_TaoXi_S11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S12",
+   "name": "浮空",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1793,
+   "key": "05_TaoXi_S12",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S13",
+   "name": "后飞",
+   "total": 44,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1842,
+   "key": "05_TaoXi_S13",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S14",
+   "name": "翻转",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1887,
+   "key": "05_TaoXi_S14",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S15",
+   "name": "弹地",
+   "total": 38,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1938,
+   "key": "05_TaoXi_S15",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S16",
+   "name": "弹墙",
+   "total": 40,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 1977,
+   "key": "05_TaoXi_S16",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S17",
+   "name": "空中受击",
+   "total": 30,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2018,
+   "key": "05_TaoXi_S17",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S18",
+   "name": "仰倒",
+   "total": 55,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2049,
+   "key": "05_TaoXi_S18",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S19",
+   "name": "俯倒",
+   "total": 57,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2105,
+   "key": "05_TaoXi_S19",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S20",
+   "name": "仰卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "侧背先落，一手护发卷，掌根支地",
+   "start": 2163,
+   "key": "05_TaoXi_S20",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S21",
+   "name": "俯卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "侧背先落，一手护发卷，掌根支地",
+   "start": 2244,
+   "key": "05_TaoXi_S21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S22",
+   "name": "仰起",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "侧背先落，一手护发卷，掌根支地",
+   "start": 2325,
+   "key": "05_TaoXi_S22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S23",
+   "name": "俯起",
+   "total": 75,
+   "kind": "基础",
+   "at": [],
+   "body": "侧背先落，一手护发卷，掌根支地",
+   "start": 2398,
+   "key": "05_TaoXi_S23",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "A01",
+   "name": "探潮",
+   "total": 14,
+   "kind": "中39",
+   "at": [
+    5
+   ],
+   "body": "掌心试胸",
+   "input": "站1",
+   "block": "+1",
+   "follow": "A02·A08\n中 7～10",
+   "damage": [
+    39
+   ],
+   "start": 2474,
+   "key": "05_TaoXi_A01",
+   "first": 5,
+   "raw": 39,
+   "links": [
+    "A02",
+    "A08"
+   ],
+   "lo": 7,
+   "hi": 10
+  },
+  {
+   "id": "A02",
+   "name": "送掌",
+   "total": 22,
+   "kind": "中67",
+   "at": [
+    8
+   ],
+   "body": "后掌送肋",
+   "input": "站2",
+   "block": "-2",
+   "follow": "23·38\n中 10～13",
+   "damage": [
+    67
+   ],
+   "start": 2489,
+   "key": "05_TaoXi_A02",
+   "first": 8,
+   "raw": 67,
+   "links": [
+    "23",
+    "38"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A03",
+   "name": "拍岸",
+   "total": 36,
+   "kind": "中103",
+   "at": [
+    14
+   ],
+   "body": "双掌拍肩",
+   "input": "站3",
+   "block": "-8",
+   "follow": "45\n中 16～19",
+   "damage": [
+    103
+   ],
+   "start": 2512,
+   "key": "05_TaoXi_A03",
+   "first": 14,
+   "raw": 103,
+   "links": [
+    "45"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "A04",
+   "name": "点水",
+   "total": 15,
+   "kind": "低39",
+   "at": [
+    6
+   ],
+   "body": "前足点水",
+   "input": "站4",
+   "block": "+1",
+   "follow": "A05\n中 8～11",
+   "damage": [
+    39
+   ],
+   "start": 2549,
+   "key": "05_TaoXi_A04",
+   "first": 6,
+   "raw": 39,
+   "links": [
+    "A05"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A05",
+   "name": "拂膝",
+   "total": 23,
+   "kind": "中67",
+   "at": [
+    9
+   ],
+   "body": "斜脚拂膝",
+   "input": "站5",
+   "block": "-2",
+   "follow": "35·39\n中 11～14",
+   "damage": [
+    67
+   ],
+   "start": 2565,
+   "key": "05_TaoXi_A05",
+   "first": 9,
+   "raw": 67,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A06",
+   "name": "摆波",
+   "total": 36,
+   "kind": "中103",
+   "at": [
+    14
+   ],
+   "body": "开胯摆腰",
+   "input": "站6",
+   "block": "-8",
+   "follow": "39\n中 16～19",
+   "damage": [
+    103
+   ],
+   "start": 2589,
+   "key": "05_TaoXi_A06",
+   "first": 14,
+   "raw": 103,
+   "links": [
+    "39"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "A07",
+   "name": "护腕",
+   "total": 15,
+   "kind": "中39",
+   "at": [
+    6
+   ],
+   "body": "护腕前击",
+   "input": "蹲1",
+   "block": "+1",
+   "follow": "A08\n中 8～11",
+   "damage": [
+    39
+   ],
+   "start": 2626,
+   "key": "05_TaoXi_A07",
+   "first": 6,
+   "raw": 39,
+   "links": [
+    "A08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A08",
+   "name": "抚浪",
+   "total": 22,
+   "kind": "中67",
+   "at": [
+    8
+   ],
+   "body": "掌心托腹",
+   "input": "蹲2",
+   "block": "-2",
+   "follow": "38·45\n中 10～13",
+   "damage": [
+    67
+   ],
+   "start": 2642,
+   "key": "05_TaoXi_A08",
+   "first": 8,
+   "raw": 67,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A09",
+   "name": "托月",
+   "total": 34,
+   "kind": "浮103",
+   "at": [
+    12
+   ],
+   "body": "弧掌托颌",
+   "input": "蹲3",
+   "block": "-8",
+   "follow": "45\n中 14～17",
+   "damage": [
+    103
+   ],
+   "start": 2665,
+   "key": "05_TaoXi_A09",
+   "first": 12,
+   "raw": 103,
+   "links": [
+    "45"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "A10",
+   "name": "踩沫",
+   "total": 15,
+   "kind": "低39",
+   "at": [
+    6
+   ],
+   "body": "足底沾地",
+   "input": "蹲4",
+   "block": "+1",
+   "follow": "A11\n中 8～11",
+   "damage": [
+    39
+   ],
+   "start": 2700,
+   "key": "05_TaoXi_A10",
+   "first": 6,
+   "raw": 39,
+   "links": [
+    "A11"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A11",
+   "name": "勾沙",
+   "total": 23,
+   "kind": "低67",
+   "at": [
+    9
+   ],
+   "body": "足弓勾胫",
+   "input": "蹲5",
+   "block": "-2",
+   "follow": "24·40\n中 11～14",
+   "damage": [
+    67
+   ],
+   "start": 2716,
+   "key": "05_TaoXi_A11",
+   "first": 9,
+   "raw": 67,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A12",
+   "name": "扫湾",
+   "total": 35,
+   "kind": "扫103",
+   "at": [
+    13
+   ],
+   "body": "回脚扫倒",
+   "input": "蹲6",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    103
+   ],
+   "start": 2740,
+   "key": "05_TaoXi_A12",
+   "first": 13,
+   "raw": 103,
+   "links": []
+  },
+  {
+   "id": "A13",
+   "name": "飞掌",
+   "total": 14,
+   "kind": "上39",
+   "at": [
+    5
+   ],
+   "body": "飞掌落肩",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 7～10",
+   "damage": [
+    39
+   ],
+   "start": 2776,
+   "key": "05_TaoXi_A13",
+   "first": 5,
+   "raw": 39,
+   "links": [
+    "53"
+   ],
+   "lo": 7,
+   "hi": 10
+  },
+  {
+   "id": "A14",
+   "name": "云手",
+   "total": 22,
+   "kind": "上67",
+   "at": [
+    8
+   ],
+   "body": "云手压胸",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 10～13",
+   "damage": [
+    67
+   ],
+   "start": 2791,
+   "key": "05_TaoXi_A14",
+   "first": 8,
+   "raw": 67,
+   "links": [
+    "54"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A15",
+   "name": "覆浪",
+   "total": 34,
+   "kind": "上103",
+   "at": [
+    12
+   ],
+   "body": "双掌覆顶",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 14～17",
+   "damage": [
+    103
+   ],
+   "start": 2814,
+   "key": "05_TaoXi_A15",
+   "first": 12,
+   "raw": 103,
+   "links": [
+    "55"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "A16",
+   "name": "轻膝",
+   "total": 15,
+   "kind": "上39",
+   "at": [
+    6
+   ],
+   "body": "膝尖点胸",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 8～11",
+   "damage": [
+    39
+   ],
+   "start": 2849,
+   "key": "05_TaoXi_A16",
+   "first": 6,
+   "raw": 39,
+   "links": [
+    "56"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A17",
+   "name": "裁水",
+   "total": 23,
+   "kind": "上67",
+   "at": [
+    9
+   ],
+   "body": "弧脚削肩",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 11～14",
+   "damage": [
+    67
+   ],
+   "start": 2865,
+   "key": "05_TaoXi_A17",
+   "first": 9,
+   "raw": 67,
+   "links": [
+    "57"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A18",
+   "name": "落潮",
+   "total": 34,
+   "kind": "上103",
+   "at": [
+    12
+   ],
+   "body": "脚背落肩",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 14～17",
+   "damage": [
+    103
+   ],
+   "start": 2889,
+   "key": "05_TaoXi_A18",
+   "first": 12,
+   "raw": 103,
+   "links": [
+    "58"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "19",
+   "name": "牵丝",
+   "total": 18,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "后足蹬地逼近",
+   "input": "前前",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2924,
+   "key": "05_TaoXi_19",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "20",
+   "name": "绕掌",
+   "total": 21,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "屈膝撤离投距",
+   "input": "后后",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2943,
+   "key": "05_TaoXi_20",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "21",
+   "name": "卷浪",
+   "total": 30,
+   "kind": "投",
+   "at": [
+    6
+   ],
+   "body": "左掌托肘右掌送背",
+   "input": "合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2965,
+   "key": "05_TaoXi_21",
+   "first": 6,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "22",
+   "name": "试滩",
+   "total": 31,
+   "kind": "投",
+   "at": [
+    7
+   ],
+   "body": "撤前脚牵腕转肩",
+   "input": "后合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2996,
+   "key": "05_TaoXi_22",
+   "first": 7,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "B01",
+   "name": "引膝",
+   "total": 16,
+   "kind": "中43",
+   "at": [
+    6
+   ],
+   "body": "勾指点肩",
+   "input": "站1",
+   "block": "+0",
+   "follow": "B02·B08\n中 8～11",
+   "damage": [
+    43
+   ],
+   "start": 3028,
+   "key": "05_TaoXi_B01",
+   "first": 6,
+   "raw": 43,
+   "links": [
+    "B02",
+    "B08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "B02",
+   "name": "侧潮",
+   "total": 24,
+   "kind": "中71",
+   "at": [
+    9
+   ],
+   "body": "绕腕拍肋",
+   "input": "站2",
+   "block": "-3",
+   "follow": "23·38\n中 11～14",
+   "damage": [
+    71
+   ],
+   "start": 3045,
+   "key": "05_TaoXi_B02",
+   "first": 9,
+   "raw": 71,
+   "links": [
+    "23",
+    "38"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "B03",
+   "name": "旋手",
+   "total": 37,
+   "kind": "中107",
+   "at": [
+    14
+   ],
+   "body": "卷身送掌",
+   "input": "站3",
+   "block": "-9",
+   "follow": "45\n中 16～19",
+   "damage": [
+    107
+   ],
+   "start": 3070,
+   "key": "05_TaoXi_B03",
+   "first": 14,
+   "raw": 107,
+   "links": [
+    "45"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "B04",
+   "name": "抄水",
+   "total": 17,
+   "kind": "低43",
+   "at": [
+    7
+   ],
+   "body": "撤脚轻触",
+   "input": "站4",
+   "block": "+0",
+   "follow": "B05\n中 9～12",
+   "damage": [
+    43
+   ],
+   "start": 3108,
+   "key": "05_TaoXi_B04",
+   "first": 7,
+   "raw": 43,
+   "links": [
+    "B05"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B05",
+   "name": "揽月",
+   "total": 25,
+   "kind": "中71",
+   "at": [
+    10
+   ],
+   "body": "提膝挤腹",
+   "input": "站5",
+   "block": "-3",
+   "follow": "35·39\n中 12～15",
+   "damage": [
+    71
+   ],
+   "start": 3126,
+   "key": "05_TaoXi_B05",
+   "first": 10,
+   "raw": 71,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B06",
+   "name": "沾足",
+   "total": 39,
+   "kind": "中107",
+   "at": [
+    16
+   ],
+   "body": "侧身送足",
+   "input": "站6",
+   "block": "-9",
+   "follow": "39\n中 18～21",
+   "damage": [
+    107
+   ],
+   "start": 3152,
+   "key": "05_TaoXi_B06",
+   "first": 16,
+   "raw": 107,
+   "links": [
+    "39"
+   ],
+   "lo": 18,
+   "hi": 21
+  },
+  {
+   "id": "B07",
+   "name": "卷踝",
+   "total": 16,
+   "kind": "中43",
+   "at": [
+    6
+   ],
+   "body": "旋腕点腹",
+   "input": "蹲1",
+   "block": "+0",
+   "follow": "B08\n中 8～11",
+   "damage": [
+    43
+   ],
+   "start": 3192,
+   "key": "05_TaoXi_B07",
+   "first": 6,
+   "raw": 43,
+   "links": [
+    "B08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "B08",
+   "name": "回扫",
+   "total": 24,
+   "kind": "中71",
+   "at": [
+    9
+   ],
+   "body": "后手抄肋",
+   "input": "蹲2",
+   "block": "-3",
+   "follow": "38·45\n中 11～14",
+   "damage": [
+    71
+   ],
+   "start": 3209,
+   "key": "05_TaoXi_B08",
+   "first": 9,
+   "raw": 71,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "B09",
+   "name": "空拂",
+   "total": 36,
+   "kind": "浮107",
+   "at": [
+    13
+   ],
+   "body": "双臂托起",
+   "input": "蹲3",
+   "block": "-9",
+   "follow": "45\n中 15～18",
+   "damage": [
+    107
+   ],
+   "start": 3234,
+   "key": "05_TaoXi_B09",
+   "first": 13,
+   "raw": 107,
+   "links": [
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "B10",
+   "name": "回掌",
+   "total": 17,
+   "kind": "低43",
+   "at": [
+    7
+   ],
+   "body": "沾足即退",
+   "input": "蹲4",
+   "block": "+0",
+   "follow": "B11\n中 9～12",
+   "damage": [
+    43
+   ],
+   "start": 3271,
+   "key": "05_TaoXi_B10",
+   "first": 7,
+   "raw": 43,
+   "links": [
+    "B11"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B11",
+   "name": "翻云",
+   "total": 25,
+   "kind": "低71",
+   "at": [
+    10
+   ],
+   "body": "踝内卷胫",
+   "input": "蹲5",
+   "block": "-3",
+   "follow": "24·40\n中 12～15",
+   "damage": [
+    71
+   ],
+   "start": 3289,
+   "key": "05_TaoXi_B11",
+   "first": 10,
+   "raw": 71,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B12",
+   "name": "弧膝",
+   "total": 37,
+   "kind": "扫107",
+   "at": [
+    14
+   ],
+   "body": "后步扫地",
+   "input": "蹲6",
+   "block": "-9",
+   "follow": "—",
+   "damage": [
+    107
+   ],
+   "start": 3315,
+   "key": "05_TaoXi_B12",
+   "first": 14,
+   "raw": 107,
+   "links": []
+  },
+  {
+   "id": "B13",
+   "name": "双剪",
+   "total": 16,
+   "kind": "上43",
+   "at": [
+    6
+   ],
+   "body": "指尖拂眉",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 8～11",
+   "damage": [
+    43
+   ],
+   "start": 3353,
+   "key": "05_TaoXi_B13",
+   "first": 6,
+   "raw": 43,
+   "links": [
+    "53"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "B14",
+   "name": "瀑落",
+   "total": 25,
+   "kind": "上71",
+   "at": [
+    10
+   ],
+   "body": "反掌落肩",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 12～15",
+   "damage": [
+    71
+   ],
+   "start": 3370,
+   "key": "05_TaoXi_B14",
+   "first": 10,
+   "raw": 71,
+   "links": [
+    "54"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B15",
+   "name": "顺流",
+   "total": 35,
+   "kind": "上107",
+   "at": [
+    12
+   ],
+   "body": "翻掌压顶",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 14～17",
+   "damage": [
+    107
+   ],
+   "start": 3396,
+   "key": "05_TaoXi_B15",
+   "first": 12,
+   "raw": 107,
+   "links": [
+    "55"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "B16",
+   "name": "退潮",
+   "total": 17,
+   "kind": "上43",
+   "at": [
+    7
+   ],
+   "body": "膝盖画弧",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 9～12",
+   "damage": [
+    43
+   ],
+   "start": 3432,
+   "key": "05_TaoXi_B16",
+   "first": 7,
+   "raw": 43,
+   "links": [
+    "56"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B17",
+   "name": "送舟",
+   "total": 25,
+   "kind": "上71",
+   "at": [
+    10
+   ],
+   "body": "双腿交剪",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 12～15",
+   "damage": [
+    71
+   ],
+   "start": 3450,
+   "key": "05_TaoXi_B17",
+   "first": 10,
+   "raw": 71,
+   "links": [
+    "57"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B18",
+   "name": "转渡",
+   "total": 37,
+   "kind": "上107",
+   "at": [
+    14
+   ],
+   "body": "后跟直下",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 16～19",
+   "damage": [
+    107
+   ],
+   "start": 3476,
+   "key": "05_TaoXi_B18",
+   "first": 14,
+   "raw": 107,
+   "links": [
+    "58"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "23",
+   "name": "顺掌",
+   "total": 32,
+   "kind": "中89",
+   "at": [
+    12
+   ],
+   "body": "拧腕，前掌抢步",
+   "input": "前1",
+   "block": "-8",
+   "follow": "38·45\n中 14～17",
+   "damage": [
+    89
+   ],
+   "start": 3514,
+   "key": "05_TaoXi_23",
+   "first": 12,
+   "raw": 89,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "24",
+   "name": "推肩",
+   "total": 24,
+   "kind": "中96",
+   "at": [
+    7
+   ],
+   "body": "拧腕，前肘推胸",
+   "input": "前2",
+   "block": "-3",
+   "follow": "38·45\n中 9～12",
+   "damage": [
+    96
+   ],
+   "start": 3547,
+   "key": "05_TaoXi_24",
+   "first": 7,
+   "raw": 96,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "25",
+   "name": "压浪",
+   "total": 26,
+   "kind": "上68",
+   "at": [
+    8
+   ],
+   "body": "拧腕，跨步劈肩",
+   "input": "前3",
+   "block": "-6",
+   "follow": "79\n中 10～13",
+   "damage": [
+    68
+   ],
+   "start": 3572,
+   "key": "05_TaoXi_25",
+   "first": 8,
+   "raw": 68,
+   "links": [
+    "79"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "26",
+   "name": "踏水",
+   "total": 28,
+   "kind": "低75",
+   "at": [
+    9
+   ],
+   "body": "拧腕，垫步切胫",
+   "input": "前4",
+   "block": "-7",
+   "follow": "40\n中 11～14",
+   "damage": [
+    75
+   ],
+   "start": 3599,
+   "key": "05_TaoXi_26",
+   "first": 9,
+   "raw": 75,
+   "links": [
+    "40"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "27",
+   "name": "引步",
+   "total": 30,
+   "kind": "浮82",
+   "at": [
+    10
+   ],
+   "body": "拧腕，抬膝挑腹",
+   "input": "前5",
+   "block": "-8",
+   "follow": "45\n中 12～15",
+   "damage": [
+    82
+   ],
+   "start": 3628,
+   "key": "05_TaoXi_27",
+   "first": 10,
+   "raw": 82,
+   "links": [
+    "45"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "28",
+   "name": "跨湾",
+   "total": 28,
+   "kind": "上89",
+   "at": [
+    11
+   ],
+   "body": "拧腕，越步压顶",
+   "input": "前6",
+   "block": "-5",
+   "follow": "83\n中 13～16",
+   "damage": [
+    89
+   ],
+   "start": 3659,
+   "key": "05_TaoXi_28",
+   "first": 11,
+   "raw": 89,
+   "links": [
+    "83"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "29",
+   "name": "借掌",
+   "total": 30,
+   "kind": "中96",
+   "at": [
+    12
+   ],
+   "body": "拧腕，撤掌回点",
+   "input": "后1",
+   "block": "-4",
+   "follow": "38\n中 14～17",
+   "damage": [
+    96
+   ],
+   "start": 3688,
+   "key": "05_TaoXi_29",
+   "first": 12,
+   "raw": 96,
+   "links": [
+    "38"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "30",
+   "name": "回肘",
+   "total": 26,
+   "kind": "中68",
+   "at": [
+    7
+   ],
+   "body": "拧腕，后仰截胸",
+   "input": "后2",
+   "block": "-7",
+   "follow": "45\n中 9～12",
+   "damage": [
+    68
+   ],
+   "start": 3719,
+   "key": "05_TaoXi_30",
+   "first": 7,
+   "raw": 68,
+   "links": [
+    "45"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "31",
+   "name": "拦月",
+   "total": 28,
+   "kind": "浮75",
+   "at": [
+    8
+   ],
+   "body": "拧腕，抬肘截跳",
+   "input": "后3",
+   "block": "-8",
+   "follow": "45\n中 10～13",
+   "damage": [
+    75
+   ],
+   "start": 3746,
+   "key": "05_TaoXi_31",
+   "first": 8,
+   "raw": 75,
+   "links": [
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "32",
+   "name": "收足",
+   "total": 26,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "拧腕，撤步点踝",
+   "input": "后4",
+   "block": "-5",
+   "follow": "40\n中 11～14",
+   "damage": [
+    82
+   ],
+   "start": 3775,
+   "key": "05_TaoXi_32",
+   "first": 9,
+   "raw": 82,
+   "links": [
+    "40"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "33",
+   "name": "抬膝",
+   "total": 28,
+   "kind": "中89",
+   "at": [
+    10
+   ],
+   "body": "拧腕，提膝拦路",
+   "input": "后5",
+   "block": "-6",
+   "follow": "38\n中 12～15",
+   "damage": [
+    89
+   ],
+   "start": 3802,
+   "key": "05_TaoXi_33",
+   "first": 10,
+   "raw": 89,
+   "links": [
+    "38"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "34",
+   "name": "回摆",
+   "total": 30,
+   "kind": "倒96",
+   "at": [
+    11
+   ],
+   "body": "拧腕，旋踵推远",
+   "input": "后6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 3831,
+   "key": "05_TaoXi_34",
+   "first": 11,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "35",
+   "name": "潮珠",
+   "total": 28,
+   "kind": "弹68",
+   "at": [
+    6
+   ],
+   "body": "掌缘推出慢旋球",
+   "input": "236/1",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 3862,
+   "key": "05_TaoXi_35",
+   "first": 6,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "36",
+   "name": "双汐",
+   "total": 44,
+   "kind": "弹75",
+   "at": [
+    6,
+    22
+   ],
+   "body": "两掌先后递出水珠",
+   "input": "236/2",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    37,
+    38
+   ],
+   "start": 3891,
+   "key": "05_TaoXi_36",
+   "first": 6,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "37",
+   "name": "推潮",
+   "total": 26,
+   "kind": "中82",
+   "at": [
+    8
+   ],
+   "body": "掌根直推肩线",
+   "input": "236/3",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 3936,
+   "key": "05_TaoXi_37",
+   "first": 8,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "38",
+   "name": "碎浪踢",
+   "total": 32,
+   "kind": "中89",
+   "at": [
+    5,
+    9,
+    13
+   ],
+   "body": "脚背三点即收",
+   "input": "236/4",
+   "block": "-7",
+   "follow": "70·71·72·79·83\n中 15～19",
+   "damage": [
+    29,
+    29,
+    31
+   ],
+   "start": 3963,
+   "key": "05_TaoXi_38",
+   "first": 5,
+   "raw": 89,
+   "links": [
+    "70",
+    "71",
+    "72",
+    "79",
+    "83"
+   ],
+   "lo": 15,
+   "hi": 19
+  },
+  {
+   "id": "39",
+   "name": "越浪",
+   "total": 38,
+   "kind": "上96",
+   "at": [
+    14
+   ],
+   "body": "侧步高踢下压",
+   "input": "236/5",
+   "block": "-10",
+   "follow": "88\n中 16～19",
+   "damage": [
+    96
+   ],
+   "start": 3996,
+   "key": "05_TaoXi_39",
+   "first": 14,
+   "raw": 96,
+   "links": [
+    "88"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "40",
+   "name": "扫滩",
+   "total": 28,
+   "kind": "扫68",
+   "at": [
+    11
+   ],
+   "body": "脚弓贴地扫踝",
+   "input": "236/6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4035,
+   "key": "05_TaoXi_40",
+   "first": 11,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "41",
+   "name": "听潮",
+   "total": 25,
+   "kind": "架",
+   "at": [
+    5
+   ],
+   "body": "后掌托肘引开来拳",
+   "input": "214/1",
+   "block": "—",
+   "follow": "67·68·69\n见派生表",
+   "damage": [],
+   "start": 4064,
+   "key": "05_TaoXi_41",
+   "first": 5,
+   "raw": 0,
+   "links": [
+    "67",
+    "68",
+    "69"
+   ]
+  },
+  {
+   "id": "42",
+   "name": "引袖",
+   "total": 26,
+   "kind": "中82",
+   "at": [
+    7
+   ],
+   "body": "牵袖后掌根推胸",
+   "input": "214/2",
+   "block": "-7",
+   "follow": "79\n中 9～12",
+   "damage": [
+    82
+   ],
+   "start": 4090,
+   "key": "05_TaoXi_42",
+   "first": 7,
+   "raw": 82,
+   "links": [
+    "79"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "43",
+   "name": "扣浪",
+   "total": 28,
+   "kind": "上89",
+   "at": [
+    8
+   ],
+   "body": "翻腕拍向头顶",
+   "input": "214/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4117,
+   "key": "05_TaoXi_43",
+   "first": 8,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "44",
+   "name": "牵足",
+   "total": 26,
+   "kind": "低96",
+   "at": [
+    9
+   ],
+   "body": "脚尖勾向前踝",
+   "input": "214/4",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4146,
+   "key": "05_TaoXi_44",
+   "first": 9,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "45",
+   "name": "浮月",
+   "total": 26,
+   "kind": "浮68",
+   "at": [
+    8
+   ],
+   "body": "双掌由低向上托",
+   "input": "623/1",
+   "block": "-6",
+   "follow": "73·74·75·81·87\n中 10～14",
+   "damage": [
+    68
+   ],
+   "start": 4173,
+   "key": "05_TaoXi_45",
+   "first": 8,
+   "raw": 68,
+   "links": [
+    "73",
+    "74",
+    "75",
+    "81",
+    "87"
+   ],
+   "lo": 10,
+   "hi": 14
+  },
+  {
+   "id": "46",
+   "name": "托浪",
+   "total": 30,
+   "kind": "浮75",
+   "at": [
+    11
+   ],
+   "body": "后脚蹬起掌推胸",
+   "input": "623/2",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4200,
+   "key": "05_TaoXi_46",
+   "first": 11,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "47",
+   "name": "起潮",
+   "total": 32,
+   "kind": "浮82",
+   "at": [
+    12
+   ],
+   "body": "旋身上提肘部",
+   "input": "623/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 4231,
+   "key": "05_TaoXi_47",
+   "first": 12,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "48",
+   "name": "拦江",
+   "total": 24,
+   "kind": "中89",
+   "at": [
+    7
+   ],
+   "body": "肘外侧截肩",
+   "input": "623/4",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4264,
+   "key": "05_TaoXi_48",
+   "first": 7,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "49",
+   "name": "碎膝",
+   "total": 26,
+   "kind": "中96",
+   "at": [
+    8
+   ],
+   "body": "膝盖点肋收步",
+   "input": "623/5",
+   "block": "-4",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4289,
+   "key": "05_TaoXi_49",
+   "first": 8,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "50",
+   "name": "拍石",
+   "total": 28,
+   "kind": "倒68",
+   "at": [
+    9
+   ],
+   "body": "掌根按向锁骨",
+   "input": "623/6",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4316,
+   "key": "05_TaoXi_50",
+   "first": 9,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "51",
+   "name": "揽潮",
+   "total": 38,
+   "kind": "投",
+   "at": [
+    9
+   ],
+   "body": "贴腰绕步向前托",
+   "input": "214/5",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4345,
+   "key": "05_TaoXi_51",
+   "first": 9,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "52",
+   "name": "过渡",
+   "total": 40,
+   "kind": "投",
+   "at": [
+    11
+   ],
+   "body": "背向来势牵臂过肩",
+   "input": "214/6",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4384,
+   "key": "05_TaoXi_52",
+   "first": 11,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "53",
+   "name": "流掌",
+   "total": 27,
+   "kind": "上89",
+   "at": [
+    12
+   ],
+   "body": "拧腕，空掌向前",
+   "input": "空前1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4425,
+   "key": "05_TaoXi_53",
+   "first": 12,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "54",
+   "name": "斜浪",
+   "total": 22,
+   "kind": "上96",
+   "at": [
+    7
+   ],
+   "body": "拧腕，俯身穿拳",
+   "input": "空前2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4453,
+   "key": "05_TaoXi_54",
+   "first": 7,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "55",
+   "name": "双落",
+   "total": 23,
+   "kind": "上68",
+   "at": [
+    8
+   ],
+   "body": "拧腕，双手劈顶",
+   "input": "空前3",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4476,
+   "key": "05_TaoXi_55",
+   "first": 8,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "56",
+   "name": "掠膝",
+   "total": 24,
+   "kind": "上75",
+   "at": [
+    9
+   ],
+   "body": "拧腕，空膝侧撞",
+   "input": "空前4",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4500,
+   "key": "05_TaoXi_56",
+   "first": 9,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "57",
+   "name": "回剪",
+   "total": 25,
+   "kind": "上82",
+   "at": [
+    10
+   ],
+   "body": "拧腕，拧髋横踢",
+   "input": "空前5",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 4525,
+   "key": "05_TaoXi_57",
+   "first": 10,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "58",
+   "name": "坠潮",
+   "total": 26,
+   "kind": "上89",
+   "at": [
+    11
+   ],
+   "body": "拧腕，踵部下压",
+   "input": "空前6",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4551,
+   "key": "05_TaoXi_58",
+   "first": 11,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "59",
+   "name": "翻掌",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "换支撑脚入回潮",
+   "input": "22/1",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4578,
+   "key": "05_TaoXi_59",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "60",
+   "name": "收流",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "收手回平潮",
+   "input": "22/2",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4596,
+   "key": "05_TaoXi_60",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "61",
+   "name": "潮声",
+   "total": 26,
+   "kind": "中75",
+   "at": [
+    8
+   ],
+   "body": "踏前甩腕击胸",
+   "input": "22/3",
+   "block": "-6",
+   "follow": "85\n中 10～13",
+   "damage": [
+    75
+   ],
+   "start": 4614,
+   "key": "05_TaoXi_61",
+   "first": 8,
+   "raw": 75,
+   "links": [
+    "85"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "62",
+   "name": "归流",
+   "total": 27,
+   "kind": "中82",
+   "at": [
+    8
+   ],
+   "body": "前掌勾回后掌推",
+   "input": "22/4",
+   "block": "-7",
+   "follow": "76·77·78·83\n中 10～14",
+   "damage": [
+    82
+   ],
+   "start": 4641,
+   "key": "05_TaoXi_62",
+   "first": 8,
+   "raw": 82,
+   "links": [
+    "76",
+    "77",
+    "78",
+    "83"
+   ],
+   "lo": 10,
+   "hi": 14
+  },
+  {
+   "id": "63",
+   "name": "退沙",
+   "total": 30,
+   "kind": "低89",
+   "at": [
+    10
+   ],
+   "body": "伏身推近脚背",
+   "input": "22/5",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    89
+   ],
+   "start": 4669,
+   "key": "05_TaoXi_63",
+   "first": 10,
+   "raw": 89,
+   "links": []
+  },
+  {
+   "id": "64",
+   "name": "揽风",
+   "total": 28,
+   "kind": "浮96",
+   "at": [
+    11
+   ],
+   "body": "后掌斜托上臂",
+   "input": "22/6",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    96
+   ],
+   "start": 4700,
+   "key": "05_TaoXi_64",
+   "first": 11,
+   "raw": 96,
+   "links": []
+  },
+  {
+   "id": "65",
+   "name": "回袖",
+   "total": 27,
+   "kind": "上68",
+   "at": [
+    12
+   ],
+   "body": "拧腕，翻肘护背",
+   "input": "空后1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    68
+   ],
+   "start": 4729,
+   "key": "05_TaoXi_65",
+   "first": 12,
+   "raw": 68,
+   "links": []
+  },
+  {
+   "id": "66",
+   "name": "藏身",
+   "total": 22,
+   "kind": "上75",
+   "at": [
+    7
+   ],
+   "body": "拧腕，回身收膝",
+   "input": "空后2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    75
+   ],
+   "start": 4757,
+   "key": "05_TaoXi_66",
+   "first": 7,
+   "raw": 75,
+   "links": []
+  },
+  {
+   "id": "67",
+   "name": "近引",
+   "total": 20,
+   "kind": "中70",
+   "at": [
+    6
+   ],
+   "body": "扣腕引近半身",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 4780,
+   "key": "05_TaoXi_67",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "79"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "68",
+   "name": "破步",
+   "total": 26,
+   "kind": "低80",
+   "at": [
+    8
+   ],
+   "body": "矮身切踝",
+   "input": "接4",
+   "block": "-6",
+   "follow": "83\n中 10～13",
+   "damage": [
+    80
+   ],
+   "start": 4801,
+   "key": "05_TaoXi_68",
+   "first": 8,
+   "raw": 80,
+   "links": [
+    "83"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "69",
+   "name": "送远",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "双掌推远击倒",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 4828,
+   "key": "05_TaoXi_69",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "70",
+   "name": "双拍掌",
+   "total": 20,
+   "kind": "中70",
+   "at": [
+    6
+   ],
+   "body": "贴肘留人",
+   "input": "接1",
+   "block": "-2",
+   "follow": "83\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 4865,
+   "key": "05_TaoXi_70",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "83"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "71",
+   "name": "点踝",
+   "total": 26,
+   "kind": "低80",
+   "at": [
+    8
+   ],
+   "body": "伸腿打低",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    80
+   ],
+   "start": 4886,
+   "key": "05_TaoXi_71",
+   "first": 8,
+   "raw": 80,
+   "links": []
+  },
+  {
+   "id": "72",
+   "name": "覆顶",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "抬手砸落",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 4913,
+   "key": "05_TaoXi_72",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "73",
+   "name": "追月",
+   "total": 20,
+   "kind": "浮70",
+   "at": [
+    6
+   ],
+   "body": "上挑续浮",
+   "input": "接1",
+   "block": "-2",
+   "follow": "87\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 4950,
+   "key": "05_TaoXi_73",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "87"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "74",
+   "name": "顺膝",
+   "total": 26,
+   "kind": "中80",
+   "at": [
+    8
+   ],
+   "body": "飞膝追身",
+   "input": "接4",
+   "block": "-6",
+   "follow": "85\n中 10～13",
+   "damage": [
+    80
+   ],
+   "start": 4971,
+   "key": "05_TaoXi_74",
+   "first": 8,
+   "raw": 80,
+   "links": [
+    "85"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "75",
+   "name": "压浪掌",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "下压落地",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 4998,
+   "key": "05_TaoXi_75",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "76",
+   "name": "换肩",
+   "total": 20,
+   "kind": "中70",
+   "at": [
+    6
+   ],
+   "body": "贴身推远",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 8～11",
+   "damage": [
+    70
+   ],
+   "start": 5035,
+   "key": "05_TaoXi_76",
+   "first": 6,
+   "raw": 70,
+   "links": [
+    "79"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "77",
+   "name": "卷沙",
+   "total": 26,
+   "kind": "低80",
+   "at": [
+    8
+   ],
+   "body": "蹭足破站",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    80
+   ],
+   "start": 5056,
+   "key": "05_TaoXi_77",
+   "first": 8,
+   "raw": 80,
+   "links": []
+  },
+  {
+   "id": "78",
+   "name": "返潮",
+   "total": 36,
+   "kind": "倒113",
+   "at": [
+    11
+   ],
+   "body": "冲肩收尾",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    113
+   ],
+   "start": 5083,
+   "key": "05_TaoXi_78",
+   "first": 11,
+   "raw": 113,
+   "links": []
+  },
+  {
+   "id": "79",
+   "name": "潮涌",
+   "total": 32,
+   "kind": "中126",
+   "at": [
+    8,
+    12
+   ],
+   "body": "双掌递进",
+   "input": "236合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    63,
+    63
+   ],
+   "start": 5120,
+   "key": "05_TaoXi_79",
+   "first": 8,
+   "raw": 126,
+   "links": []
+  },
+  {
+   "id": "80",
+   "name": "沙线",
+   "total": 34,
+   "kind": "扫132",
+   "at": [
+    10,
+    14
+   ],
+   "body": "低脚回扫",
+   "input": "214合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    66,
+    66
+   ],
+   "start": 5153,
+   "key": "05_TaoXi_80",
+   "first": 10,
+   "raw": 132,
+   "links": []
+  },
+  {
+   "id": "81",
+   "name": "高浪",
+   "total": 31,
+   "kind": "浮129",
+   "at": [
+    7,
+    11
+   ],
+   "body": "托肘再送掌",
+   "input": "623合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    64,
+    65
+   ],
+   "start": 5188,
+   "key": "05_TaoXi_81",
+   "first": 7,
+   "raw": 129,
+   "links": []
+  },
+  {
+   "id": "82",
+   "name": "退湾",
+   "total": 26,
+   "kind": "中100",
+   "at": [
+    6
+   ],
+   "body": "退步点肩",
+   "input": "22合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    100
+   ],
+   "start": 5220,
+   "key": "05_TaoXi_82",
+   "first": 6,
+   "raw": 100,
+   "links": []
+  },
+  {
+   "id": "83",
+   "name": "满汐",
+   "total": 49,
+   "kind": "中199",
+   "at": [
+    10,
+    16,
+    22
+   ],
+   "body": "三次侧推",
+   "input": "双前1",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    66,
+    66,
+    67
+   ],
+   "start": 5247,
+   "key": "05_TaoXi_83",
+   "first": 10,
+   "raw": 199,
+   "links": []
+  },
+  {
+   "id": "84",
+   "name": "双湾",
+   "total": 50,
+   "kind": "低204",
+   "at": [
+    11,
+    17,
+    23
+   ],
+   "body": "回身卷脚三次",
+   "input": "双后4",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    68,
+    68,
+    68
+   ],
+   "start": 5297,
+   "key": "05_TaoXi_84",
+   "first": 11,
+   "raw": 204,
+   "links": []
+  },
+  {
+   "id": "85",
+   "name": "追潮",
+   "total": 57,
+   "kind": "中212",
+   "at": [
+    12,
+    18,
+    24,
+    30
+   ],
+   "body": "两掌两腿追身",
+   "input": "双前3",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    53,
+    53,
+    53,
+    53
+   ],
+   "start": 5348,
+   "key": "05_TaoXi_85",
+   "first": 12,
+   "raw": 212,
+   "links": []
+  },
+  {
+   "id": "86",
+   "name": "绕岸",
+   "total": 52,
+   "kind": "倒221",
+   "at": [
+    13,
+    19,
+    25
+   ],
+   "body": "弧步连掌送倒",
+   "input": "双后6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    73,
+    73,
+    75
+   ],
+   "start": 5406,
+   "key": "05_TaoXi_86",
+   "first": 13,
+   "raw": 221,
+   "links": []
+  },
+  {
+   "id": "87",
+   "name": "月下潮生",
+   "total": 68,
+   "kind": "倒323",
+   "at": [
+    9,
+    15,
+    21,
+    27,
+    33
+   ],
+   "body": "三次轻踢",
+   "input": "双前合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    64,
+    64,
+    64,
+    64,
+    67
+   ],
+   "start": 5459,
+   "key": "05_TaoXi_87",
+   "first": 9,
+   "raw": 323,
+   "links": []
+  },
+  {
+   "id": "88",
+   "name": "回澜送客",
+   "total": 76,
+   "kind": "倒348",
+   "at": [
+    11,
+    17,
+    23,
+    29,
+    35,
+    41
+   ],
+   "body": "弧步换侧",
+   "input": "双后合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    58,
+    58,
+    58,
+    58,
+    58,
+    58
+   ],
+   "start": 5528,
+   "key": "05_TaoXi_88",
+   "first": 11,
+   "raw": 348,
+   "links": []
+  },
+  {
+   "id": "C21",
+   "name": "引肘送客",
+   "total": 34,
+   "kind": "确认",
+   "at": [
+    16
+   ],
+   "body": "左掌托肘右掌送背",
+   "landing": "前 1.2",
+   "damage": [
+    105
+   ],
+   "distance": 0.85,
+   "start": 5605,
+   "key": "05_TaoXi_C21",
+   "first": 16,
+   "raw": 105,
+   "links": []
+  },
+  {
+   "id": "E21",
+   "name": "掌根压腕",
+   "total": 18,
+   "kind": "拆投",
+   "at": [],
+   "body": "E21 掌根压腕\n18 帧",
+   "start": 5640,
+   "key": "05_TaoXi_E21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C22",
+   "name": "转肩过渡",
+   "total": 39,
+   "kind": "确认",
+   "at": [
+    20
+   ],
+   "body": "撤前脚牵腕转肩",
+   "landing": "换 1.1",
+   "damage": [
+    123
+   ],
+   "distance": 0.8,
+   "start": 5659,
+   "key": "05_TaoXi_C22",
+   "first": 20,
+   "raw": 123,
+   "links": []
+  },
+  {
+   "id": "E22",
+   "name": "跟步抽手",
+   "total": 20,
+   "kind": "拆投",
+   "at": [],
+   "body": "E22 跟步抽手\n20 帧",
+   "start": 5699,
+   "key": "05_TaoXi_E22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C51",
+   "name": "绕腰借潮",
+   "total": 44,
+   "kind": "确认",
+   "at": [
+    24
+   ],
+   "body": "贴腰绕步向前托",
+   "landing": "前 1.6",
+   "damage": [
+    141
+   ],
+   "distance": 1.05,
+   "start": 5720,
+   "key": "05_TaoXi_C51",
+   "first": 24,
+   "raw": 141,
+   "links": []
+  },
+  {
+   "id": "E51",
+   "name": "沉肩撑髋",
+   "total": 22,
+   "kind": "拆投",
+   "at": [],
+   "body": "E51 沉肩撑髋\n22 帧",
+   "start": 5765,
+   "key": "05_TaoXi_E51",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C52",
+   "name": "回身渡岸",
+   "total": 49,
+   "kind": "确认",
+   "at": [
+    28
+   ],
+   "body": "背向来势牵臂过肩",
+   "landing": "换 1.4",
+   "damage": [
+    159
+   ],
+   "distance": 0.95,
+   "start": 5788,
+   "key": "05_TaoXi_C52",
+   "first": 28,
+   "raw": 159,
+   "links": []
+  },
+  {
+   "id": "E52",
+   "name": "反向绕步推肩",
+   "total": 24,
+   "kind": "拆投",
+   "at": [],
+   "body": "E52 反向绕步推肩\n24 帧",
+   "start": 5838,
+   "key": "05_TaoXi_E52",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C21",
+   "name": "受投 · 夹肘推离",
+   "total": 36,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "两腕合在肘外",
+   "start": 5863,
+   "key": "05_TaoXi_V00C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C22",
+   "name": "受投 · 抓腕转背",
+   "total": 41,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "右掌扣肘跨脚",
+   "start": 5900,
+   "key": "05_TaoXi_V00C22",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C51",
+   "name": "受投 · 绳圈兜腰",
+   "total": 46,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "双臂合腰屈膝起身",
+   "start": 5942,
+   "key": "05_TaoXi_V00C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C52",
+   "name": "受投 · 钟口压肩",
+   "total": 51,
+   "at": [
+    30
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "前肩接腹旋半周",
+   "start": 5989,
+   "key": "05_TaoXi_V00C52",
+   "first": 30,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C21",
+   "name": "受投 · 挽袖推开",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "扣袖后前推",
+   "start": 6041,
+   "key": "05_TaoXi_V01C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C22",
+   "name": "受投 · 扯肩背送",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨过前脚转髋",
+   "start": 6077,
+   "key": "05_TaoXi_V01C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C51",
+   "name": "受投 · 夹腰抬砧",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "屈膝托腰抬至胸口",
+   "start": 6118,
+   "key": "05_TaoXi_V01C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C52",
+   "name": "受投 · 揽臂翻炉",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背贴肋侧转肩",
+   "start": 6164,
+   "key": "05_TaoXi_V01C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C21",
+   "name": "受投 · 搭肩急停",
+   "total": 33,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "手掌搭肩顺势推离",
+   "start": 6215,
+   "key": "05_TaoXi_V02C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C22",
+   "name": "受投 · 牵腕折返",
+   "total": 38,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "贴臂绕到侧后",
+   "start": 6249,
+   "key": "05_TaoXi_V02C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C51",
+   "name": "受投 · 扣腰滑行",
+   "total": 43,
+   "at": [
+    23
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰滑行两步",
+   "start": 6288,
+   "key": "05_TaoXi_V02C51",
+   "first": 23,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C52",
+   "name": "受投 · 穿步回抛",
+   "total": 48,
+   "at": [
+    27
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "跨过外脚翻肩",
+   "start": 6332,
+   "key": "05_TaoXi_V02C52",
+   "first": 27,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C21",
+   "name": "受投 · 绊膝送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "脚尖绊膝推肩",
+   "start": 6381,
+   "key": "05_TaoXi_V03C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C22",
+   "name": "受投 · 绕背引摔",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "手腕牵引转腰",
+   "start": 6416,
+   "key": "05_TaoXi_V03C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C51",
+   "name": "受投 · 双腿锁腕",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "髋侧夹住上臂",
+   "start": 6456,
+   "key": "05_TaoXi_V03C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C52",
+   "name": "受投 · 肩上回轮",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "借肩旋身带倒",
+   "start": 6501,
+   "key": "05_TaoXi_V03C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C21",
+   "name": "受投 · 挽爪推离",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "前掌压腕后推",
+   "start": 6551,
+   "key": "05_TaoXi_V04C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C22",
+   "name": "受投 · 背身掷出",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨步扳肩后送",
+   "start": 6587,
+   "key": "05_TaoXi_V04C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C51",
+   "name": "受投 · 扛肩落石",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "掌托腰背扛肩",
+   "start": 6628,
+   "key": "05_TaoXi_V04C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C52",
+   "name": "受投 · 反腰翻岭",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "转身以髋为轴",
+   "start": 6674,
+   "key": "05_TaoXi_V04C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C21",
+   "name": "受投 · 引肘送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "左掌托肘右掌送背",
+   "start": 6725,
+   "key": "05_TaoXi_V05C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C22",
+   "name": "受投 · 转肩过渡",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "撤前脚牵腕转肩",
+   "start": 6760,
+   "key": "05_TaoXi_V05C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C51",
+   "name": "受投 · 绕腰借潮",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰绕步向前托",
+   "start": 6800,
+   "key": "05_TaoXi_V05C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C52",
+   "name": "受投 · 回身渡岸",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背向来势牵臂过肩",
+   "start": 6845,
+   "key": "05_TaoXi_V05C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C21",
+   "name": "受投 · 抵舷",
+   "total": 43,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前方一身",
+   "body": "推胸落膝",
+   "start": 6895,
+   "key": "05_TaoXi_V06C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C22",
+   "name": "受投 · 出港",
+   "total": 46,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "左肩背弓",
+   "start": 6939,
+   "key": "05_TaoXi_V06C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C51",
+   "name": "受投 · 落锚",
+   "total": 55,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抬腰转半圈",
+   "start": 6986,
+   "key": "05_TaoXi_V06C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C52",
+   "name": "受投 · 归坞",
+   "total": 61,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "拧腰过双肩",
+   "start": 7042,
+   "key": "05_TaoXi_V06C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C21",
+   "name": "受投 · 顺风",
+   "total": 40,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "拉腕踩住伞柄",
+   "start": 7104,
+   "key": "05_TaoXi_V07C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C22",
+   "name": "受投 · 灯背",
+   "total": 43,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肩背抵住伞轴",
+   "start": 7145,
+   "key": "05_TaoXi_V07C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C51",
+   "name": "受投 · 折篷",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "膝顶接翻腕",
+   "start": 7189,
+   "key": "05_TaoXi_V07C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C52",
+   "name": "受投 · 廊雨",
+   "total": 52,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "伞面转出半圆",
+   "start": 7238,
+   "key": "05_TaoXi_V07C52",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C21",
+   "name": "受投 · 抛索",
+   "total": 38,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "原侧两身",
+   "body": "抓肘向前弓身",
+   "start": 7291,
+   "key": "05_TaoXi_V08C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C22",
+   "name": "受投 · 离船",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肋后托起轻抛",
+   "start": 7330,
+   "key": "05_TaoXi_V08C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C51",
+   "name": "受投 · 上岸",
+   "total": 46,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抱腰再拉过膝",
+   "start": 7372,
+   "key": "05_TaoXi_V08C51",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C52",
+   "name": "受投 · 送风",
+   "total": 53,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "起跳后翻摔落",
+   "start": 7419,
+   "key": "05_TaoXi_V08C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C21",
+   "name": "受投 · 平摊",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "翻转半幅卷轴",
+   "start": 7473,
+   "key": "05_TaoXi_V09C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C22",
+   "name": "受投 · 反拓",
+   "total": 44,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "图筒抵背旋身",
+   "start": 7515,
+   "key": "05_TaoXi_V09C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C51",
+   "name": "受投 · 归标",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "标侧两身",
+   "body": "推肘向标侧抛",
+   "start": 7560,
+   "key": "05_TaoXi_V09C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C52",
+   "name": "受投 · 压印",
+   "total": 54,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "合卷压在胸口",
+   "start": 7609,
+   "key": "05_TaoXi_V09C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C21",
+   "name": "受投 · 紧固",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "扭回前轮向前推",
+   "start": 7664,
+   "key": "05_TaoXi_V10C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C22",
+   "name": "受投 · 换向",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "提过腰线甩落",
+   "start": 7704,
+   "key": "05_TaoXi_V10C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C51",
+   "name": "受投 · 卸载",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "压肘过膝排热",
+   "start": 7747,
+   "key": "05_TaoXi_V10C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C52",
+   "name": "受投 · 冲出",
+   "total": 52,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "后转半圈击背",
+   "start": 7796,
+   "key": "05_TaoXi_V10C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C21",
+   "name": "受投 · 错步",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "交腕绊腿向前送",
+   "start": 7849,
+   "key": "05_TaoXi_V11C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C22",
+   "name": "受投 · 反敲",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "弯腰以背上抛",
+   "start": 7889,
+   "key": "05_TaoXi_V11C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C51",
+   "name": "受投 · 入水",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "踩肩顶膝转落",
+   "start": 7932,
+   "key": "05_TaoXi_V11C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C52",
+   "name": "受投 · 换舟",
+   "total": 51,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "甩向后侧补一响",
+   "start": 7981,
+   "key": "05_TaoXi_V11C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  }
+ ],
+ "name": "桃汐",
+ "characterName": "Suzan",
+ "stanceA": "平潮",
+ "stanceB": "回潮",
+ "gauge": "潮势",
+ "hp": 1110,
+ "forward": 7.8,
+ "back": 6.9,
+ "jump": 39,
+ "gravity": 270,
+ "jumpForward": 14,
+ "jumpBack": 11,
+ "takeoff": 4,
+ "land": 6,
+ "air": 3,
+ "friction": 0.3,
+ "notes": [
+  "双掌一前一后划出平弧。脚背轻踢后收膝，允许留在半身外。|掌心朝上，前脚留空便于撤步。41 早一帧收窗，成功后 67 多牵 0.2 身。|卸力吃下段和投。看见手掌翻上来先停半拍，再用扫腿破势。|0／3|41 成功加一，后撤 20 结束后 12 帧内以 29 命中加一，重复后撤只刷新。|62 花一层，F8 推掌拉回 0.35 身。对手若仍在防御，只推远不牵回。|发卷外沿三颗珠光从下向上亮起。牵引前掌心转上，推离时掌心朝外。",
+  "41 在 A 的 F5～9、B 的 F5～8 卸中上近打，成功停四步，空等则双方分开半身。67 引近，68 破步，69 推远。投、弹和低扫不触发。|36 在 F6、22 依次发球。38 保留站 4 连按三次的旧入口，末腿收回原位。87 的连腿后改用掌根推离，避免与绯折同一轮廓。|41@避 38@中 45@中 62@中"
+ ],
+ "branches": [
+  [
+   "前招",
+   "开放条件",
+   "接 1",
+   "接 4",
+   "接 6"
+  ],
+  [
+   "41 听潮",
+   "成功后 4 步",
+   "67 近引",
+   "68 破步",
+   "69 送远"
+  ],
+  [
+   "38 碎浪踢",
+   "末击中 F15～19",
+   "70 双拍掌",
+   "71 点踝",
+   "72 覆顶"
+  ],
+  [
+   "45 浮月",
+   "末击中 F10～14",
+   "73 追月",
+   "74 顺膝",
+   "75 压浪掌"
+  ],
+  [
+   "62 归流",
+   "末击中 F10～14",
+   "76 换肩",
+   "77 卷沙",
+   "78 返潮"
+  ]
+ ],
+ "checks": [
+  [
+   "条件",
+   "操作",
+   "预期"
+  ],
+  [
+   "潮势不足",
+   "清空资源，再按 22/4",
+   "拒绝 62，不改架，不吞下次普通腿。"
+  ],
+  [
+   "首击被防",
+   "令木桩蹲防 A10，再按蹲 5",
+   "硬直未结束不得取消。恢复后独立出招另记。"
+  ],
+  [
+   "专项",
+   "分别在 F9 用拳打 A 和 B 的 41",
+   "A 可卸力，B 已结束窗口。"
+  ]
+ ]
+}

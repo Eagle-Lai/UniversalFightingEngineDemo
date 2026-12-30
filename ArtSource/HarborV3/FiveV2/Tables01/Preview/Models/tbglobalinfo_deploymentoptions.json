@@ -1,0 +1,62 @@
+[
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "deploymentOptions",
+    "title": "Config_2D_Fighter",
+    "v_deploymentType": "FullInterface",
+    "v_selectedStageIndex": 0,
+    "v_controllers": "Player|Player",
+    "v_simpleAIBehaviours": "~null|~null",
+    "v_activeCharacters": "573f29652f969dd429ee24d097b56bc0|5d6dc227d62e62a40af291dbbd4c5276|d6338f103bbb0da46ba6acf3b027f17a|ac6ffbd93fffdbb47a2a75f1f84ecd37|5d6dc227d62e62a40af291dbbd4c5276|54057043117984643925ed339c232c0d|f0ed0d0ea0c86e24e8af99019d695928|~null|~null|~null|~null|~null|~null|~null|~null|~null|~null|~null|~null",
+    "v_selectedTeamMode": 0,
+    "v_skipLoadingScreen": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "deploymentOptions",
+    "title": "Config_2D_Fighter_Basic",
+    "v_deploymentType": "VersusMode",
+    "v_selectedStageIndex": 0,
+    "v_controllers": "Player|Player",
+    "v_simpleAIBehaviours": "~null|~null",
+    "v_activeCharacters": "573f29652f969dd429ee24d097b56bc0|573f29652f969dd429ee24d097b56bc0|d6338f103bbb0da46ba6acf3b027f17a|ac6ffbd93fffdbb47a2a75f1f84ecd37|5d6dc227d62e62a40af291dbbd4c5276|54057043117984643925ed339c232c0d|f0ed0d0ea0c86e24e8af99019d695928|~null|~null|~null|~null|~null|~null|~null|~null|~null|~null|~null|~null",
+    "v_selectedTeamMode": 0,
+    "v_skipLoadingScreen": false
+  },
+  {
+    "owner": "6658258e2d94bac4c843b490f9e1492b",
+    "slot": "deploymentOptions",
+    "title": "Config_3D_Arena",
+    "v_deploymentType": "FullInterface",
+    "v_selectedStageIndex": 0,
+    "v_controllers": "Player|Player",
+    "v_simpleAIBehaviours": "~null|~null",
+    "v_activeCharacters": "a3d533cb3aac77749a1894bf08b8ef41|a3d533cb3aac77749a1894bf08b8ef41|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad",
+    "v_selectedTeamMode": 0,
+    "v_skipLoadingScreen": false
+  },
+  {
+    "owner": "ac4cefb9aebe4804d95758e685976738",
+    "slot": "deploymentOptions",
+    "title": "Config_3D_Fighter_T1",
+    "v_deploymentType": "FullInterface",
+    "v_selectedStageIndex": 0,
+    "v_controllers": "Player|Player",
+    "v_simpleAIBehaviours": "~null|~null",
+    "v_activeCharacters": "56b90e0e72e9aa5408f34fa9179b76ad|a725eeaa962d05d418936dcf27cfaa4f|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad",
+    "v_selectedTeamMode": 0,
+    "v_skipLoadingScreen": false
+  },
+  {
+    "owner": "a2ccf44f26f118f4393b4ea73b4ababa",
+    "slot": "deploymentOptions",
+    "title": "Config_3D_Fighter_T2",
+    "v_deploymentType": "FullInterface",
+    "v_selectedStageIndex": 0,
+    "v_controllers": "Player|Player",
+    "v_simpleAIBehaviours": "~null|~null",
+    "v_activeCharacters": "56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad|56b90e0e72e9aa5408f34fa9179b76ad",
+    "v_selectedTeamMode": 0,
+    "v_skipLoadingScreen": false
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "owner": "5d6dc227d62e62a40af291dbbd4c5276",
+    "slot": "alternativeCostumes[0]",
+    "title": "Ethan",
+    "v_name": "Red Ethan",
+    "v_characterPrefabStorage": "ResourcesFolder",
+    "v_prefab": "~null",
+    "v_prefabResourcePath": "~s_2DFighter%5CCharacters%5CEthan",
+    "v_enableColorMask": true,
+    "v_colorMask": "1,0.0141509175,0.0141509175,0"
+  },
+  {
+    "owner": "f0ed0d0ea0c86e24e8af99019d695928",
+    "slot": "alternativeCostumes[0]",
+    "title": "Mecanim_Bot",
+    "v_name": "Bot 2",
+    "v_characterPrefabStorage": "ResourcesFolder",
+    "v_prefab": "~null",
+    "v_prefabResourcePath": "~s_2DFighter%5CCharacters%5CMecanim_Bot",
+    "v_enableColorMask": true,
+    "v_colorMask": "1,0,0.198628426,0"
+  },
+  {
+    "owner": "573f29652f969dd429ee24d097b56bc0",
+    "slot": "alternativeCostumes[0]",
+    "title": "Robot_Kyle",
+    "v_name": "Alt costume",
+    "v_characterPrefabStorage": "ResourcesFolder",
+    "v_prefab": "~null",
+    "v_prefabResourcePath": "~s_2DFighter%5CCharacters%5CRobot_Kyle",
+    "v_enableColorMask": true,
+    "v_colorMask": "0.6603774,0.431064159,0.4267533,0"
+  },
+  {
+    "owner": "ac6ffbd93fffdbb47a2a75f1f84ecd37",
+    "slot": "alternativeCostumes[0]",
+    "title": "Suzan",
+    "v_name": "Suzan 2",
+    "v_characterPrefabStorage": "ResourcesFolder",
+    "v_prefab": "~null",
+    "v_prefabResourcePath": "~s_2DFighter%5CCharacters%5CSuzan",
+    "v_enableColorMask": true,
+    "v_colorMask": "0.3915094,0.975163639,1,0"
+  },
+  {
+    "owner": "a725eeaa962d05d418936dcf27cfaa4f",
+    "slot": "alternativeCostumes[0]",
+    "title": "Ethan3D",
+    "v_name": "Red Ethan",
+    "v_characterPrefabStorage": "ResourcesFolder",
+    "v_prefab": "~null",
+    "v_prefabResourcePath": "~s_3DFighter%5CCharacters%5CEthan",
+    "v_enableColorMask": true,
+    "v_colorMask": "1,0.0141509175,0.0141509175,0"
+  }
+]

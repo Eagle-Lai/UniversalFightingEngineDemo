@@ -1,0 +1,4118 @@
+{
+ "unit": "01_LuShu",
+ "rows": [
+  {
+   "id": "AS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "守住中线",
+   "start": 1,
+   "key": "01_LuShu_AS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚蓄劲",
+   "start": 134,
+   "key": "01_LuShu_BS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS01",
+   "name": "呼吸",
+   "total": 133,
+   "kind": "基础",
+   "at": [],
+   "body": "肩沉肋扩",
+   "start": 267,
+   "key": "01_LuShu_AS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS01",
+   "name": "呼吸",
+   "total": 133,
+   "kind": "基础",
+   "at": [],
+   "body": "呼气压髋",
+   "start": 401,
+   "key": "01_LuShu_BS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚领步",
+   "start": 535,
+   "key": "01_LuShu_AS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚推跨",
+   "start": 584,
+   "key": "01_LuShu_BS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚先撤",
+   "start": 633,
+   "key": "01_LuShu_AS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚蹬离",
+   "start": 682,
+   "key": "01_LuShu_BS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "双肘守腹",
+   "start": 731,
+   "key": "01_LuShu_AS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝压低",
+   "start": 764,
+   "key": "01_LuShu_BS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS05",
+   "name": "起跳",
+   "total": 5,
+   "kind": "基础",
+   "at": [],
+   "body": "压踝蹬直",
+   "start": 797,
+   "key": "01_LuShu_AS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS05",
+   "name": "起跳",
+   "total": 5,
+   "kind": "基础",
+   "at": [],
+   "body": "后胯先起",
+   "start": 803,
+   "key": "01_LuShu_BS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS06",
+   "name": "落地",
+   "total": 6,
+   "kind": "基础",
+   "at": [],
+   "body": "前掌先着",
+   "start": 809,
+   "key": "01_LuShu_AS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS06",
+   "name": "落地",
+   "total": 6,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝吸震",
+   "start": 816,
+   "key": "01_LuShu_BS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "双膝微收",
+   "start": 823,
+   "key": "01_LuShu_AS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "上臂护头",
+   "start": 884,
+   "key": "01_LuShu_BS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "后足推地",
+   "start": 945,
+   "key": "01_LuShu_AS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "前肩领身",
+   "start": 1004,
+   "key": "01_LuShu_BS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "双臂护面",
+   "start": 1063,
+   "key": "01_LuShu_AS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "侧腰回摆",
+   "start": 1120,
+   "key": "01_LuShu_BS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "膝盖朝前",
+   "start": 1177,
+   "key": "01_LuShu_AS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "髋向后坐",
+   "start": 1228,
+   "key": "01_LuShu_BS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "前足找地",
+   "start": 1279,
+   "key": "01_LuShu_AS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "跨步制动",
+   "start": 1330,
+   "key": "01_LuShu_BS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S00",
+   "name": "站防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1381,
+   "key": "01_LuShu_S00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S01",
+   "name": "蹲防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1454,
+   "key": "01_LuShu_S01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S02",
+   "name": "站挡",
+   "total": 18,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1527,
+   "key": "01_LuShu_S02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S03",
+   "name": "蹲挡",
+   "total": 20,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1546,
+   "key": "01_LuShu_S03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S04",
+   "name": "头轻",
+   "total": 19,
+   "kind": "基础",
+   "at": [],
+   "body": "下颌回缩，胡须沿胸前甩动",
+   "start": 1567,
+   "key": "01_LuShu_S04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S05",
+   "name": "头重",
+   "total": 31,
+   "kind": "基础",
+   "at": [],
+   "body": "下颌回缩，胡须沿胸前甩动",
+   "start": 1587,
+   "key": "01_LuShu_S05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S06",
+   "name": "胸轻",
+   "total": 21,
+   "kind": "基础",
+   "at": [],
+   "body": "下颌回缩，胡须沿胸前甩动",
+   "start": 1619,
+   "key": "01_LuShu_S06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S07",
+   "name": "胸重",
+   "total": 35,
+   "kind": "基础",
+   "at": [],
+   "body": "下颌回缩，胡须沿胸前甩动",
+   "start": 1641,
+   "key": "01_LuShu_S07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S08",
+   "name": "腹轻",
+   "total": 22,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1677,
+   "key": "01_LuShu_S08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S09",
+   "name": "腹重",
+   "total": 37,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1700,
+   "key": "01_LuShu_S09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S10",
+   "name": "腿伤",
+   "total": 26,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1738,
+   "key": "01_LuShu_S10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S11",
+   "name": "蹲伤",
+   "total": 27,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1765,
+   "key": "01_LuShu_S11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S12",
+   "name": "浮空",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1793,
+   "key": "01_LuShu_S12",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S13",
+   "name": "后飞",
+   "total": 44,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1842,
+   "key": "01_LuShu_S13",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S14",
+   "name": "翻转",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1887,
+   "key": "01_LuShu_S14",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S15",
+   "name": "弹地",
+   "total": 38,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1938,
+   "key": "01_LuShu_S15",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S16",
+   "name": "弹墙",
+   "total": 40,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 1977,
+   "key": "01_LuShu_S16",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S17",
+   "name": "空中受击",
+   "total": 30,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2018,
+   "key": "01_LuShu_S17",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S18",
+   "name": "仰倒",
+   "total": 55,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2049,
+   "key": "01_LuShu_S18",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S19",
+   "name": "俯倒",
+   "total": 57,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2105,
+   "key": "01_LuShu_S19",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S20",
+   "name": "仰卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "先以一手支地，起身时后脚蹬直",
+   "start": 2163,
+   "key": "01_LuShu_S20",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S21",
+   "name": "俯卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "先以一手支地，起身时后脚蹬直",
+   "start": 2244,
+   "key": "01_LuShu_S21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S22",
+   "name": "仰起",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "先以一手支地，起身时后脚蹬直",
+   "start": 2325,
+   "key": "01_LuShu_S22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S23",
+   "name": "俯起",
+   "total": 75,
+   "kind": "基础",
+   "at": [],
+   "body": "先以一手支地，起身时后脚蹬直",
+   "start": 2398,
+   "key": "01_LuShu_S23",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "A01",
+   "name": "量距",
+   "total": 15,
+   "kind": "中41",
+   "at": [
+    6
+   ],
+   "body": "前拳量肩",
+   "input": "站1",
+   "block": "+1",
+   "follow": "A02·A08\n中 8～11",
+   "damage": [
+    41
+   ],
+   "start": 2474,
+   "key": "01_LuShu_A01",
+   "first": 6,
+   "raw": 41,
+   "links": [
+    "A02",
+    "A08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A02",
+   "name": "实拳",
+   "total": 23,
+   "kind": "中69",
+   "at": [
+    9
+   ],
+   "body": "后拳砸胸",
+   "input": "站2",
+   "block": "-2",
+   "follow": "70·71·72·23·38\n中 11～15",
+   "damage": [
+    69
+   ],
+   "start": 2490,
+   "key": "01_LuShu_A02",
+   "first": 9,
+   "raw": 69,
+   "links": [
+    "70",
+    "71",
+    "72",
+    "23",
+    "38"
+   ],
+   "lo": 11,
+   "hi": 15
+  },
+  {
+   "id": "A03",
+   "name": "砸砧",
+   "total": 37,
+   "kind": "中105",
+   "at": [
+    15
+   ],
+   "body": "合臂锻肩",
+   "input": "站3",
+   "block": "-8",
+   "follow": "45\n中 17～20",
+   "damage": [
+    105
+   ],
+   "start": 2514,
+   "key": "01_LuShu_A03",
+   "first": 15,
+   "raw": 105,
+   "links": [
+    "45"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "A04",
+   "name": "踢步",
+   "total": 16,
+   "kind": "低41",
+   "at": [
+    7
+   ],
+   "body": "前足试距",
+   "input": "站4",
+   "block": "+1",
+   "follow": "A05\n中 9～12",
+   "damage": [
+    41
+   ],
+   "start": 2552,
+   "key": "01_LuShu_A04",
+   "first": 7,
+   "raw": 41,
+   "links": [
+    "A05"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "A05",
+   "name": "截胫",
+   "total": 24,
+   "kind": "中69",
+   "at": [
+    10
+   ],
+   "body": "脚背切膝",
+   "input": "站5",
+   "block": "-2",
+   "follow": "35·39\n中 12～15",
+   "damage": [
+    69
+   ],
+   "start": 2569,
+   "key": "01_LuShu_A05",
+   "first": 10,
+   "raw": 69,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A06",
+   "name": "开炉",
+   "total": 37,
+   "kind": "中105",
+   "at": [
+    15
+   ],
+   "body": "蹬足开门",
+   "input": "站6",
+   "block": "-8",
+   "follow": "39\n中 17～20",
+   "damage": [
+    105
+   ],
+   "start": 2594,
+   "key": "01_LuShu_A06",
+   "first": 15,
+   "raw": 105,
+   "links": [
+    "39"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "A07",
+   "name": "托拳",
+   "total": 16,
+   "kind": "中41",
+   "at": [
+    7
+   ],
+   "body": "屈肘托腹",
+   "input": "蹲1",
+   "block": "+1",
+   "follow": "A08\n中 9～12",
+   "damage": [
+    41
+   ],
+   "start": 2632,
+   "key": "01_LuShu_A07",
+   "first": 7,
+   "raw": 41,
+   "links": [
+    "A08"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "A08",
+   "name": "顶肘",
+   "total": 23,
+   "kind": "中69",
+   "at": [
+    9
+   ],
+   "body": "拳肘并进",
+   "input": "蹲2",
+   "block": "-2",
+   "follow": "38·45\n中 11～14",
+   "damage": [
+    69
+   ],
+   "start": 2649,
+   "key": "01_LuShu_A08",
+   "first": 9,
+   "raw": 69,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A09",
+   "name": "起锤",
+   "total": 35,
+   "kind": "浮105",
+   "at": [
+    13
+   ],
+   "body": "后手挑空",
+   "input": "蹲3",
+   "block": "-8",
+   "follow": "45\n中 15～18",
+   "damage": [
+    105
+   ],
+   "start": 2673,
+   "key": "01_LuShu_A09",
+   "first": 13,
+   "raw": 105,
+   "links": [
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "A10",
+   "name": "试火",
+   "total": 16,
+   "kind": "低41",
+   "at": [
+    7
+   ],
+   "body": "脚尖试踝",
+   "input": "蹲4",
+   "block": "+1",
+   "follow": "A11\n中 9～12",
+   "damage": [
+    41
+   ],
+   "start": 2709,
+   "key": "01_LuShu_A10",
+   "first": 7,
+   "raw": 41,
+   "links": [
+    "A11"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "A11",
+   "name": "切膝",
+   "total": 24,
+   "kind": "低69",
+   "at": [
+    10
+   ],
+   "body": "侧足斩胫",
+   "input": "蹲5",
+   "block": "-2",
+   "follow": "24·40\n中 12～15",
+   "damage": [
+    69
+   ],
+   "start": 2726,
+   "key": "01_LuShu_A11",
+   "first": 10,
+   "raw": 69,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A12",
+   "name": "扫灰",
+   "total": 36,
+   "kind": "扫105",
+   "at": [
+    14
+   ],
+   "body": "后腿扫地",
+   "input": "蹲6",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    105
+   ],
+   "start": 2751,
+   "key": "01_LuShu_A12",
+   "first": 14,
+   "raw": 105,
+   "links": []
+  },
+  {
+   "id": "A13",
+   "name": "拍掌",
+   "total": 15,
+   "kind": "上41",
+   "at": [
+    6
+   ],
+   "body": "前掌下拍",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 8～11",
+   "damage": [
+    41
+   ],
+   "start": 2788,
+   "key": "01_LuShu_A13",
+   "first": 6,
+   "raw": 41,
+   "links": [
+    "53"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A14",
+   "name": "撞肘",
+   "total": 23,
+   "kind": "上69",
+   "at": [
+    9
+   ],
+   "body": "曲肘靠肩",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 11～14",
+   "damage": [
+    69
+   ],
+   "start": 2804,
+   "key": "01_LuShu_A14",
+   "first": 9,
+   "raw": 69,
+   "links": [
+    "54"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A15",
+   "name": "贯顶",
+   "total": 35,
+   "kind": "上105",
+   "at": [
+    13
+   ],
+   "body": "拳锋贯顶",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 15～18",
+   "damage": [
+    105
+   ],
+   "start": 2828,
+   "key": "01_LuShu_A15",
+   "first": 13,
+   "raw": 105,
+   "links": [
+    "55"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "A16",
+   "name": "贴膝",
+   "total": 16,
+   "kind": "上41",
+   "at": [
+    7
+   ],
+   "body": "屈膝碰胸",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 9～12",
+   "damage": [
+    41
+   ],
+   "start": 2864,
+   "key": "01_LuShu_A16",
+   "first": 7,
+   "raw": 41,
+   "links": [
+    "56"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "A17",
+   "name": "踩风",
+   "total": 24,
+   "kind": "上69",
+   "at": [
+    10
+   ],
+   "body": "脚底斜踩",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 12～15",
+   "damage": [
+    69
+   ],
+   "start": 2881,
+   "key": "01_LuShu_A17",
+   "first": 10,
+   "raw": 69,
+   "links": [
+    "57"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A18",
+   "name": "落砧",
+   "total": 35,
+   "kind": "上105",
+   "at": [
+    13
+   ],
+   "body": "后踵垂落",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 15～18",
+   "damage": [
+    105
+   ],
+   "start": 2906,
+   "key": "01_LuShu_A18",
+   "first": 13,
+   "raw": 105,
+   "links": [
+    "58"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "19",
+   "name": "火星",
+   "total": 18,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "后足蹬地逼近",
+   "input": "前前",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2942,
+   "key": "01_LuShu_19",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "20",
+   "name": "锻肋",
+   "total": 21,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "屈膝撤离投距",
+   "input": "后后",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2961,
+   "key": "01_LuShu_20",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "21",
+   "name": "铁拳",
+   "total": 31,
+   "kind": "投",
+   "at": [
+    7
+   ],
+   "body": "扣袖后前推",
+   "input": "合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2983,
+   "key": "01_LuShu_21",
+   "first": 7,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "22",
+   "name": "弹足",
+   "total": 32,
+   "kind": "投",
+   "at": [
+    8
+   ],
+   "body": "跨过前脚转髋",
+   "input": "后合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 3015,
+   "key": "01_LuShu_22",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "B01",
+   "name": "催膝",
+   "total": 17,
+   "kind": "中45",
+   "at": [
+    7
+   ],
+   "body": "短拳点燃",
+   "input": "站1",
+   "block": "+0",
+   "follow": "B02·B08\n中 9～12",
+   "damage": [
+    45
+   ],
+   "start": 3048,
+   "key": "01_LuShu_B01",
+   "first": 7,
+   "raw": 45,
+   "links": [
+    "B02",
+    "B08"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B02",
+   "name": "炉门",
+   "total": 25,
+   "kind": "中73",
+   "at": [
+    10
+   ],
+   "body": "后拳拧肋",
+   "input": "站2",
+   "block": "-3",
+   "follow": "70·71·72·23·38\n中 12～16",
+   "damage": [
+    73
+   ],
+   "start": 3066,
+   "key": "01_LuShu_B02",
+   "first": 10,
+   "raw": 73,
+   "links": [
+    "70",
+    "71",
+    "72",
+    "23",
+    "38"
+   ],
+   "lo": 12,
+   "hi": 16
+  },
+  {
+   "id": "B03",
+   "name": "护胸",
+   "total": 38,
+   "kind": "中109",
+   "at": [
+    15
+   ],
+   "body": "后脚推进直拳",
+   "input": "站3",
+   "block": "-9",
+   "follow": "45\n中 17～20",
+   "damage": [
+    109
+   ],
+   "start": 3092,
+   "key": "01_LuShu_B03",
+   "first": 15,
+   "raw": 109,
+   "links": [
+    "45"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "B04",
+   "name": "掏腹",
+   "total": 18,
+   "kind": "低45",
+   "at": [
+    8
+   ],
+   "body": "绷脚点地",
+   "input": "站4",
+   "block": "+0",
+   "follow": "B05\n中 10～13",
+   "damage": [
+    45
+   ],
+   "start": 3131,
+   "key": "01_LuShu_B04",
+   "first": 8,
+   "raw": 45,
+   "links": [
+    "B05"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B05",
+   "name": "扬火",
+   "total": 26,
+   "kind": "中73",
+   "at": [
+    11
+   ],
+   "body": "垫步抬膝",
+   "input": "站5",
+   "block": "-3",
+   "follow": "35·39\n中 13～16",
+   "damage": [
+    73
+   ],
+   "start": 3150,
+   "key": "01_LuShu_B05",
+   "first": 11,
+   "raw": 73,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B06",
+   "name": "铲煤",
+   "total": 40,
+   "kind": "中109",
+   "at": [
+    17
+   ],
+   "body": "展胯正踹",
+   "input": "站6",
+   "block": "-9",
+   "follow": "39\n中 19～22",
+   "damage": [
+    109
+   ],
+   "start": 3177,
+   "key": "01_LuShu_B06",
+   "first": 17,
+   "raw": 109,
+   "links": [
+    "39"
+   ],
+   "lo": 19,
+   "hi": 22
+  },
+  {
+   "id": "B07",
+   "name": "扫炭",
+   "total": 17,
+   "kind": "中45",
+   "at": [
+    7
+   ],
+   "body": "护胸拳弹出",
+   "input": "蹲1",
+   "block": "+0",
+   "follow": "B08\n中 9～12",
+   "damage": [
+    45
+   ],
+   "start": 3218,
+   "key": "01_LuShu_B07",
+   "first": 7,
+   "raw": 45,
+   "links": [
+    "B08"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B08",
+   "name": "扫炉",
+   "total": 25,
+   "kind": "中73",
+   "at": [
+    10
+   ],
+   "body": "下潜勾腹",
+   "input": "蹲2",
+   "block": "-3",
+   "follow": "38·45\n中 12～15",
+   "damage": [
+    73
+   ],
+   "start": 3236,
+   "key": "01_LuShu_B08",
+   "first": 10,
+   "raw": 73,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B09",
+   "name": "捶肩",
+   "total": 37,
+   "kind": "浮109",
+   "at": [
+    14
+   ],
+   "body": "起身扬肘",
+   "input": "蹲3",
+   "block": "-9",
+   "follow": "45\n中 16～19",
+   "damage": [
+    109
+   ],
+   "start": 3262,
+   "key": "01_LuShu_B09",
+   "first": 14,
+   "raw": 109,
+   "links": [
+    "45"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "B10",
+   "name": "抡臂",
+   "total": 18,
+   "kind": "低45",
+   "at": [
+    8
+   ],
+   "body": "铲足贴地",
+   "input": "蹲4",
+   "block": "+0",
+   "follow": "B11\n中 10～13",
+   "damage": [
+    45
+   ],
+   "start": 3300,
+   "key": "01_LuShu_B10",
+   "first": 8,
+   "raw": 45,
+   "links": [
+    "B11"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B11",
+   "name": "压锤",
+   "total": 26,
+   "kind": "低73",
+   "at": [
+    11
+   ],
+   "body": "足背扫膝",
+   "input": "蹲5",
+   "block": "-3",
+   "follow": "24·40\n中 13～16",
+   "damage": [
+    73
+   ],
+   "start": 3319,
+   "key": "01_LuShu_B11",
+   "first": 11,
+   "raw": 73,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B12",
+   "name": "凌膝",
+   "total": 38,
+   "kind": "扫109",
+   "at": [
+    15
+   ],
+   "body": "低身全扫",
+   "input": "蹲6",
+   "block": "-9",
+   "follow": "—",
+   "damage": [
+    109
+   ],
+   "start": 3346,
+   "key": "01_LuShu_B12",
+   "first": 15,
+   "raw": 109,
+   "links": []
+  },
+  {
+   "id": "B13",
+   "name": "蹬火",
+   "total": 17,
+   "kind": "上45",
+   "at": [
+    7
+   ],
+   "body": "飞拳拍肩",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 9～12",
+   "damage": [
+    45
+   ],
+   "start": 3385,
+   "key": "01_LuShu_B13",
+   "first": 7,
+   "raw": 45,
+   "links": [
+    "53"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B14",
+   "name": "降温",
+   "total": 26,
+   "kind": "上73",
+   "at": [
+    11
+   ],
+   "body": "肩背带肘",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 13～16",
+   "damage": [
+    73
+   ],
+   "start": 3403,
+   "key": "01_LuShu_B14",
+   "first": 11,
+   "raw": 73,
+   "links": [
+    "54"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B15",
+   "name": "进火",
+   "total": 36,
+   "kind": "上109",
+   "at": [
+    13
+   ],
+   "body": "双拳叠落",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 15～18",
+   "damage": [
+    109
+   ],
+   "start": 3430,
+   "key": "01_LuShu_B15",
+   "first": 13,
+   "raw": 109,
+   "links": [
+    "55"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "B16",
+   "name": "撤炉",
+   "total": 18,
+   "kind": "上45",
+   "at": [
+    8
+   ],
+   "body": "抬膝斜刺",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 10～13",
+   "damage": [
+    45
+   ],
+   "start": 3467,
+   "key": "01_LuShu_B16",
+   "first": 8,
+   "raw": 45,
+   "links": [
+    "56"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B17",
+   "name": "扣臂",
+   "total": 26,
+   "kind": "上73",
+   "at": [
+    11
+   ],
+   "body": "跟脚直蹬",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 13～16",
+   "damage": [
+    73
+   ],
+   "start": 3486,
+   "key": "01_LuShu_B17",
+   "first": 11,
+   "raw": 73,
+   "links": [
+    "57"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B18",
+   "name": "转砧",
+   "total": 38,
+   "kind": "上109",
+   "at": [
+    15
+   ],
+   "body": "敛脚压头",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 17～20",
+   "damage": [
+    109
+   ],
+   "start": 3513,
+   "key": "01_LuShu_B18",
+   "first": 15,
+   "raw": 109,
+   "links": [
+    "58"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "23",
+   "name": "递拳",
+   "total": 33,
+   "kind": "中91",
+   "at": [
+    13
+   ],
+   "body": "夹肘，前掌抢步",
+   "input": "前1",
+   "block": "-8",
+   "follow": "38·45\n中 15～18",
+   "damage": [
+    91
+   ],
+   "start": 3552,
+   "key": "01_LuShu_23",
+   "first": 13,
+   "raw": 91,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "24",
+   "name": "靠肘",
+   "total": 25,
+   "kind": "中98",
+   "at": [
+    8
+   ],
+   "body": "夹肘，前肘推胸",
+   "input": "前2",
+   "block": "-3",
+   "follow": "38·45\n中 10～13",
+   "damage": [
+    98
+   ],
+   "start": 3586,
+   "key": "01_LuShu_24",
+   "first": 8,
+   "raw": 98,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "25",
+   "name": "落铁",
+   "total": 27,
+   "kind": "上70",
+   "at": [
+    9
+   ],
+   "body": "夹肘，跨步劈肩",
+   "input": "前3",
+   "block": "-6",
+   "follow": "79\n中 11～14",
+   "damage": [
+    70
+   ],
+   "start": 3612,
+   "key": "01_LuShu_25",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "79"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "26",
+   "name": "踩步",
+   "total": 29,
+   "kind": "低77",
+   "at": [
+    10
+   ],
+   "body": "夹肘，垫步切胫",
+   "input": "前4",
+   "block": "-7",
+   "follow": "40\n中 12～15",
+   "damage": [
+    77
+   ],
+   "start": 3640,
+   "key": "01_LuShu_26",
+   "first": 10,
+   "raw": 77,
+   "links": [
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "27",
+   "name": "推膝",
+   "total": 31,
+   "kind": "浮84",
+   "at": [
+    11
+   ],
+   "body": "夹肘，抬膝挑腹",
+   "input": "前5",
+   "block": "-8",
+   "follow": "45\n中 13～16",
+   "damage": [
+    84
+   ],
+   "start": 3670,
+   "key": "01_LuShu_27",
+   "first": 11,
+   "raw": 84,
+   "links": [
+    "45"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "28",
+   "name": "撞门",
+   "total": 29,
+   "kind": "上91",
+   "at": [
+    12
+   ],
+   "body": "夹肘，越步压顶",
+   "input": "前6",
+   "block": "-5",
+   "follow": "83\n中 14～17",
+   "damage": [
+    91
+   ],
+   "start": 3702,
+   "key": "01_LuShu_28",
+   "first": 12,
+   "raw": 91,
+   "links": [
+    "83"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "29",
+   "name": "架手",
+   "total": 31,
+   "kind": "中98",
+   "at": [
+    13
+   ],
+   "body": "夹肘，撤掌回点",
+   "input": "后1",
+   "block": "-4",
+   "follow": "38\n中 15～18",
+   "damage": [
+    98
+   ],
+   "start": 3732,
+   "key": "01_LuShu_29",
+   "first": 13,
+   "raw": 98,
+   "links": [
+    "38"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "30",
+   "name": "沉肘",
+   "total": 27,
+   "kind": "中70",
+   "at": [
+    8
+   ],
+   "body": "夹肘，后仰截胸",
+   "input": "后2",
+   "block": "-7",
+   "follow": "45\n中 10～13",
+   "damage": [
+    70
+   ],
+   "start": 3764,
+   "key": "01_LuShu_30",
+   "first": 8,
+   "raw": 70,
+   "links": [
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "31",
+   "name": "迎锤",
+   "total": 29,
+   "kind": "浮77",
+   "at": [
+    9
+   ],
+   "body": "夹肘，抬肘截跳",
+   "input": "后3",
+   "block": "-8",
+   "follow": "45\n中 11～14",
+   "damage": [
+    77
+   ],
+   "start": 3792,
+   "key": "01_LuShu_31",
+   "first": 9,
+   "raw": 77,
+   "links": [
+    "45"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "32",
+   "name": "掠足",
+   "total": 27,
+   "kind": "低84",
+   "at": [
+    10
+   ],
+   "body": "夹肘，撤步点踝",
+   "input": "后4",
+   "block": "-5",
+   "follow": "40\n中 12～15",
+   "damage": [
+    84
+   ],
+   "start": 3822,
+   "key": "01_LuShu_32",
+   "first": 10,
+   "raw": 84,
+   "links": [
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "33",
+   "name": "提膝",
+   "total": 29,
+   "kind": "中91",
+   "at": [
+    11
+   ],
+   "body": "夹肘，提膝拦路",
+   "input": "后5",
+   "block": "-6",
+   "follow": "38\n中 13～16",
+   "damage": [
+    91
+   ],
+   "start": 3850,
+   "key": "01_LuShu_33",
+   "first": 11,
+   "raw": 91,
+   "links": [
+    "38"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "34",
+   "name": "返踢",
+   "total": 31,
+   "kind": "倒98",
+   "at": [
+    12
+   ],
+   "body": "夹肘，旋踵推远",
+   "input": "后6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 3880,
+   "key": "01_LuShu_34",
+   "first": 12,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "35",
+   "name": "头锻",
+   "total": 33,
+   "kind": "中70",
+   "at": [
+    13
+   ],
+   "body": "前拳短打胸骨",
+   "input": "236/1",
+   "block": "-8",
+   "follow": "67·79\n中 15～19",
+   "damage": [
+    70
+   ],
+   "start": 3912,
+   "key": "01_LuShu_35",
+   "first": 13,
+   "raw": 70,
+   "links": [
+    "67",
+    "79"
+   ],
+   "lo": 15,
+   "hi": 19
+  },
+  {
+   "id": "36",
+   "name": "重炉",
+   "total": 25,
+   "kind": "中77",
+   "at": [
+    8
+   ],
+   "body": "后手压肋推远",
+   "input": "236/2",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 3946,
+   "key": "01_LuShu_36",
+   "first": 8,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "37",
+   "name": "凿铁",
+   "total": 27,
+   "kind": "倒84",
+   "at": [
+    9
+   ],
+   "body": "弓步下砸肩胛",
+   "input": "236/3",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    84
+   ],
+   "start": 3972,
+   "key": "01_LuShu_37",
+   "first": 9,
+   "raw": 84,
+   "links": []
+  },
+  {
+   "id": "38",
+   "name": "拖步",
+   "total": 28,
+   "kind": "中91",
+   "at": [
+    9
+   ],
+   "body": "贴地拖步顶肘",
+   "input": "236/4",
+   "block": "-7",
+   "follow": "76·77·78·79·83\n中 11～15",
+   "damage": [
+    91
+   ],
+   "start": 4000,
+   "key": "01_LuShu_38",
+   "first": 9,
+   "raw": 91,
+   "links": [
+    "76",
+    "77",
+    "78",
+    "79",
+    "83"
+   ],
+   "lo": 11,
+   "hi": 15
+  },
+  {
+   "id": "39",
+   "name": "焦肩",
+   "total": 39,
+   "kind": "上98",
+   "at": [
+    15
+   ],
+   "body": "肩绕过头顶砸拳",
+   "input": "236/5",
+   "block": "-10",
+   "follow": "88\n中 17～20",
+   "damage": [
+    98
+   ],
+   "start": 4029,
+   "key": "01_LuShu_39",
+   "first": 15,
+   "raw": 98,
+   "links": [
+    "88"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "40",
+   "name": "扫渣",
+   "total": 29,
+   "kind": "扫70",
+   "at": [
+    12
+   ],
+   "body": "屈膝旋扫小腿",
+   "input": "236/6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4069,
+   "key": "01_LuShu_40",
+   "first": 12,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "41",
+   "name": "拢火",
+   "total": 31,
+   "kind": "中77",
+   "at": [
+    13
+   ],
+   "body": "两肘内收挤胸",
+   "input": "214/1",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4099,
+   "key": "01_LuShu_41",
+   "first": 13,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "42",
+   "name": "扣钳",
+   "total": 27,
+   "kind": "中84",
+   "at": [
+    8
+   ],
+   "body": "反手掩住中线",
+   "input": "214/2",
+   "block": "-7",
+   "follow": "79\n中 10～13",
+   "damage": [
+    84
+   ],
+   "start": 4131,
+   "key": "01_LuShu_42",
+   "first": 8,
+   "raw": 84,
+   "links": [
+    "79"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "43",
+   "name": "反锤",
+   "total": 29,
+   "kind": "上91",
+   "at": [
+    9
+   ],
+   "body": "翻拳砸眉",
+   "input": "214/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4159,
+   "key": "01_LuShu_43",
+   "first": 9,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "44",
+   "name": "掀砧",
+   "total": 27,
+   "kind": "浮98",
+   "at": [
+    10
+   ],
+   "body": "托肘顶起腹部",
+   "input": "214/4",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4189,
+   "key": "01_LuShu_44",
+   "first": 10,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "45",
+   "name": "升炉",
+   "total": 27,
+   "kind": "浮70",
+   "at": [
+    9
+   ],
+   "body": "前臂竖起挑胸",
+   "input": "623/1",
+   "block": "-6",
+   "follow": "73·74·75·81·87\n中 11～15",
+   "damage": [
+    70
+   ],
+   "start": 4217,
+   "key": "01_LuShu_45",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "73",
+    "74",
+    "75",
+    "81",
+    "87"
+   ],
+   "lo": 11,
+   "hi": 15
+  },
+  {
+   "id": "46",
+   "name": "催烟",
+   "total": 31,
+   "kind": "浮77",
+   "at": [
+    12
+   ],
+   "body": "后拳绕过前肩",
+   "input": "623/2",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4245,
+   "key": "01_LuShu_46",
+   "first": 12,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "47",
+   "name": "双响",
+   "total": 45,
+   "kind": "浮84",
+   "at": [
+    12,
+    25
+   ],
+   "body": "拳肘交替升空",
+   "input": "623/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    42,
+    42
+   ],
+   "start": 4277,
+   "key": "01_LuShu_47",
+   "first": 12,
+   "raw": 84,
+   "links": []
+  },
+  {
+   "id": "48",
+   "name": "横封",
+   "total": 25,
+   "kind": "中91",
+   "at": [
+    8
+   ],
+   "body": "横掌推开前臂",
+   "input": "623/4",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4323,
+   "key": "01_LuShu_48",
+   "first": 8,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "49",
+   "name": "进膝",
+   "total": 27,
+   "kind": "中98",
+   "at": [
+    9
+   ],
+   "body": "垫步膝盖顶腹",
+   "input": "623/5",
+   "block": "-4",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4349,
+   "key": "01_LuShu_49",
+   "first": 9,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "50",
+   "name": "挑炭",
+   "total": 29,
+   "kind": "倒70",
+   "at": [
+    10
+   ],
+   "body": "脚背上挑再压落",
+   "input": "623/6",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4377,
+   "key": "01_LuShu_50",
+   "first": 10,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "51",
+   "name": "抱砧",
+   "total": 39,
+   "kind": "投",
+   "at": [
+    10
+   ],
+   "body": "屈膝托腰抬至胸口",
+   "input": "214/5",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4407,
+   "key": "01_LuShu_51",
+   "first": 10,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "52",
+   "name": "翻钳",
+   "total": 41,
+   "kind": "投",
+   "at": [
+    12
+   ],
+   "body": "背贴肋侧转肩",
+   "input": "214/6",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4447,
+   "key": "01_LuShu_52",
+   "first": 12,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "53",
+   "name": "拍火",
+   "total": 28,
+   "kind": "上91",
+   "at": [
+    13
+   ],
+   "body": "夹肘，空掌向前",
+   "input": "空前1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4489,
+   "key": "01_LuShu_53",
+   "first": 13,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "54",
+   "name": "斜砸",
+   "total": 23,
+   "kind": "上98",
+   "at": [
+    8
+   ],
+   "body": "夹肘，俯身穿拳",
+   "input": "空前2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4518,
+   "key": "01_LuShu_54",
+   "first": 8,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "55",
+   "name": "大锤",
+   "total": 24,
+   "kind": "上70",
+   "at": [
+    9
+   ],
+   "body": "夹肘，双手劈顶",
+   "input": "空前3",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4542,
+   "key": "01_LuShu_55",
+   "first": 9,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "56",
+   "name": "拦膝",
+   "total": 25,
+   "kind": "上77",
+   "at": [
+    10
+   ],
+   "body": "夹肘，空膝侧撞",
+   "input": "空前4",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4567,
+   "key": "01_LuShu_56",
+   "first": 10,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "57",
+   "name": "飞踢",
+   "total": 26,
+   "kind": "上84",
+   "at": [
+    11
+   ],
+   "body": "夹肘，拧髋横踢",
+   "input": "空前5",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    84
+   ],
+   "start": 4593,
+   "key": "01_LuShu_57",
+   "first": 11,
+   "raw": 84,
+   "links": []
+  },
+  {
+   "id": "58",
+   "name": "下砧",
+   "total": 27,
+   "kind": "上91",
+   "at": [
+    12
+   ],
+   "body": "夹肘，踵部下压",
+   "input": "空前6",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4620,
+   "key": "01_LuShu_58",
+   "first": 12,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "59",
+   "name": "鼓风",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "换支撑脚入猛火",
+   "input": "22/1",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4648,
+   "key": "01_LuShu_59",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "60",
+   "name": "封炉",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "收手回温炉",
+   "input": "22/2",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4666,
+   "key": "01_LuShu_60",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "61",
+   "name": "温拳",
+   "total": 27,
+   "kind": "中77",
+   "at": [
+    9
+   ],
+   "body": "换架余势短拳",
+   "input": "22/3",
+   "block": "-6",
+   "follow": "85\n中 11～14",
+   "damage": [
+    77
+   ],
+   "start": 4684,
+   "key": "01_LuShu_61",
+   "first": 9,
+   "raw": 77,
+   "links": [
+    "85"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "62",
+   "name": "夹锻",
+   "total": 29,
+   "kind": "倒84",
+   "at": [
+    6,
+    10
+   ],
+   "body": "夹肘收胸双击",
+   "input": "22/4",
+   "block": "-7",
+   "follow": "83\n中 12～15",
+   "damage": [
+    42,
+    42
+   ],
+   "start": 4712,
+   "key": "01_LuShu_62",
+   "first": 6,
+   "raw": 84,
+   "links": [
+    "83"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "63",
+   "name": "低铲",
+   "total": 31,
+   "kind": "低91",
+   "at": [
+    11
+   ],
+   "body": "脚底贴地铲足",
+   "input": "22/5",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4742,
+   "key": "01_LuShu_63",
+   "first": 11,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "64",
+   "name": "拔火",
+   "total": 29,
+   "kind": "浮98",
+   "at": [
+    12
+   ],
+   "body": "起身靠背翻肘",
+   "input": "22/6",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4774,
+   "key": "01_LuShu_64",
+   "first": 12,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "65",
+   "name": "退肘",
+   "total": 28,
+   "kind": "上70",
+   "at": [
+    13
+   ],
+   "body": "夹肘，翻肘护背",
+   "input": "空后1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4804,
+   "key": "01_LuShu_65",
+   "first": 13,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "66",
+   "name": "回膝",
+   "total": 23,
+   "kind": "上77",
+   "at": [
+    8
+   ],
+   "body": "夹肘，回身收膝",
+   "input": "空后2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4833,
+   "key": "01_LuShu_66",
+   "first": 8,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "67",
+   "name": "二锻",
+   "total": 21,
+   "kind": "中72",
+   "at": [
+    7
+   ],
+   "body": "再进半步打肋",
+   "input": "接1",
+   "block": "-2",
+   "follow": "68·69\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 4857,
+   "key": "01_LuShu_67",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "68",
+    "69"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "68",
+   "name": "三锻",
+   "total": 27,
+   "kind": "中82",
+   "at": [
+    9
+   ],
+   "body": "第三拳穿胸¹",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 4879,
+   "key": "01_LuShu_68",
+   "first": 9,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "69",
+   "name": "停锤",
+   "total": 37,
+   "kind": "移",
+   "at": [
+    12
+   ],
+   "body": "提肘停步护面",
+   "input": "接6",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4907,
+   "key": "01_LuShu_69",
+   "first": 12,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "70",
+   "name": "补拳",
+   "total": 21,
+   "kind": "中72",
+   "at": [
+    7
+   ],
+   "body": "贴肘留人",
+   "input": "接1",
+   "block": "-2",
+   "follow": "83\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 4945,
+   "key": "01_LuShu_70",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "83"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "71",
+   "name": "绞腕",
+   "total": 27,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "伸腿打低",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 4967,
+   "key": "01_LuShu_71",
+   "first": 9,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "72",
+   "name": "摆锤",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "抬手砸落",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 4995,
+   "key": "01_LuShu_72",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "73",
+   "name": "追烟",
+   "total": 21,
+   "kind": "浮72",
+   "at": [
+    7
+   ],
+   "body": "上挑续浮",
+   "input": "接1",
+   "block": "-2",
+   "follow": "87\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 5033,
+   "key": "01_LuShu_73",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "87"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "74",
+   "name": "挺膝",
+   "total": 27,
+   "kind": "中82",
+   "at": [
+    9
+   ],
+   "body": "飞膝追身",
+   "input": "接4",
+   "block": "-6",
+   "follow": "85\n中 11～14",
+   "damage": [
+    82
+   ],
+   "start": 5055,
+   "key": "01_LuShu_74",
+   "first": 9,
+   "raw": 82,
+   "links": [
+    "85"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "75",
+   "name": "送炉",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "下压落地",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 5083,
+   "key": "01_LuShu_75",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "76",
+   "name": "重拍",
+   "total": 21,
+   "kind": "中72",
+   "at": [
+    7
+   ],
+   "body": "贴身推远",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 5121,
+   "key": "01_LuShu_76",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "79"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "77",
+   "name": "钩足",
+   "total": 27,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "蹭足破站",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 5143,
+   "key": "01_LuShu_77",
+   "first": 9,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "78",
+   "name": "熄火",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "冲肩收尾",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 5171,
+   "key": "01_LuShu_78",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "79",
+   "name": "炉心",
+   "total": 33,
+   "kind": "中130",
+   "at": [
+    9,
+    13
+   ],
+   "body": "两肘挤向胸腹",
+   "input": "236合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    65,
+    65
+   ],
+   "start": 5209,
+   "key": "01_LuShu_79",
+   "first": 9,
+   "raw": 130,
+   "links": []
+  },
+  {
+   "id": "80",
+   "name": "炭扫",
+   "total": 35,
+   "kind": "扫136",
+   "at": [
+    11,
+    15
+   ],
+   "body": "贴地双铲",
+   "input": "214合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    68,
+    68
+   ],
+   "start": 5243,
+   "key": "01_LuShu_80",
+   "first": 11,
+   "raw": 136,
+   "links": []
+  },
+  {
+   "id": "81",
+   "name": "开膛",
+   "total": 32,
+   "kind": "浮133",
+   "at": [
+    8,
+    12
+   ],
+   "body": "挑掌接膝",
+   "input": "623合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    66,
+    67
+   ],
+   "start": 5279,
+   "key": "01_LuShu_81",
+   "first": 8,
+   "raw": 133,
+   "links": []
+  },
+  {
+   "id": "82",
+   "name": "冷锤",
+   "total": 27,
+   "kind": "中104",
+   "at": [
+    7
+   ],
+   "body": "退半步反锤",
+   "input": "22合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    104
+   ],
+   "start": 5312,
+   "key": "01_LuShu_82",
+   "first": 7,
+   "raw": 104,
+   "links": []
+  },
+  {
+   "id": "83",
+   "name": "锻台连打",
+   "total": 50,
+   "kind": "中203",
+   "at": [
+    11,
+    17,
+    23
+   ],
+   "body": "三次交替打肋",
+   "input": "双前1",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    67,
+    67,
+    69
+   ],
+   "start": 5340,
+   "key": "01_LuShu_83",
+   "first": 11,
+   "raw": 203,
+   "links": []
+  },
+  {
+   "id": "84",
+   "name": "炉门横封",
+   "total": 51,
+   "kind": "低208",
+   "at": [
+    12,
+    18,
+    24
+   ],
+   "body": "低步连钩腿",
+   "input": "双后4",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    69,
+    69,
+    70
+   ],
+   "start": 5391,
+   "key": "01_LuShu_84",
+   "first": 12,
+   "raw": 208,
+   "links": []
+  },
+  {
+   "id": "85",
+   "name": "六锤锻",
+   "total": 58,
+   "kind": "中216",
+   "at": [
+    13,
+    19,
+    25,
+    31
+   ],
+   "body": "双臂交替锻打",
+   "input": "双前3",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    54,
+    54,
+    54,
+    54
+   ],
+   "start": 5443,
+   "key": "01_LuShu_85",
+   "first": 13,
+   "raw": 216,
+   "links": []
+  },
+  {
+   "id": "86",
+   "name": "连环砧",
+   "total": 53,
+   "kind": "倒225",
+   "at": [
+    14,
+    20,
+    26
+   ],
+   "body": "近肘转肩砸落",
+   "input": "双后6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    75,
+    75,
+    75
+   ],
+   "start": 5502,
+   "key": "01_LuShu_86",
+   "first": 14,
+   "raw": 225,
+   "links": []
+  },
+  {
+   "id": "87",
+   "name": "满炉开山",
+   "total": 69,
+   "kind": "倒327",
+   "at": [
+    10,
+    16,
+    22,
+    28,
+    34
+   ],
+   "body": "交替锻打",
+   "input": "双前合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    65,
+    65,
+    65,
+    65,
+    67
+   ],
+   "start": 5556,
+   "key": "01_LuShu_87",
+   "first": 10,
+   "raw": 327,
+   "links": []
+  },
+  {
+   "id": "88",
+   "name": "熄炉定音",
+   "total": 77,
+   "kind": "倒352",
+   "at": [
+    12,
+    18,
+    24,
+    30,
+    36,
+    42
+   ],
+   "body": "三拍打腹",
+   "input": "双后合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    58,
+    58,
+    58,
+    58,
+    58,
+    62
+   ],
+   "start": 5626,
+   "key": "01_LuShu_88",
+   "first": 12,
+   "raw": 352,
+   "links": []
+  },
+  {
+   "id": "C21",
+   "name": "挽袖推开",
+   "total": 35,
+   "kind": "确认",
+   "at": [
+    17
+   ],
+   "body": "扣袖后前推",
+   "landing": "前 1.2",
+   "damage": [
+    108
+   ],
+   "distance": 0.85,
+   "start": 5704,
+   "key": "01_LuShu_C21",
+   "first": 17,
+   "raw": 108,
+   "links": []
+  },
+  {
+   "id": "E21",
+   "name": "手背压腕",
+   "total": 18,
+   "kind": "拆投",
+   "at": [],
+   "body": "E21 手背压腕\n18 帧",
+   "start": 5740,
+   "key": "01_LuShu_E21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C22",
+   "name": "扯肩背送",
+   "total": 40,
+   "kind": "确认",
+   "at": [
+    21
+   ],
+   "body": "跨过前脚转髋",
+   "landing": "换 1.1",
+   "damage": [
+    126
+   ],
+   "distance": 0.8,
+   "start": 5759,
+   "key": "01_LuShu_C22",
+   "first": 21,
+   "raw": 126,
+   "links": []
+  },
+  {
+   "id": "E22",
+   "name": "侧步抽肩",
+   "total": 20,
+   "kind": "拆投",
+   "at": [],
+   "body": "E22 侧步抽肩\n20 帧",
+   "start": 5800,
+   "key": "01_LuShu_E22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C51",
+   "name": "夹腰抬砧",
+   "total": 45,
+   "kind": "确认",
+   "at": [
+    25
+   ],
+   "body": "屈膝托腰抬至胸口",
+   "landing": "前 1.6",
+   "damage": [
+    144
+   ],
+   "distance": 1.05,
+   "start": 5821,
+   "key": "01_LuShu_C51",
+   "first": 25,
+   "raw": 144,
+   "links": []
+  },
+  {
+   "id": "E51",
+   "name": "分肘下沉",
+   "total": 22,
+   "kind": "拆投",
+   "at": [],
+   "body": "E51 分肘下沉\n22 帧",
+   "start": 5867,
+   "key": "01_LuShu_E51",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C52",
+   "name": "揽臂翻炉",
+   "total": 50,
+   "kind": "确认",
+   "at": [
+    29
+   ],
+   "body": "背贴肋侧转肩",
+   "landing": "换 1.4",
+   "damage": [
+    162
+   ],
+   "distance": 0.95,
+   "start": 5890,
+   "key": "01_LuShu_C52",
+   "first": 29,
+   "raw": 162,
+   "links": []
+  },
+  {
+   "id": "E52",
+   "name": "掌心压背跳开",
+   "total": 24,
+   "kind": "拆投",
+   "at": [],
+   "body": "E52 掌心压背跳开\n24 帧",
+   "start": 5941,
+   "key": "01_LuShu_E52",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C21",
+   "name": "受投 · 夹肘推离",
+   "total": 36,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "两腕合在肘外",
+   "start": 5966,
+   "key": "01_LuShu_V00C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C22",
+   "name": "受投 · 抓腕转背",
+   "total": 41,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "右掌扣肘跨脚",
+   "start": 6003,
+   "key": "01_LuShu_V00C22",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C51",
+   "name": "受投 · 绳圈兜腰",
+   "total": 46,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "双臂合腰屈膝起身",
+   "start": 6045,
+   "key": "01_LuShu_V00C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C52",
+   "name": "受投 · 钟口压肩",
+   "total": 51,
+   "at": [
+    30
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "前肩接腹旋半周",
+   "start": 6092,
+   "key": "01_LuShu_V00C52",
+   "first": 30,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C21",
+   "name": "受投 · 挽袖推开",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "扣袖后前推",
+   "start": 6144,
+   "key": "01_LuShu_V01C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C22",
+   "name": "受投 · 扯肩背送",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨过前脚转髋",
+   "start": 6180,
+   "key": "01_LuShu_V01C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C51",
+   "name": "受投 · 夹腰抬砧",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "屈膝托腰抬至胸口",
+   "start": 6221,
+   "key": "01_LuShu_V01C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C52",
+   "name": "受投 · 揽臂翻炉",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背贴肋侧转肩",
+   "start": 6267,
+   "key": "01_LuShu_V01C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C21",
+   "name": "受投 · 搭肩急停",
+   "total": 33,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "手掌搭肩顺势推离",
+   "start": 6318,
+   "key": "01_LuShu_V02C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C22",
+   "name": "受投 · 牵腕折返",
+   "total": 38,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "贴臂绕到侧后",
+   "start": 6352,
+   "key": "01_LuShu_V02C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C51",
+   "name": "受投 · 扣腰滑行",
+   "total": 43,
+   "at": [
+    23
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰滑行两步",
+   "start": 6391,
+   "key": "01_LuShu_V02C51",
+   "first": 23,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C52",
+   "name": "受投 · 穿步回抛",
+   "total": 48,
+   "at": [
+    27
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "跨过外脚翻肩",
+   "start": 6435,
+   "key": "01_LuShu_V02C52",
+   "first": 27,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C21",
+   "name": "受投 · 绊膝送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "脚尖绊膝推肩",
+   "start": 6484,
+   "key": "01_LuShu_V03C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C22",
+   "name": "受投 · 绕背引摔",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "手腕牵引转腰",
+   "start": 6519,
+   "key": "01_LuShu_V03C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C51",
+   "name": "受投 · 双腿锁腕",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "髋侧夹住上臂",
+   "start": 6559,
+   "key": "01_LuShu_V03C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C52",
+   "name": "受投 · 肩上回轮",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "借肩旋身带倒",
+   "start": 6604,
+   "key": "01_LuShu_V03C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C21",
+   "name": "受投 · 挽爪推离",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "前掌压腕后推",
+   "start": 6654,
+   "key": "01_LuShu_V04C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C22",
+   "name": "受投 · 背身掷出",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨步扳肩后送",
+   "start": 6690,
+   "key": "01_LuShu_V04C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C51",
+   "name": "受投 · 扛肩落石",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "掌托腰背扛肩",
+   "start": 6731,
+   "key": "01_LuShu_V04C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C52",
+   "name": "受投 · 反腰翻岭",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "转身以髋为轴",
+   "start": 6777,
+   "key": "01_LuShu_V04C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C21",
+   "name": "受投 · 引肘送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "左掌托肘右掌送背",
+   "start": 6828,
+   "key": "01_LuShu_V05C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C22",
+   "name": "受投 · 转肩过渡",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "撤前脚牵腕转肩",
+   "start": 6863,
+   "key": "01_LuShu_V05C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C51",
+   "name": "受投 · 绕腰借潮",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰绕步向前托",
+   "start": 6903,
+   "key": "01_LuShu_V05C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C52",
+   "name": "受投 · 回身渡岸",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背向来势牵臂过肩",
+   "start": 6948,
+   "key": "01_LuShu_V05C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C21",
+   "name": "受投 · 抵舷",
+   "total": 43,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前方一身",
+   "body": "推胸落膝",
+   "start": 6998,
+   "key": "01_LuShu_V06C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C22",
+   "name": "受投 · 出港",
+   "total": 46,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "左肩背弓",
+   "start": 7042,
+   "key": "01_LuShu_V06C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C51",
+   "name": "受投 · 落锚",
+   "total": 55,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抬腰转半圈",
+   "start": 7089,
+   "key": "01_LuShu_V06C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C52",
+   "name": "受投 · 归坞",
+   "total": 61,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "拧腰过双肩",
+   "start": 7145,
+   "key": "01_LuShu_V06C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C21",
+   "name": "受投 · 顺风",
+   "total": 40,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "拉腕踩住伞柄",
+   "start": 7207,
+   "key": "01_LuShu_V07C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C22",
+   "name": "受投 · 灯背",
+   "total": 43,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肩背抵住伞轴",
+   "start": 7248,
+   "key": "01_LuShu_V07C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C51",
+   "name": "受投 · 折篷",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "膝顶接翻腕",
+   "start": 7292,
+   "key": "01_LuShu_V07C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C52",
+   "name": "受投 · 廊雨",
+   "total": 52,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "伞面转出半圆",
+   "start": 7341,
+   "key": "01_LuShu_V07C52",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C21",
+   "name": "受投 · 抛索",
+   "total": 38,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "原侧两身",
+   "body": "抓肘向前弓身",
+   "start": 7394,
+   "key": "01_LuShu_V08C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C22",
+   "name": "受投 · 离船",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肋后托起轻抛",
+   "start": 7433,
+   "key": "01_LuShu_V08C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C51",
+   "name": "受投 · 上岸",
+   "total": 46,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抱腰再拉过膝",
+   "start": 7475,
+   "key": "01_LuShu_V08C51",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C52",
+   "name": "受投 · 送风",
+   "total": 53,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "起跳后翻摔落",
+   "start": 7522,
+   "key": "01_LuShu_V08C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C21",
+   "name": "受投 · 平摊",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "翻转半幅卷轴",
+   "start": 7576,
+   "key": "01_LuShu_V09C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C22",
+   "name": "受投 · 反拓",
+   "total": 44,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "图筒抵背旋身",
+   "start": 7618,
+   "key": "01_LuShu_V09C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C51",
+   "name": "受投 · 归标",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "标侧两身",
+   "body": "推肘向标侧抛",
+   "start": 7663,
+   "key": "01_LuShu_V09C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C52",
+   "name": "受投 · 压印",
+   "total": 54,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "合卷压在胸口",
+   "start": 7712,
+   "key": "01_LuShu_V09C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C21",
+   "name": "受投 · 紧固",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "扭回前轮向前推",
+   "start": 7767,
+   "key": "01_LuShu_V10C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C22",
+   "name": "受投 · 换向",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "提过腰线甩落",
+   "start": 7807,
+   "key": "01_LuShu_V10C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C51",
+   "name": "受投 · 卸载",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "压肘过膝排热",
+   "start": 7850,
+   "key": "01_LuShu_V10C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C52",
+   "name": "受投 · 冲出",
+   "total": 52,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "后转半圈击背",
+   "start": 7899,
+   "key": "01_LuShu_V10C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C21",
+   "name": "受投 · 错步",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "交腕绊腿向前送",
+   "start": 7952,
+   "key": "01_LuShu_V11C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C22",
+   "name": "受投 · 反敲",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "弯腰以背上抛",
+   "start": 7992,
+   "key": "01_LuShu_V11C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C51",
+   "name": "受投 · 入水",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "踩肩顶膝转落",
+   "start": 8035,
+   "key": "01_LuShu_V11C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C52",
+   "name": "受投 · 换舟",
+   "total": 51,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "甩向后侧补一响",
+   "start": 8084,
+   "key": "01_LuShu_V11C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  }
+ ],
+ "name": "炉叔",
+ "characterName": "Ethan",
+ "stanceA": "温炉",
+ "stanceB": "猛火",
+ "gauge": "炉温",
+ "hp": 1150,
+ "forward": 7.3,
+ "back": 6.4,
+ "jump": 42,
+ "gravity": 370,
+ "jumpForward": 13,
+ "jumpBack": 10,
+ "takeoff": 5,
+ "land": 6,
+ "air": 3,
+ "friction": 0.3,
+ "notes": [
+  "拳心相对，前肘守肋。三叠可以随时停在第一拳，留在投距外。|后肘抬高，后跟微提。第三叠向前多滑 0.22 身，收势晚 3 帧。|第一拳被挡后不能接第二叠。对手看见肩膀停住即可抢短拳，后撤可避投。|1／4|35、67、68 各首次打中加一，35 被挡也加一。连续 150 帧无接触降一并重计。|62 花两层，围裙扣亮起，F6、10 两肘夹击，第二击击倒。|背带铜扣分四格发红，降温时自上而下熄灭。打空时只听见袖口摩擦。",
+  "35 命中后再输入 236/1 出 67，再一次出 68。67 后也可接 4 出 68，接 6 出 69。旧站 2 再按 2 转 70。方向串只在窗口内结束才认。|47 还认 623/3 的宽松末方向 6。B 的 68 仅改推进和回收。温度在命中停顿内不递减，满温后继续攻击可刷新计时。|35@中 A02+B02@中 45@中 38@中"
+ ],
+ "branches": [
+  [
+   "前招",
+   "开放条件",
+   "接 1",
+   "接 4",
+   "接 6"
+  ],
+  [
+   "35 头锻",
+   "末击中 F15～19",
+   "67 二锻",
+   "二锻后 68",
+   "二锻后 69"
+  ],
+  [
+   "A02+B02 炉门",
+   "末击中 F12～16",
+   "70 补拳",
+   "71 绞腕",
+   "72 摆锤"
+  ],
+  [
+   "45 升炉",
+   "末击中 F11～15",
+   "73 追烟",
+   "74 挺膝",
+   "75 送炉"
+  ],
+  [
+   "38 拖步",
+   "末击中 F11～15",
+   "76 重拍",
+   "77 钩足",
+   "78 熄火"
+  ]
+ ],
+ "checks": [
+  [
+   "条件",
+   "操作",
+   "预期"
+  ],
+  [
+   "炉温不足",
+   "清空资源，再按 22/4",
+   "拒绝 62，不改架，不吞下次普通腿。"
+  ],
+  [
+   "首击被防",
+   "令木桩蹲防 A10，再按蹲 5",
+   "硬直未结束不得取消。恢复后独立出招另记。"
+  ],
+  [
+   "专项",
+   "35 后迟至窗口外再转拳",
+   "不得触发 67，恢复后才可重开。"
+  ]
+ ]
+}

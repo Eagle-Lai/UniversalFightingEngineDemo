@@ -1,0 +1,4118 @@
+{
+ "unit": "04_ZhuoYa",
+ "rows": [
+  {
+   "id": "AS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "守住中线",
+   "start": 1,
+   "key": "04_ZhuoYa_AS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS00",
+   "name": "待机",
+   "total": 132,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚蓄劲",
+   "start": 134,
+   "key": "04_ZhuoYa_BS00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS01",
+   "name": "呼吸",
+   "total": 134,
+   "kind": "基础",
+   "at": [],
+   "body": "肩沉肋扩",
+   "start": 267,
+   "key": "04_ZhuoYa_AS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS01",
+   "name": "呼吸",
+   "total": 134,
+   "kind": "基础",
+   "at": [],
+   "body": "呼气压髋",
+   "start": 402,
+   "key": "04_ZhuoYa_BS01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚领步",
+   "start": 537,
+   "key": "04_ZhuoYa_AS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS02",
+   "name": "前进",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚推跨",
+   "start": 586,
+   "key": "04_ZhuoYa_BS02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "后脚先撤",
+   "start": 635,
+   "key": "04_ZhuoYa_AS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS03",
+   "name": "后退",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "前脚蹬离",
+   "start": 684,
+   "key": "04_ZhuoYa_BS03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "双肘守腹",
+   "start": 733,
+   "key": "04_ZhuoYa_AS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS04",
+   "name": "下蹲",
+   "total": 32,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝压低",
+   "start": 766,
+   "key": "04_ZhuoYa_BS04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS05",
+   "name": "起跳",
+   "total": 4,
+   "kind": "基础",
+   "at": [],
+   "body": "压踝蹬直",
+   "start": 799,
+   "key": "04_ZhuoYa_AS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS05",
+   "name": "起跳",
+   "total": 4,
+   "kind": "基础",
+   "at": [],
+   "body": "后胯先起",
+   "start": 804,
+   "key": "04_ZhuoYa_BS05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS06",
+   "name": "落地",
+   "total": 6,
+   "kind": "基础",
+   "at": [],
+   "body": "前掌先着",
+   "start": 809,
+   "key": "04_ZhuoYa_AS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS06",
+   "name": "落地",
+   "total": 6,
+   "kind": "基础",
+   "at": [],
+   "body": "后膝吸震",
+   "start": 816,
+   "key": "04_ZhuoYa_BS06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "双膝微收",
+   "start": 823,
+   "key": "04_ZhuoYa_AS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS07",
+   "name": "垂直跳",
+   "total": 60,
+   "kind": "基础",
+   "at": [],
+   "body": "上臂护头",
+   "start": 884,
+   "key": "04_ZhuoYa_BS07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "后足推地",
+   "start": 945,
+   "key": "04_ZhuoYa_AS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS08",
+   "name": "前跳",
+   "total": 58,
+   "kind": "基础",
+   "at": [],
+   "body": "前肩领身",
+   "start": 1004,
+   "key": "04_ZhuoYa_BS08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "双臂护面",
+   "start": 1063,
+   "key": "04_ZhuoYa_AS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS09",
+   "name": "后跳",
+   "total": 56,
+   "kind": "基础",
+   "at": [],
+   "body": "侧腰回摆",
+   "start": 1120,
+   "key": "04_ZhuoYa_BS09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "膝盖朝前",
+   "start": 1177,
+   "key": "04_ZhuoYa_AS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS10",
+   "name": "下落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "髋向后坐",
+   "start": 1228,
+   "key": "04_ZhuoYa_BS10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "AS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "前足找地",
+   "start": 1279,
+   "key": "04_ZhuoYa_AS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "BS11",
+   "name": "前落",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "跨步制动",
+   "start": 1330,
+   "key": "04_ZhuoYa_BS11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S00",
+   "name": "站防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1381,
+   "key": "04_ZhuoYa_S00",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S01",
+   "name": "蹲防",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1454,
+   "key": "04_ZhuoYa_S01",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S02",
+   "name": "站挡",
+   "total": 18,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1527,
+   "key": "04_ZhuoYa_S02",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S03",
+   "name": "蹲挡",
+   "total": 20,
+   "kind": "基础",
+   "at": [],
+   "body": "前臂承力，挡住后先回原架。",
+   "start": 1546,
+   "key": "04_ZhuoYa_S03",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S04",
+   "name": "头轻",
+   "total": 19,
+   "kind": "基础",
+   "at": [],
+   "body": "耳根后贴，鼻吻偏转不折颈",
+   "start": 1567,
+   "key": "04_ZhuoYa_S04",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S05",
+   "name": "头重",
+   "total": 31,
+   "kind": "基础",
+   "at": [],
+   "body": "耳根后贴，鼻吻偏转不折颈",
+   "start": 1587,
+   "key": "04_ZhuoYa_S05",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S06",
+   "name": "胸轻",
+   "total": 21,
+   "kind": "基础",
+   "at": [],
+   "body": "耳根后贴，鼻吻偏转不折颈",
+   "start": 1619,
+   "key": "04_ZhuoYa_S06",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S07",
+   "name": "胸重",
+   "total": 35,
+   "kind": "基础",
+   "at": [],
+   "body": "耳根后贴，鼻吻偏转不折颈",
+   "start": 1641,
+   "key": "04_ZhuoYa_S07",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S08",
+   "name": "腹轻",
+   "total": 22,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1677,
+   "key": "04_ZhuoYa_S08",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S09",
+   "name": "腹重",
+   "total": 37,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1700,
+   "key": "04_ZhuoYa_S09",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S10",
+   "name": "腿伤",
+   "total": 26,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1738,
+   "key": "04_ZhuoYa_S10",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S11",
+   "name": "蹲伤",
+   "total": 27,
+   "kind": "基础",
+   "at": [],
+   "body": "腹击折腰，腿伤先卸前脚。",
+   "start": 1765,
+   "key": "04_ZhuoYa_S11",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S12",
+   "name": "浮空",
+   "total": 48,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1793,
+   "key": "04_ZhuoYa_S12",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S13",
+   "name": "后飞",
+   "total": 44,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1842,
+   "key": "04_ZhuoYa_S13",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S14",
+   "name": "翻转",
+   "total": 50,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1887,
+   "key": "04_ZhuoYa_S14",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S15",
+   "name": "弹地",
+   "total": 38,
+   "kind": "基础",
+   "at": [],
+   "body": "重心先走，手脚跟随翻转。",
+   "start": 1938,
+   "key": "04_ZhuoYa_S15",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S16",
+   "name": "弹墙",
+   "total": 40,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 1977,
+   "key": "04_ZhuoYa_S16",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S17",
+   "name": "空中受击",
+   "total": 30,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2018,
+   "key": "04_ZhuoYa_S17",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S18",
+   "name": "仰倒",
+   "total": 55,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2049,
+   "key": "04_ZhuoYa_S18",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S19",
+   "name": "俯倒",
+   "total": 57,
+   "kind": "基础",
+   "at": [],
+   "body": "墙面接触只弹一次，避开头部。",
+   "start": 2105,
+   "key": "04_ZhuoYa_S19",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S20",
+   "name": "仰卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "手掌垫地，膝盖错开，脸不贴地",
+   "start": 2163,
+   "key": "04_ZhuoYa_S20",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S21",
+   "name": "俯卧",
+   "total": 80,
+   "kind": "基础",
+   "at": [],
+   "body": "手掌垫地，膝盖错开，脸不贴地",
+   "start": 2244,
+   "key": "04_ZhuoYa_S21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S22",
+   "name": "仰起",
+   "total": 72,
+   "kind": "基础",
+   "at": [],
+   "body": "手掌垫地，膝盖错开，脸不贴地",
+   "start": 2325,
+   "key": "04_ZhuoYa_S22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "S23",
+   "name": "俯起",
+   "total": 75,
+   "kind": "基础",
+   "at": [],
+   "body": "手掌垫地，膝盖错开，脸不贴地",
+   "start": 2398,
+   "key": "04_ZhuoYa_S23",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "A01",
+   "name": "探爪",
+   "total": 15,
+   "kind": "中42",
+   "at": [
+    6
+   ],
+   "body": "爪垫点胸",
+   "input": "站1",
+   "block": "+1",
+   "follow": "A02·A08\n中 8～11",
+   "damage": [
+    42
+   ],
+   "start": 2474,
+   "key": "04_ZhuoYa_A01",
+   "first": 6,
+   "raw": 42,
+   "links": [
+    "A02",
+    "A08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A02",
+   "name": "扑掌",
+   "total": 23,
+   "kind": "中70",
+   "at": [
+    9
+   ],
+   "body": "前掌扑肋",
+   "input": "站2",
+   "block": "-2",
+   "follow": "23·38\n中 11～14",
+   "damage": [
+    70
+   ],
+   "start": 2490,
+   "key": "04_ZhuoYa_A02",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "23",
+    "38"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A03",
+   "name": "咬峰",
+   "total": 36,
+   "kind": "中106",
+   "at": [
+    14
+   ],
+   "body": "拳背砸肩",
+   "input": "站3",
+   "block": "-8",
+   "follow": "45\n中 16～19",
+   "damage": [
+    106
+   ],
+   "start": 2514,
+   "key": "04_ZhuoYa_A03",
+   "first": 14,
+   "raw": 106,
+   "links": [
+    "45"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "A04",
+   "name": "探步",
+   "total": 17,
+   "kind": "低42",
+   "at": [
+    8
+   ],
+   "body": "足尖探胫",
+   "input": "站4",
+   "block": "+1",
+   "follow": "A05\n中 10～13",
+   "damage": [
+    42
+   ],
+   "start": 2551,
+   "key": "04_ZhuoYa_A04",
+   "first": 8,
+   "raw": 42,
+   "links": [
+    "A05"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A05",
+   "name": "侧膝",
+   "total": 24,
+   "kind": "中70",
+   "at": [
+    10
+   ],
+   "body": "膝侧顶腹",
+   "input": "站5",
+   "block": "-2",
+   "follow": "35·39\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 2569,
+   "key": "04_ZhuoYa_A05",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A06",
+   "name": "拦腰",
+   "total": 37,
+   "kind": "中106",
+   "at": [
+    15
+   ],
+   "body": "后踹拦腰",
+   "input": "站6",
+   "block": "-8",
+   "follow": "39\n中 17～20",
+   "damage": [
+    106
+   ],
+   "start": 2594,
+   "key": "04_ZhuoYa_A06",
+   "first": 15,
+   "raw": 106,
+   "links": [
+    "39"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "A07",
+   "name": "勾掌",
+   "total": 15,
+   "kind": "中42",
+   "at": [
+    6
+   ],
+   "body": "屈爪勾腹",
+   "input": "蹲1",
+   "block": "+1",
+   "follow": "A08\n中 8～11",
+   "damage": [
+    42
+   ],
+   "start": 2632,
+   "key": "04_ZhuoYa_A07",
+   "first": 6,
+   "raw": 42,
+   "links": [
+    "A08"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A08",
+   "name": "掏肋",
+   "total": 24,
+   "kind": "中70",
+   "at": [
+    10
+   ],
+   "body": "低掌掏肋",
+   "input": "蹲2",
+   "block": "-2",
+   "follow": "38·45\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 2648,
+   "key": "04_ZhuoYa_A08",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A09",
+   "name": "举爪",
+   "total": 35,
+   "kind": "浮106",
+   "at": [
+    13
+   ],
+   "body": "挺肩举爪",
+   "input": "蹲3",
+   "block": "-8",
+   "follow": "45\n中 15～18",
+   "damage": [
+    106
+   ],
+   "start": 2673,
+   "key": "04_ZhuoYa_A09",
+   "first": 13,
+   "raw": 106,
+   "links": [
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "A10",
+   "name": "点地",
+   "total": 16,
+   "kind": "低42",
+   "at": [
+    7
+   ],
+   "body": "脚面擦足",
+   "input": "蹲4",
+   "block": "+1",
+   "follow": "A11\n中 9～12",
+   "damage": [
+    42
+   ],
+   "start": 2709,
+   "key": "04_ZhuoYa_A10",
+   "first": 7,
+   "raw": 42,
+   "links": [
+    "A11"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "A11",
+   "name": "踢胫",
+   "total": 24,
+   "kind": "低70",
+   "at": [
+    10
+   ],
+   "body": "侧踢前胫",
+   "input": "蹲5",
+   "block": "-2",
+   "follow": "24·40\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 2726,
+   "key": "04_ZhuoYa_A11",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A12",
+   "name": "伏扫",
+   "total": 37,
+   "kind": "扫106",
+   "at": [
+    15
+   ],
+   "body": "伏身长扫",
+   "input": "蹲6",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    106
+   ],
+   "start": 2751,
+   "key": "04_ZhuoYa_A12",
+   "first": 15,
+   "raw": 106,
+   "links": []
+  },
+  {
+   "id": "A13",
+   "name": "迎掌",
+   "total": 15,
+   "kind": "上42",
+   "at": [
+    6
+   ],
+   "body": "掌心压肩",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 8～11",
+   "damage": [
+    42
+   ],
+   "start": 2789,
+   "key": "04_ZhuoYa_A13",
+   "first": 6,
+   "raw": 42,
+   "links": [
+    "53"
+   ],
+   "lo": 8,
+   "hi": 11
+  },
+  {
+   "id": "A14",
+   "name": "空挠",
+   "total": 23,
+   "kind": "上70",
+   "at": [
+    9
+   ],
+   "body": "斜爪切胸",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 11～14",
+   "damage": [
+    70
+   ],
+   "start": 2805,
+   "key": "04_ZhuoYa_A14",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "54"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "A15",
+   "name": "盖爪",
+   "total": 34,
+   "kind": "上106",
+   "at": [
+    12
+   ],
+   "body": "合掌盖头",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 14～17",
+   "damage": [
+    106
+   ],
+   "start": 2829,
+   "key": "04_ZhuoYa_A15",
+   "first": 12,
+   "raw": 106,
+   "links": [
+    "55"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "A16",
+   "name": "提膝",
+   "total": 17,
+   "kind": "上42",
+   "at": [
+    8
+   ],
+   "body": "跃膝点胸",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 10～13",
+   "damage": [
+    42
+   ],
+   "start": 2864,
+   "key": "04_ZhuoYa_A16",
+   "first": 8,
+   "raw": 42,
+   "links": [
+    "56"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "A17",
+   "name": "斜飞",
+   "total": 24,
+   "kind": "上70",
+   "at": [
+    10
+   ],
+   "body": "斜蹬推肩",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 12～15",
+   "damage": [
+    70
+   ],
+   "start": 2882,
+   "key": "04_ZhuoYa_A17",
+   "first": 10,
+   "raw": 70,
+   "links": [
+    "57"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "A18",
+   "name": "压踵",
+   "total": 35,
+   "kind": "上106",
+   "at": [
+    13
+   ],
+   "body": "脚后跟下压",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 15～18",
+   "damage": [
+    106
+   ],
+   "start": 2907,
+   "key": "04_ZhuoYa_A18",
+   "first": 13,
+   "raw": 106,
+   "links": [
+    "58"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "19",
+   "name": "裂指",
+   "total": 18,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "后足蹬地逼近",
+   "input": "前前",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2943,
+   "key": "04_ZhuoYa_19",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "20",
+   "name": "合爪",
+   "total": 21,
+   "kind": "移",
+   "at": [
+    3
+   ],
+   "body": "屈膝撤离投距",
+   "input": "后后",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2962,
+   "key": "04_ZhuoYa_20",
+   "first": 3,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "21",
+   "name": "破山",
+   "total": 31,
+   "kind": "投",
+   "at": [
+    7
+   ],
+   "body": "前掌压腕后推",
+   "input": "合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 2984,
+   "key": "04_ZhuoYa_21",
+   "first": 7,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "22",
+   "name": "追牙",
+   "total": 32,
+   "kind": "投",
+   "at": [
+    8
+   ],
+   "body": "跨步扳肩后送",
+   "input": "后合",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 3016,
+   "key": "04_ZhuoYa_22",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "B01",
+   "name": "撕膝",
+   "total": 17,
+   "kind": "中46",
+   "at": [
+    7
+   ],
+   "body": "分指擦胸",
+   "input": "站1",
+   "block": "+0",
+   "follow": "B02·B08\n中 9～12",
+   "damage": [
+    46
+   ],
+   "start": 3049,
+   "key": "04_ZhuoYa_B01",
+   "first": 7,
+   "raw": 46,
+   "links": [
+    "B02",
+    "B08"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B02",
+   "name": "断木",
+   "total": 25,
+   "kind": "中74",
+   "at": [
+    10
+   ],
+   "body": "双掌挤肋",
+   "input": "站2",
+   "block": "-3",
+   "follow": "23·38\n中 12～15",
+   "damage": [
+    74
+   ],
+   "start": 3067,
+   "key": "04_ZhuoYa_B02",
+   "first": 10,
+   "raw": 74,
+   "links": [
+    "23",
+    "38"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B03",
+   "name": "拨爪",
+   "total": 39,
+   "kind": "中110",
+   "at": [
+    16
+   ],
+   "body": "跨步破肩",
+   "input": "站3",
+   "block": "-9",
+   "follow": "45\n中 18～21",
+   "damage": [
+    110
+   ],
+   "start": 3093,
+   "key": "04_ZhuoYa_B03",
+   "first": 16,
+   "raw": 110,
+   "links": [
+    "45"
+   ],
+   "lo": 18,
+   "hi": 21
+  },
+  {
+   "id": "B04",
+   "name": "掀腹",
+   "total": 18,
+   "kind": "低46",
+   "at": [
+    8
+   ],
+   "body": "前脚追足",
+   "input": "站4",
+   "block": "+0",
+   "follow": "B05\n中 10～13",
+   "damage": [
+    46
+   ],
+   "start": 3133,
+   "key": "04_ZhuoYa_B04",
+   "first": 8,
+   "raw": 46,
+   "links": [
+    "B05"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B05",
+   "name": "扬牙",
+   "total": 26,
+   "kind": "中74",
+   "at": [
+    11
+   ],
+   "body": "膝外切腹",
+   "input": "站5",
+   "block": "-3",
+   "follow": "35·39\n中 13～16",
+   "damage": [
+    74
+   ],
+   "start": 3152,
+   "key": "04_ZhuoYa_B05",
+   "first": 11,
+   "raw": 74,
+   "links": [
+    "35",
+    "39"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B06",
+   "name": "伺足",
+   "total": 39,
+   "kind": "中110",
+   "at": [
+    16
+   ],
+   "body": "转髋直蹬",
+   "input": "站6",
+   "block": "-9",
+   "follow": "39\n中 18～21",
+   "damage": [
+    110
+   ],
+   "start": 3179,
+   "key": "04_ZhuoYa_B06",
+   "first": 16,
+   "raw": 110,
+   "links": [
+    "39"
+   ],
+   "lo": 18,
+   "hi": 21
+  },
+  {
+   "id": "B07",
+   "name": "勾踝",
+   "total": 18,
+   "kind": "中46",
+   "at": [
+    8
+   ],
+   "body": "前爪反拍",
+   "input": "蹲1",
+   "block": "+0",
+   "follow": "B08\n中 10～13",
+   "damage": [
+    46
+   ],
+   "start": 3219,
+   "key": "04_ZhuoYa_B07",
+   "first": 8,
+   "raw": 46,
+   "links": [
+    "B08"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B08",
+   "name": "扫林",
+   "total": 25,
+   "kind": "中74",
+   "at": [
+    10
+   ],
+   "body": "后掌翻腹",
+   "input": "蹲2",
+   "block": "-3",
+   "follow": "38·45\n中 12～15",
+   "damage": [
+    74
+   ],
+   "start": 3238,
+   "key": "04_ZhuoYa_B08",
+   "first": 10,
+   "raw": 74,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B09",
+   "name": "飞挠",
+   "total": 37,
+   "kind": "浮110",
+   "at": [
+    14
+   ],
+   "body": "低姿挑颌",
+   "input": "蹲3",
+   "block": "-9",
+   "follow": "45\n中 16～19",
+   "damage": [
+    110
+   ],
+   "start": 3264,
+   "key": "04_ZhuoYa_B09",
+   "first": 14,
+   "raw": 110,
+   "links": [
+    "45"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "B10",
+   "name": "斜掌",
+   "total": 18,
+   "kind": "低46",
+   "at": [
+    8
+   ],
+   "body": "伏脚触靴",
+   "input": "蹲4",
+   "block": "+0",
+   "follow": "B11\n中 10～13",
+   "damage": [
+    46
+   ],
+   "start": 3302,
+   "key": "04_ZhuoYa_B10",
+   "first": 8,
+   "raw": 46,
+   "links": [
+    "B11"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B11",
+   "name": "泰压",
+   "total": 26,
+   "kind": "低74",
+   "at": [
+    11
+   ],
+   "body": "斜勾踝骨",
+   "input": "蹲5",
+   "block": "-3",
+   "follow": "24·40\n中 13～16",
+   "damage": [
+    74
+   ],
+   "start": 3321,
+   "key": "04_ZhuoYa_B11",
+   "first": 11,
+   "raw": 74,
+   "links": [
+    "24",
+    "40"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B12",
+   "name": "扑膝",
+   "total": 38,
+   "kind": "扫110",
+   "at": [
+    15
+   ],
+   "body": "横身扫足",
+   "input": "蹲6",
+   "block": "-9",
+   "follow": "—",
+   "damage": [
+    110
+   ],
+   "start": 3348,
+   "key": "04_ZhuoYa_B12",
+   "first": 15,
+   "raw": 110,
+   "links": []
+  },
+  {
+   "id": "B13",
+   "name": "穿风",
+   "total": 17,
+   "kind": "上46",
+   "at": [
+    7
+   ],
+   "body": "前爪掠肩",
+   "input": "跳1",
+   "block": "落",
+   "follow": "53\n中 9～12",
+   "damage": [
+    46
+   ],
+   "start": 3387,
+   "key": "04_ZhuoYa_B13",
+   "first": 7,
+   "raw": 46,
+   "links": [
+    "53"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "B14",
+   "name": "落山",
+   "total": 25,
+   "kind": "上74",
+   "at": [
+    10
+   ],
+   "body": "后掌劈下",
+   "input": "跳2",
+   "block": "落",
+   "follow": "54\n中 12～15",
+   "damage": [
+    74
+   ],
+   "start": 3405,
+   "key": "04_ZhuoYa_B14",
+   "first": 10,
+   "raw": 74,
+   "links": [
+    "54"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "B15",
+   "name": "扑进",
+   "total": 37,
+   "kind": "上110",
+   "at": [
+    14
+   ],
+   "body": "沉肩压顶",
+   "input": "跳3",
+   "block": "落",
+   "follow": "55\n中 16～19",
+   "damage": [
+    110
+   ],
+   "start": 3431,
+   "key": "04_ZhuoYa_B15",
+   "first": 14,
+   "raw": 110,
+   "links": [
+    "55"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "B16",
+   "name": "退林",
+   "total": 18,
+   "kind": "上46",
+   "at": [
+    8
+   ],
+   "body": "扑步提膝",
+   "input": "跳4",
+   "block": "落",
+   "follow": "56\n中 10～13",
+   "damage": [
+    46
+   ],
+   "start": 3469,
+   "key": "04_ZhuoYa_B16",
+   "first": 8,
+   "raw": 46,
+   "links": [
+    "56"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "B17",
+   "name": "拧臂",
+   "total": 26,
+   "kind": "上74",
+   "at": [
+    11
+   ],
+   "body": "伸腿穿胸",
+   "input": "跳5",
+   "block": "落",
+   "follow": "57\n中 13～16",
+   "damage": [
+    74
+   ],
+   "start": 3488,
+   "key": "04_ZhuoYa_B17",
+   "first": 11,
+   "raw": 74,
+   "links": [
+    "57"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "B18",
+   "name": "虎翻",
+   "total": 37,
+   "kind": "上110",
+   "at": [
+    14
+   ],
+   "body": "收胯落跟",
+   "input": "跳6",
+   "block": "落",
+   "follow": "58\n中 16～19",
+   "damage": [
+    110
+   ],
+   "start": 3515,
+   "key": "04_ZhuoYa_B18",
+   "first": 14,
+   "raw": 110,
+   "links": [
+    "58"
+   ],
+   "lo": 16,
+   "hi": 19
+  },
+  {
+   "id": "23",
+   "name": "迫掌",
+   "total": 33,
+   "kind": "中91",
+   "at": [
+    13
+   ],
+   "body": "屈爪，前掌抢步",
+   "input": "前1",
+   "block": "-8",
+   "follow": "38·45\n中 15～18",
+   "damage": [
+    91
+   ],
+   "start": 3553,
+   "key": "04_ZhuoYa_23",
+   "first": 13,
+   "raw": 91,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "24",
+   "name": "开路",
+   "total": 25,
+   "kind": "中98",
+   "at": [
+    8
+   ],
+   "body": "屈爪，前肘推胸",
+   "input": "前2",
+   "block": "-3",
+   "follow": "38·45\n中 10～13",
+   "damage": [
+    98
+   ],
+   "start": 3587,
+   "key": "04_ZhuoYa_24",
+   "first": 8,
+   "raw": 98,
+   "links": [
+    "38",
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "25",
+   "name": "咬肩",
+   "total": 27,
+   "kind": "上70",
+   "at": [
+    9
+   ],
+   "body": "屈爪，跨步劈肩",
+   "input": "前3",
+   "block": "-6",
+   "follow": "79\n中 11～14",
+   "damage": [
+    70
+   ],
+   "start": 3613,
+   "key": "04_ZhuoYa_25",
+   "first": 9,
+   "raw": 70,
+   "links": [
+    "79"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "26",
+   "name": "探腿",
+   "total": 29,
+   "kind": "低77",
+   "at": [
+    10
+   ],
+   "body": "屈爪，垫步切胫",
+   "input": "前4",
+   "block": "-7",
+   "follow": "40\n中 12～15",
+   "damage": [
+    77
+   ],
+   "start": 3641,
+   "key": "04_ZhuoYa_26",
+   "first": 10,
+   "raw": 77,
+   "links": [
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "27",
+   "name": "拦膝",
+   "total": 31,
+   "kind": "浮84",
+   "at": [
+    11
+   ],
+   "body": "屈爪，抬膝挑腹",
+   "input": "前5",
+   "block": "-8",
+   "follow": "45\n中 13～16",
+   "damage": [
+    84
+   ],
+   "start": 3671,
+   "key": "04_ZhuoYa_27",
+   "first": 11,
+   "raw": 84,
+   "links": [
+    "45"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "28",
+   "name": "跨山",
+   "total": 29,
+   "kind": "上91",
+   "at": [
+    12
+   ],
+   "body": "屈爪，越步压顶",
+   "input": "前6",
+   "block": "-5",
+   "follow": "83\n中 14～17",
+   "damage": [
+    91
+   ],
+   "start": 3703,
+   "key": "04_ZhuoYa_28",
+   "first": 12,
+   "raw": 91,
+   "links": [
+    "83"
+   ],
+   "lo": 14,
+   "hi": 17
+  },
+  {
+   "id": "29",
+   "name": "反爪",
+   "total": 31,
+   "kind": "中98",
+   "at": [
+    13
+   ],
+   "body": "屈爪，撤掌回点",
+   "input": "后1",
+   "block": "-4",
+   "follow": "38\n中 15～18",
+   "damage": [
+    98
+   ],
+   "start": 3733,
+   "key": "04_ZhuoYa_29",
+   "first": 13,
+   "raw": 98,
+   "links": [
+    "38"
+   ],
+   "lo": 15,
+   "hi": 18
+  },
+  {
+   "id": "30",
+   "name": "挡掌",
+   "total": 27,
+   "kind": "中70",
+   "at": [
+    8
+   ],
+   "body": "屈爪，后仰截胸",
+   "input": "后2",
+   "block": "-7",
+   "follow": "45\n中 10～13",
+   "damage": [
+    70
+   ],
+   "start": 3765,
+   "key": "04_ZhuoYa_30",
+   "first": 8,
+   "raw": 70,
+   "links": [
+    "45"
+   ],
+   "lo": 10,
+   "hi": 13
+  },
+  {
+   "id": "31",
+   "name": "捕空",
+   "total": 29,
+   "kind": "浮77",
+   "at": [
+    9
+   ],
+   "body": "屈爪，抬肘截跳",
+   "input": "后3",
+   "block": "-8",
+   "follow": "45\n中 11～14",
+   "damage": [
+    77
+   ],
+   "start": 3793,
+   "key": "04_ZhuoYa_31",
+   "first": 9,
+   "raw": 77,
+   "links": [
+    "45"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "32",
+   "name": "收腿",
+   "total": 27,
+   "kind": "低84",
+   "at": [
+    10
+   ],
+   "body": "屈爪，撤步点踝",
+   "input": "后4",
+   "block": "-5",
+   "follow": "40\n中 12～15",
+   "damage": [
+    84
+   ],
+   "start": 3823,
+   "key": "04_ZhuoYa_32",
+   "first": 10,
+   "raw": 84,
+   "links": [
+    "40"
+   ],
+   "lo": 12,
+   "hi": 15
+  },
+  {
+   "id": "33",
+   "name": "反膝",
+   "total": 29,
+   "kind": "中91",
+   "at": [
+    11
+   ],
+   "body": "屈爪，提膝拦路",
+   "input": "后5",
+   "block": "-6",
+   "follow": "38\n中 13～16",
+   "damage": [
+    91
+   ],
+   "start": 3851,
+   "key": "04_ZhuoYa_33",
+   "first": 11,
+   "raw": 91,
+   "links": [
+    "38"
+   ],
+   "lo": 13,
+   "hi": 16
+  },
+  {
+   "id": "34",
+   "name": "甩尾",
+   "total": 31,
+   "kind": "倒98",
+   "at": [
+    12
+   ],
+   "body": "屈爪，旋踵推远",
+   "input": "后6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 3881,
+   "key": "04_ZhuoYa_34",
+   "first": 12,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "35",
+   "name": "白牙",
+   "total": 36,
+   "kind": "弹70",
+   "at": [
+    14
+   ],
+   "body": "双爪缓推慢波",
+   "input": "236/1",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 3913,
+   "key": "04_ZhuoYa_35",
+   "first": 14,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "36",
+   "name": "灰牙",
+   "total": 36,
+   "kind": "弹77",
+   "at": [
+    14
+   ],
+   "body": "短步送中速波",
+   "input": "236/2",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 3950,
+   "key": "04_ZhuoYa_36",
+   "first": 14,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "37",
+   "name": "金牙",
+   "total": 36,
+   "kind": "弹84",
+   "at": [
+    14
+   ],
+   "body": "蹬地推快波",
+   "input": "236/3",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    84
+   ],
+   "start": 3987,
+   "key": "04_ZhuoYa_37",
+   "first": 14,
+   "raw": 84,
+   "links": []
+  },
+  {
+   "id": "38",
+   "name": "逐猎",
+   "total": 28,
+   "kind": "中91",
+   "at": [
+    9
+   ],
+   "body": "弓腰突掌追落点",
+   "input": "236/4",
+   "block": "-7",
+   "follow": "67·68·69·79·83\n中 11～15",
+   "damage": [
+    91
+   ],
+   "start": 4024,
+   "key": "04_ZhuoYa_38",
+   "first": 9,
+   "raw": 91,
+   "links": [
+    "67",
+    "68",
+    "69",
+    "79",
+    "83"
+   ],
+   "lo": 11,
+   "hi": 15
+  },
+  {
+   "id": "39",
+   "name": "跃杀",
+   "total": 39,
+   "kind": "上98",
+   "at": [
+    15
+   ],
+   "body": "双掌过顶扑下",
+   "input": "236/5",
+   "block": "-10",
+   "follow": "88\n中 17～20",
+   "damage": [
+    98
+   ],
+   "start": 4053,
+   "key": "04_ZhuoYa_39",
+   "first": 15,
+   "raw": 98,
+   "links": [
+    "88"
+   ],
+   "lo": 17,
+   "hi": 20
+  },
+  {
+   "id": "40",
+   "name": "伏剪",
+   "total": 29,
+   "kind": "扫70",
+   "at": [
+    12
+   ],
+   "body": "贴地旋转扫足",
+   "input": "236/6",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4093,
+   "key": "04_ZhuoYa_40",
+   "first": 12,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "41",
+   "name": "藏爪",
+   "total": 31,
+   "kind": "中77",
+   "at": [
+    13
+   ],
+   "body": "藏手短促击肋",
+   "input": "214/1",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4123,
+   "key": "04_ZhuoYa_41",
+   "first": 13,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "42",
+   "name": "返掌",
+   "total": 27,
+   "kind": "中84",
+   "at": [
+    8
+   ],
+   "body": "后掌翻打前肩",
+   "input": "214/2",
+   "block": "-7",
+   "follow": "70·71·72·79\n中 10～14",
+   "damage": [
+    84
+   ],
+   "start": 4155,
+   "key": "04_ZhuoYa_42",
+   "first": 8,
+   "raw": 84,
+   "links": [
+    "70",
+    "71",
+    "72",
+    "79"
+   ],
+   "lo": 10,
+   "hi": 14
+  },
+  {
+   "id": "43",
+   "name": "落爪",
+   "total": 29,
+   "kind": "上91",
+   "at": [
+    9
+   ],
+   "body": "双爪下扣前额",
+   "input": "214/3",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4183,
+   "key": "04_ZhuoYa_43",
+   "first": 9,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "44",
+   "name": "崩膝",
+   "total": 27,
+   "kind": "低98",
+   "at": [
+    10
+   ],
+   "body": "膝外侧撞胫",
+   "input": "214/4",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4213,
+   "key": "04_ZhuoYa_44",
+   "first": 10,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "45",
+   "name": "短升",
+   "total": 26,
+   "kind": "浮70",
+   "at": [
+    5
+   ],
+   "body": "原地前拳短升",
+   "input": "623/1",
+   "block": "-9",
+   "follow": "73·74·75·81·87\n中 7～11",
+   "damage": [
+    70
+   ],
+   "start": 4241,
+   "key": "04_ZhuoYa_45",
+   "first": 5,
+   "raw": 70,
+   "links": [
+    "73",
+    "74",
+    "75",
+    "81",
+    "87"
+   ],
+   "lo": 7,
+   "hi": 11
+  },
+  {
+   "id": "46",
+   "name": "中升",
+   "total": 36,
+   "kind": "浮77",
+   "at": [
+    8
+   ],
+   "body": "迈步后拳中升",
+   "input": "623/2",
+   "block": "-16",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4268,
+   "key": "04_ZhuoYa_46",
+   "first": 8,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "47",
+   "name": "猛升",
+   "total": 55,
+   "kind": "浮84",
+   "at": [
+    11,
+    15,
+    19
+   ],
+   "body": "蹬地重拳猛升¹",
+   "input": "623/3",
+   "block": "-24",
+   "follow": "—",
+   "damage": [
+    28,
+    28,
+    28
+   ],
+   "start": 4305,
+   "key": "04_ZhuoYa_47",
+   "first": 11,
+   "raw": 84,
+   "links": []
+  },
+  {
+   "id": "48",
+   "name": "横拍",
+   "total": 25,
+   "kind": "中91",
+   "at": [
+    8
+   ],
+   "body": "前掌横拍耳侧",
+   "input": "623/4",
+   "block": "-5",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4361,
+   "key": "04_ZhuoYa_48",
+   "first": 8,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "49",
+   "name": "撞膝",
+   "total": 27,
+   "kind": "中98",
+   "at": [
+    9
+   ],
+   "body": "抬膝撞向腹侧",
+   "input": "623/5",
+   "block": "-4",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4387,
+   "key": "04_ZhuoYa_49",
+   "first": 9,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "50",
+   "name": "破岩",
+   "total": 29,
+   "kind": "倒70",
+   "at": [
+    10
+   ],
+   "body": "掌根向下劈胸",
+   "input": "623/6",
+   "block": "-7",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4415,
+   "key": "04_ZhuoYa_50",
+   "first": 10,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "51",
+   "name": "扛肩",
+   "total": 39,
+   "kind": "投",
+   "at": [
+    10
+   ],
+   "body": "掌托腰背扛肩",
+   "input": "214/5",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4445,
+   "key": "04_ZhuoYa_51",
+   "first": 10,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "52",
+   "name": "翻岭",
+   "total": 41,
+   "kind": "投",
+   "at": [
+    12
+   ],
+   "body": "转身以髋为轴",
+   "input": "214/6",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4485,
+   "key": "04_ZhuoYa_52",
+   "first": 12,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "53",
+   "name": "掠爪",
+   "total": 28,
+   "kind": "上91",
+   "at": [
+    13
+   ],
+   "body": "屈爪，空掌向前",
+   "input": "空前1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4527,
+   "key": "04_ZhuoYa_53",
+   "first": 13,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "54",
+   "name": "斜掏",
+   "total": 23,
+   "kind": "上98",
+   "at": [
+    8
+   ],
+   "body": "屈爪，俯身穿拳",
+   "input": "空前2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4556,
+   "key": "04_ZhuoYa_54",
+   "first": 8,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "55",
+   "name": "压掌",
+   "total": 24,
+   "kind": "上70",
+   "at": [
+    9
+   ],
+   "body": "屈爪，双手劈顶",
+   "input": "空前3",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4580,
+   "key": "04_ZhuoYa_55",
+   "first": 9,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "56",
+   "name": "飞膝",
+   "total": 25,
+   "kind": "上77",
+   "at": [
+    10
+   ],
+   "body": "屈爪，空膝侧撞",
+   "input": "空前4",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4605,
+   "key": "04_ZhuoYa_56",
+   "first": 10,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "57",
+   "name": "旋足",
+   "total": 26,
+   "kind": "上84",
+   "at": [
+    11
+   ],
+   "body": "屈爪，拧髋横踢",
+   "input": "空前5",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    84
+   ],
+   "start": 4631,
+   "key": "04_ZhuoYa_57",
+   "first": 11,
+   "raw": 84,
+   "links": []
+  },
+  {
+   "id": "58",
+   "name": "坠石",
+   "total": 27,
+   "kind": "上91",
+   "at": [
+    12
+   ],
+   "body": "屈爪，踵部下压",
+   "input": "空前6",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4658,
+   "key": "04_ZhuoYa_58",
+   "first": 12,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "59",
+   "name": "亮爪",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "换支撑脚入裂牙",
+   "input": "22/1",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4686,
+   "key": "04_ZhuoYa_59",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "60",
+   "name": "潜伏",
+   "total": 17,
+   "kind": "势",
+   "at": [
+    8
+   ],
+   "body": "收手回伏牙",
+   "input": "22/2",
+   "block": "—",
+   "follow": "—",
+   "damage": [],
+   "start": 4704,
+   "key": "04_ZhuoYa_60",
+   "first": 8,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "61",
+   "name": "虎啸",
+   "total": 27,
+   "kind": "中77",
+   "at": [
+    9
+   ],
+   "body": "两爪平推震胸",
+   "input": "22/3",
+   "block": "-6",
+   "follow": "85\n中 11～14",
+   "damage": [
+    77
+   ],
+   "start": 4722,
+   "key": "04_ZhuoYa_61",
+   "first": 9,
+   "raw": 77,
+   "links": [
+    "85"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "62",
+   "name": "掠地",
+   "total": 27,
+   "kind": "浮84",
+   "at": [
+    8
+   ],
+   "body": "贴地冲后挑掌",
+   "input": "22/4",
+   "block": "-7",
+   "follow": "76·77·78·83\n中 10～14",
+   "damage": [
+    84
+   ],
+   "start": 4750,
+   "key": "04_ZhuoYa_62",
+   "first": 8,
+   "raw": 84,
+   "links": [
+    "76",
+    "77",
+    "78",
+    "83"
+   ],
+   "lo": 10,
+   "hi": 14
+  },
+  {
+   "id": "63",
+   "name": "扒地",
+   "total": 31,
+   "kind": "低91",
+   "at": [
+    11
+   ],
+   "body": "掌面擦地打踝",
+   "input": "22/5",
+   "block": "-8",
+   "follow": "—",
+   "damage": [
+    91
+   ],
+   "start": 4778,
+   "key": "04_ZhuoYa_63",
+   "first": 11,
+   "raw": 91,
+   "links": []
+  },
+  {
+   "id": "64",
+   "name": "掀山",
+   "total": 29,
+   "kind": "浮98",
+   "at": [
+    12
+   ],
+   "body": "后手掀胸起立",
+   "input": "22/6",
+   "block": "-3",
+   "follow": "—",
+   "damage": [
+    98
+   ],
+   "start": 4810,
+   "key": "04_ZhuoYa_64",
+   "first": 12,
+   "raw": 98,
+   "links": []
+  },
+  {
+   "id": "65",
+   "name": "退爪",
+   "total": 28,
+   "kind": "上70",
+   "at": [
+    13
+   ],
+   "body": "屈爪，翻肘护背",
+   "input": "空后1",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    70
+   ],
+   "start": 4840,
+   "key": "04_ZhuoYa_65",
+   "first": 13,
+   "raw": 70,
+   "links": []
+  },
+  {
+   "id": "66",
+   "name": "扭胯",
+   "total": 23,
+   "kind": "上77",
+   "at": [
+    8
+   ],
+   "body": "屈爪，回身收膝",
+   "input": "空后2",
+   "block": "落",
+   "follow": "—",
+   "damage": [
+    77
+   ],
+   "start": 4869,
+   "key": "04_ZhuoYa_66",
+   "first": 8,
+   "raw": 77,
+   "links": []
+  },
+  {
+   "id": "67",
+   "name": "贴咬",
+   "total": 21,
+   "kind": "中72",
+   "at": [
+    7
+   ],
+   "body": "短拳续压",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 4893,
+   "key": "04_ZhuoYa_67",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "79"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "68",
+   "name": "低猎",
+   "total": 27,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "矮身切踝",
+   "input": "接4",
+   "block": "-6",
+   "follow": "83\n中 11～14",
+   "damage": [
+    82
+   ],
+   "start": 4915,
+   "key": "04_ZhuoYa_68",
+   "first": 9,
+   "raw": 82,
+   "links": [
+    "83"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "69",
+   "name": "扑倒",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "转肩击倒",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 4943,
+   "key": "04_ZhuoYa_69",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "70",
+   "name": "连牙",
+   "total": 21,
+   "kind": "中72",
+   "at": [
+    7
+   ],
+   "body": "贴肘留人",
+   "input": "接1",
+   "block": "-2",
+   "follow": "83\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 4981,
+   "key": "04_ZhuoYa_70",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "83"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "71",
+   "name": "切步",
+   "total": 27,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "伸腿打低",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 5003,
+   "key": "04_ZhuoYa_71",
+   "first": 9,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "72",
+   "name": "越顶",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "抬手砸落",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 5031,
+   "key": "04_ZhuoYa_72",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "73",
+   "name": "再升",
+   "total": 21,
+   "kind": "浮72",
+   "at": [
+    7
+   ],
+   "body": "上挑续浮",
+   "input": "接1",
+   "block": "-2",
+   "follow": "87\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 5069,
+   "key": "04_ZhuoYa_73",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "87"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "74",
+   "name": "追膝",
+   "total": 27,
+   "kind": "中82",
+   "at": [
+    9
+   ],
+   "body": "飞膝追身",
+   "input": "接4",
+   "block": "-6",
+   "follow": "85\n中 11～14",
+   "damage": [
+    82
+   ],
+   "start": 5091,
+   "key": "04_ZhuoYa_74",
+   "first": 9,
+   "raw": 82,
+   "links": [
+    "85"
+   ],
+   "lo": 11,
+   "hi": 14
+  },
+  {
+   "id": "75",
+   "name": "砸落",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "下压落地",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 5119,
+   "key": "04_ZhuoYa_75",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "76",
+   "name": "扣喉",
+   "total": 21,
+   "kind": "中72",
+   "at": [
+    7
+   ],
+   "body": "扣肩后掌推远",
+   "input": "接1",
+   "block": "-2",
+   "follow": "79\n中 9～12",
+   "damage": [
+    72
+   ],
+   "start": 5157,
+   "key": "04_ZhuoYa_76",
+   "first": 7,
+   "raw": 72,
+   "links": [
+    "79"
+   ],
+   "lo": 9,
+   "hi": 12
+  },
+  {
+   "id": "77",
+   "name": "扫林脚",
+   "total": 27,
+   "kind": "低82",
+   "at": [
+    9
+   ],
+   "body": "蹭足破站",
+   "input": "接4",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    82
+   ],
+   "start": 5179,
+   "key": "04_ZhuoYa_77",
+   "first": 9,
+   "raw": 82,
+   "links": []
+  },
+  {
+   "id": "78",
+   "name": "下山",
+   "total": 37,
+   "kind": "倒115",
+   "at": [
+    12
+   ],
+   "body": "冲肩收尾",
+   "input": "接6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    115
+   ],
+   "start": 5207,
+   "key": "04_ZhuoYa_78",
+   "first": 12,
+   "raw": 115,
+   "links": []
+  },
+  {
+   "id": "79",
+   "name": "虎浪",
+   "total": 33,
+   "kind": "中130",
+   "at": [
+    9,
+    13
+   ],
+   "body": "两掌交叠推胸",
+   "input": "236合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    65,
+    65
+   ],
+   "start": 5245,
+   "key": "04_ZhuoYa_79",
+   "first": 9,
+   "raw": 130,
+   "links": []
+  },
+  {
+   "id": "80",
+   "name": "地裂",
+   "total": 35,
+   "kind": "扫136",
+   "at": [
+    11,
+    15
+   ],
+   "body": "伏身双扫",
+   "input": "214合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    68,
+    68
+   ],
+   "start": 5279,
+   "key": "04_ZhuoYa_80",
+   "first": 11,
+   "raw": 136,
+   "links": []
+  },
+  {
+   "id": "81",
+   "name": "天牙",
+   "total": 32,
+   "kind": "浮133",
+   "at": [
+    8,
+    12
+   ],
+   "body": "拳爪两段升",
+   "input": "623合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    66,
+    67
+   ],
+   "start": 5315,
+   "key": "04_ZhuoYa_81",
+   "first": 8,
+   "raw": 133,
+   "links": []
+  },
+  {
+   "id": "82",
+   "name": "退山",
+   "total": 27,
+   "kind": "中104",
+   "at": [
+    7
+   ],
+   "body": "沉身反掌",
+   "input": "22合",
+   "block": "-6",
+   "follow": "—",
+   "damage": [
+    104
+   ],
+   "start": 5348,
+   "key": "04_ZhuoYa_82",
+   "first": 7,
+   "raw": 104,
+   "links": []
+  },
+  {
+   "id": "83",
+   "name": "三峰",
+   "total": 50,
+   "kind": "中203",
+   "at": [
+    11,
+    17,
+    23
+   ],
+   "body": "三次矮升拳",
+   "input": "双前1",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    67,
+    67,
+    69
+   ],
+   "start": 5376,
+   "key": "04_ZhuoYa_83",
+   "first": 11,
+   "raw": 203,
+   "links": []
+  },
+  {
+   "id": "84",
+   "name": "散爪",
+   "total": 51,
+   "kind": "低208",
+   "at": [
+    12,
+    18,
+    24
+   ],
+   "body": "贴地三次扑击",
+   "input": "双后4",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    69,
+    69,
+    70
+   ],
+   "start": 5427,
+   "key": "04_ZhuoYa_84",
+   "first": 12,
+   "raw": 208,
+   "links": []
+  },
+  {
+   "id": "85",
+   "name": "双升",
+   "total": 58,
+   "kind": "中216",
+   "at": [
+    13,
+    19,
+    25,
+    31
+   ],
+   "body": "两次升拳各两击",
+   "input": "双前3",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    54,
+    54,
+    54,
+    54
+   ],
+   "start": 5479,
+   "key": "04_ZhuoYa_85",
+   "first": 13,
+   "raw": 216,
+   "links": []
+  },
+  {
+   "id": "86",
+   "name": "猎场",
+   "total": 53,
+   "kind": "倒225",
+   "at": [
+    14,
+    20,
+    26
+   ],
+   "body": "追身落爪压倒",
+   "input": "双后6",
+   "block": "-11",
+   "follow": "—",
+   "damage": [
+    75,
+    75,
+    75
+   ],
+   "start": 5538,
+   "key": "04_ZhuoYa_86",
+   "first": 14,
+   "raw": 225,
+   "links": []
+  },
+  {
+   "id": "87",
+   "name": "苍牙贯海",
+   "total": 69,
+   "kind": "弹327",
+   "at": [
+    10,
+    16,
+    22,
+    28,
+    34
+   ],
+   "body": "贯穿波五段推远",
+   "input": "双前合",
+   "block": "距",
+   "follow": "—",
+   "damage": [
+    65,
+    65,
+    65,
+    65,
+    67
+   ],
+   "start": 5592,
+   "key": "04_ZhuoYa_87",
+   "first": 10,
+   "raw": 327,
+   "links": []
+  },
+  {
+   "id": "88",
+   "name": "群峰叠起",
+   "total": 77,
+   "kind": "倒352",
+   "at": [
+    12,
+    18,
+    24,
+    30,
+    36,
+    42
+   ],
+   "body": "中升前追",
+   "input": "双后合",
+   "block": "-19",
+   "follow": "—",
+   "damage": [
+    58,
+    58,
+    58,
+    58,
+    58,
+    62
+   ],
+   "start": 5662,
+   "key": "04_ZhuoYa_88",
+   "first": 12,
+   "raw": 352,
+   "links": []
+  },
+  {
+   "id": "C21",
+   "name": "挽爪推离",
+   "total": 35,
+   "kind": "确认",
+   "at": [
+    17
+   ],
+   "body": "前掌压腕后推",
+   "landing": "前 1.2",
+   "damage": [
+    108
+   ],
+   "distance": 0.85,
+   "start": 5740,
+   "key": "04_ZhuoYa_C21",
+   "first": 17,
+   "raw": 108,
+   "links": []
+  },
+  {
+   "id": "E21",
+   "name": "沉腕抽离",
+   "total": 18,
+   "kind": "拆投",
+   "at": [],
+   "body": "E21 沉腕抽离\n18 帧",
+   "start": 5776,
+   "key": "04_ZhuoYa_E21",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C22",
+   "name": "背身掷出",
+   "total": 40,
+   "kind": "确认",
+   "at": [
+    21
+   ],
+   "body": "跨步扳肩后送",
+   "landing": "换 1.1",
+   "damage": [
+    126
+   ],
+   "distance": 0.8,
+   "start": 5795,
+   "key": "04_ZhuoYa_C22",
+   "first": 21,
+   "raw": 126,
+   "links": []
+  },
+  {
+   "id": "E22",
+   "name": "侧身拆肘",
+   "total": 20,
+   "kind": "拆投",
+   "at": [],
+   "body": "E22 侧身拆肘\n20 帧",
+   "start": 5836,
+   "key": "04_ZhuoYa_E22",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C51",
+   "name": "扛肩落石",
+   "total": 45,
+   "kind": "确认",
+   "at": [
+    25
+   ],
+   "body": "掌托腰背扛肩",
+   "landing": "前 1.6",
+   "damage": [
+    144
+   ],
+   "distance": 1.05,
+   "start": 5857,
+   "key": "04_ZhuoYa_C51",
+   "first": 25,
+   "raw": 144,
+   "links": []
+  },
+  {
+   "id": "E51",
+   "name": "双手抵肩滑落",
+   "total": 22,
+   "kind": "拆投",
+   "at": [],
+   "body": "E51 双手抵肩滑落\n22 帧",
+   "start": 5903,
+   "key": "04_ZhuoYa_E51",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "C52",
+   "name": "反腰翻岭",
+   "total": 50,
+   "kind": "确认",
+   "at": [
+    29
+   ],
+   "body": "转身以髋为轴",
+   "landing": "换 1.4",
+   "damage": [
+    162
+   ],
+   "distance": 0.95,
+   "start": 5926,
+   "key": "04_ZhuoYa_C52",
+   "first": 29,
+   "raw": 162,
+   "links": []
+  },
+  {
+   "id": "E52",
+   "name": "双脚踏地挣开",
+   "total": 24,
+   "kind": "拆投",
+   "at": [],
+   "body": "E52 双脚踏地挣开\n24 帧",
+   "start": 5977,
+   "key": "04_ZhuoYa_E52",
+   "first": 0,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C21",
+   "name": "受投 · 夹肘推离",
+   "total": 36,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "两腕合在肘外",
+   "start": 6002,
+   "key": "04_ZhuoYa_V00C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C22",
+   "name": "受投 · 抓腕转背",
+   "total": 41,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "右掌扣肘跨脚",
+   "start": 6039,
+   "key": "04_ZhuoYa_V00C22",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C51",
+   "name": "受投 · 绳圈兜腰",
+   "total": 46,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "双臂合腰屈膝起身",
+   "start": 6081,
+   "key": "04_ZhuoYa_V00C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V00C52",
+   "name": "受投 · 钟口压肩",
+   "total": 51,
+   "at": [
+    30
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "前肩接腹旋半周",
+   "start": 6128,
+   "key": "04_ZhuoYa_V00C52",
+   "first": 30,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C21",
+   "name": "受投 · 挽袖推开",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "扣袖后前推",
+   "start": 6180,
+   "key": "04_ZhuoYa_V01C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C22",
+   "name": "受投 · 扯肩背送",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨过前脚转髋",
+   "start": 6216,
+   "key": "04_ZhuoYa_V01C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C51",
+   "name": "受投 · 夹腰抬砧",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "屈膝托腰抬至胸口",
+   "start": 6257,
+   "key": "04_ZhuoYa_V01C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V01C52",
+   "name": "受投 · 揽臂翻炉",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背贴肋侧转肩",
+   "start": 6303,
+   "key": "04_ZhuoYa_V01C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C21",
+   "name": "受投 · 搭肩急停",
+   "total": 33,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "手掌搭肩顺势推离",
+   "start": 6354,
+   "key": "04_ZhuoYa_V02C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C22",
+   "name": "受投 · 牵腕折返",
+   "total": 38,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "贴臂绕到侧后",
+   "start": 6388,
+   "key": "04_ZhuoYa_V02C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C51",
+   "name": "受投 · 扣腰滑行",
+   "total": 43,
+   "at": [
+    23
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰滑行两步",
+   "start": 6427,
+   "key": "04_ZhuoYa_V02C51",
+   "first": 23,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V02C52",
+   "name": "受投 · 穿步回抛",
+   "total": 48,
+   "at": [
+    27
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "跨过外脚翻肩",
+   "start": 6471,
+   "key": "04_ZhuoYa_V02C52",
+   "first": 27,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C21",
+   "name": "受投 · 绊膝送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "脚尖绊膝推肩",
+   "start": 6520,
+   "key": "04_ZhuoYa_V03C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C22",
+   "name": "受投 · 绕背引摔",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "手腕牵引转腰",
+   "start": 6555,
+   "key": "04_ZhuoYa_V03C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C51",
+   "name": "受投 · 双腿锁腕",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "髋侧夹住上臂",
+   "start": 6595,
+   "key": "04_ZhuoYa_V03C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V03C52",
+   "name": "受投 · 肩上回轮",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "借肩旋身带倒",
+   "start": 6640,
+   "key": "04_ZhuoYa_V03C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C21",
+   "name": "受投 · 挽爪推离",
+   "total": 35,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "前掌压腕后推",
+   "start": 6690,
+   "key": "04_ZhuoYa_V04C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C22",
+   "name": "受投 · 背身掷出",
+   "total": 40,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "跨步扳肩后送",
+   "start": 6726,
+   "key": "04_ZhuoYa_V04C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C51",
+   "name": "受投 · 扛肩落石",
+   "total": 45,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "掌托腰背扛肩",
+   "start": 6767,
+   "key": "04_ZhuoYa_V04C51",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V04C52",
+   "name": "受投 · 反腰翻岭",
+   "total": 50,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "转身以髋为轴",
+   "start": 6813,
+   "key": "04_ZhuoYa_V04C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C21",
+   "name": "受投 · 引肘送客",
+   "total": 34,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "前 1.2",
+   "body": "左掌托肘右掌送背",
+   "start": 6864,
+   "key": "04_ZhuoYa_V05C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C22",
+   "name": "受投 · 转肩过渡",
+   "total": 39,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换 1.1",
+   "body": "撤前脚牵腕转肩",
+   "start": 6899,
+   "key": "04_ZhuoYa_V05C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C51",
+   "name": "受投 · 绕腰借潮",
+   "total": 44,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "前 1.6",
+   "body": "贴腰绕步向前托",
+   "start": 6939,
+   "key": "04_ZhuoYa_V05C51",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V05C52",
+   "name": "受投 · 回身渡岸",
+   "total": 49,
+   "at": [
+    28
+   ],
+   "kind": "受投",
+   "landing": "换 1.4",
+   "body": "背向来势牵臂过肩",
+   "start": 6984,
+   "key": "04_ZhuoYa_V05C52",
+   "first": 28,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C21",
+   "name": "受投 · 抵舷",
+   "total": 43,
+   "at": [
+    17
+   ],
+   "kind": "受投",
+   "landing": "前方一身",
+   "body": "推胸落膝",
+   "start": 7034,
+   "key": "04_ZhuoYa_V06C21",
+   "first": 17,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C22",
+   "name": "受投 · 出港",
+   "total": 46,
+   "at": [
+    21
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "左肩背弓",
+   "start": 7078,
+   "key": "04_ZhuoYa_V06C22",
+   "first": 21,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C51",
+   "name": "受投 · 落锚",
+   "total": 55,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抬腰转半圈",
+   "start": 7125,
+   "key": "04_ZhuoYa_V06C51",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V06C52",
+   "name": "受投 · 归坞",
+   "total": 61,
+   "at": [
+    29
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "拧腰过双肩",
+   "start": 7181,
+   "key": "04_ZhuoYa_V06C52",
+   "first": 29,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C21",
+   "name": "受投 · 顺风",
+   "total": 40,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "拉腕踩住伞柄",
+   "start": 7243,
+   "key": "04_ZhuoYa_V07C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C22",
+   "name": "受投 · 灯背",
+   "total": 43,
+   "at": [
+    19
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肩背抵住伞轴",
+   "start": 7284,
+   "key": "04_ZhuoYa_V07C22",
+   "first": 19,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C51",
+   "name": "受投 · 折篷",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "膝顶接翻腕",
+   "start": 7328,
+   "key": "04_ZhuoYa_V07C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V07C52",
+   "name": "受投 · 廊雨",
+   "total": 52,
+   "at": [
+    24
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "伞面转出半圆",
+   "start": 7377,
+   "key": "04_ZhuoYa_V07C52",
+   "first": 24,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C21",
+   "name": "受投 · 抛索",
+   "total": 38,
+   "at": [
+    15
+   ],
+   "kind": "受投",
+   "landing": "原侧两身",
+   "body": "抓肘向前弓身",
+   "start": 7430,
+   "key": "04_ZhuoYa_V08C21",
+   "first": 15,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C22",
+   "name": "受投 · 离船",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "肋后托起轻抛",
+   "start": 7469,
+   "key": "04_ZhuoYa_V08C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C51",
+   "name": "受投 · 上岸",
+   "total": 46,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "抱腰再拉过膝",
+   "start": 7511,
+   "key": "04_ZhuoYa_V08C51",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V08C52",
+   "name": "受投 · 送风",
+   "total": 53,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "起跳后翻摔落",
+   "start": 7558,
+   "key": "04_ZhuoYa_V08C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C21",
+   "name": "受投 · 平摊",
+   "total": 41,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "翻转半幅卷轴",
+   "start": 7612,
+   "key": "04_ZhuoYa_V09C21",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C22",
+   "name": "受投 · 反拓",
+   "total": 44,
+   "at": [
+    20
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "图筒抵背旋身",
+   "start": 7654,
+   "key": "04_ZhuoYa_V09C22",
+   "first": 20,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C51",
+   "name": "受投 · 归标",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "标侧两身",
+   "body": "推肘向标侧抛",
+   "start": 7699,
+   "key": "04_ZhuoYa_V09C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V09C52",
+   "name": "受投 · 压印",
+   "total": 54,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "合卷压在胸口",
+   "start": 7748,
+   "key": "04_ZhuoYa_V09C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C21",
+   "name": "受投 · 紧固",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "扭回前轮向前推",
+   "start": 7803,
+   "key": "04_ZhuoYa_V10C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C22",
+   "name": "受投 · 换向",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "提过腰线甩落",
+   "start": 7843,
+   "key": "04_ZhuoYa_V10C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C51",
+   "name": "受投 · 卸载",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "压肘过膝排热",
+   "start": 7886,
+   "key": "04_ZhuoYa_V10C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V10C52",
+   "name": "受投 · 冲出",
+   "total": 52,
+   "at": [
+    26
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "后转半圈击背",
+   "start": 7935,
+   "key": "04_ZhuoYa_V10C52",
+   "first": 26,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C21",
+   "name": "受投 · 错步",
+   "total": 39,
+   "at": [
+    16
+   ],
+   "kind": "受投",
+   "landing": "原侧一身",
+   "body": "交腕绊腿向前送",
+   "start": 7988,
+   "key": "04_ZhuoYa_V11C21",
+   "first": 16,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C22",
+   "name": "受投 · 反敲",
+   "total": 42,
+   "at": [
+    18
+   ],
+   "kind": "受投",
+   "landing": "换边一身",
+   "body": "弯腰以背上抛",
+   "start": 8028,
+   "key": "04_ZhuoYa_V11C22",
+   "first": 18,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C51",
+   "name": "受投 · 入水",
+   "total": 48,
+   "at": [
+    22
+   ],
+   "kind": "受投",
+   "landing": "原侧半身",
+   "body": "踩肩顶膝转落",
+   "start": 8071,
+   "key": "04_ZhuoYa_V11C51",
+   "first": 22,
+   "raw": 0,
+   "links": []
+  },
+  {
+   "id": "V11C52",
+   "name": "受投 · 换舟",
+   "total": 51,
+   "at": [
+    25
+   ],
+   "kind": "受投",
+   "landing": "换边两身",
+   "body": "甩向后侧补一响",
+   "start": 8120,
+   "key": "04_ZhuoYa_V11C52",
+   "first": 25,
+   "raw": 0,
+   "links": []
+  }
+ ],
+ "name": "琢牙",
+ "characterName": "Mike",
+ "stanceA": "伏牙",
+ "stanceB": "裂牙",
+ "gauge": "锐意",
+ "hp": 1010,
+ "forward": 8.2,
+ "back": 6.6,
+ "jump": 38,
+ "weight": 285,
+ "jumpForward": 14,
+ "jumpBack": 10,
+ "takeoff": 4,
+ "land": 6,
+ "air": 3,
+ "executionTiming": 0.28,
+ "notes": [
+  "虎掌收在鼻吻下，肘靠肋。轻升拳留在原地，适合打正上方。|前爪探出，脊背拉长。重升向前多追 0.25 身，落地多停 5 帧。|骗出重升再后退。若他只肯放慢弹，贴着弹尾前走，迫使他先交升拳。|0／3|45～47 第一次击中空中对手加一，地面反击命中再加一，两条件每招最多取一。|62 花一层，低肩冲至目标前 0.5 身，F8 掌根挑胸，能追一次浮空。|三道爪痕逐条发亮。出升拳时尾端毛束后甩，落地必须有清楚的蹲伏。",
+  "35～37 同在 F14 生成，速度每帧 0.06／0.10／0.15 身，共限一枚。45～47 上升高度为 0.45／0.85／1.30 身。升拳无全身无敌。|45 对空成功后接 73 只追一次，落地前不能再升。83 三段前进由脚底带身，87 为五段贯穿波，88 按三次起落组织。|38@中 42@中 45@中 62@中"
+ ],
+ "branches": [
+  [
+   "前招",
+   "开放条件",
+   "接 1",
+   "接 4",
+   "接 6"
+  ],
+  [
+   "38 逐猎",
+   "末击中 F11～15",
+   "67 贴咬",
+   "68 低猎",
+   "69 扑倒"
+  ],
+  [
+   "42 返掌",
+   "末击中 F10～14",
+   "70 连牙",
+   "71 切步",
+   "72 越顶"
+  ],
+  [
+   "45 短升",
+   "末击中 F7～11",
+   "73 再升",
+   "74 追膝",
+   "75 砸落"
+  ],
+  [
+   "62 掠地",
+   "末击中 F10～14",
+   "76 扣喉",
+   "77 扫林脚",
+   "78 下山"
+  ]
+ ],
+ "checks": [
+  [
+   "条件",
+   "操作",
+   "预期"
+  ],
+  [
+   "锐意不足",
+   "清空资源，再按 22/4",
+   "拒绝 62，不改架，不吞下次普通腿。"
+  ],
+  [
+   "首击被防",
+   "令木桩蹲防 A10，再按蹲 5",
+   "硬直未结束不得取消。恢复后独立出招另记。"
+  ],
+  [
+   "专项",
+   "45 对空后连续两次追升",
+   "第二次拒绝，落地后重置。"
+  ]
+ ]
+}

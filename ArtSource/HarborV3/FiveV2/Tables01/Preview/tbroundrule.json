@@ -1,0 +1,42 @@
+[
+  {
+    "config_guid": "4120f6edaf1b99241ada749c9cad9205",
+    "config_name": "Config_2D_Fighter",
+    "total_rounds": 3,
+    "has_timer": true,
+    "timer_seconds": 99,
+    "timer_speed_percent": 100
+  },
+  {
+    "config_guid": "d529923815552c24bb50e56763e571ee",
+    "config_name": "Config_2D_Fighter_Basic",
+    "total_rounds": 3,
+    "has_timer": true,
+    "timer_seconds": 99,
+    "timer_speed_percent": 100
+  },
+  {
+    "config_guid": "6658258e2d94bac4c843b490f9e1492b",
+    "config_name": "Config_3D_Arena",
+    "total_rounds": 3,
+    "has_timer": true,
+    "timer_seconds": 99,
+    "timer_speed_percent": 100
+  },
+  {
+    "config_guid": "ac4cefb9aebe4804d95758e685976738",
+    "config_name": "Config_3D_Fighter_T1",
+    "total_rounds": 3,
+    "has_timer": true,
+    "timer_seconds": 99,
+    "timer_speed_percent": 100
+  },
+  {
+    "config_guid": "a2ccf44f26f118f4393b4ea73b4ababa",
+    "config_name": "Config_3D_Fighter_T2",
+    "total_rounds": 3,
+    "has_timer": true,
+    "timer_seconds": 99,
+    "timer_speed_percent": 100
+  }
+]

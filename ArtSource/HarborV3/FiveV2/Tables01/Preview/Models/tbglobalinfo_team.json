@@ -1,0 +1,200 @@
+[
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[0].teams[0]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "3",
+    "v_teamName": "Team 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[0].teams[1]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "3",
+    "v_teamName": "Team 2",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[1].teams[0]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "2",
+    "v_teamName": "Team 1",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[1].teams[1]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "2",
+    "v_teamName": "Team 2",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[2].teams[0]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "2",
+    "v_teamName": "Team 1",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[2].teams[1]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "1",
+    "v_teamName": "Team 2",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[3].teams[0]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "3",
+    "v_teamName": "Team 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "4120f6edaf1b99241ada749c9cad9205",
+    "slot": "teamModes[3].teams[1]",
+    "title": "Config_2D_Fighter",
+    "v_characters": "1",
+    "v_teamName": "Team 2",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[0].teams[0]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "3",
+    "v_teamName": "Team 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[0].teams[1]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "3",
+    "v_teamName": "Team 2",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[1].teams[0]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "2",
+    "v_teamName": "Team 1",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[1].teams[1]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "2",
+    "v_teamName": "Team 2",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[2].teams[0]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "2",
+    "v_teamName": "Team 1",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[2].teams[1]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "1",
+    "v_teamName": "Team 2",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[3].teams[0]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "3",
+    "v_teamName": "Team 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "d529923815552c24bb50e56763e571ee",
+    "slot": "teamModes[3].teams[1]",
+    "title": "Config_2D_Fighter_Basic",
+    "v_characters": "1",
+    "v_teamName": "Team 2",
+    "v_teamType": "AllActive",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "6658258e2d94bac4c843b490f9e1492b",
+    "slot": "teamModes[0].teams[0]",
+    "title": "Config_3D_Arena",
+    "v_characters": "2",
+    "v_teamName": "Player 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": true
+  },
+  {
+    "owner": "6658258e2d94bac4c843b490f9e1492b",
+    "slot": "teamModes[0].teams[1]",
+    "title": "Config_3D_Arena",
+    "v_characters": "2",
+    "v_teamName": "Player 2",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "ac4cefb9aebe4804d95758e685976738",
+    "slot": "teamModes[0].teams[0]",
+    "title": "Config_3D_Fighter_T1",
+    "v_characters": "2",
+    "v_teamName": "Player 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": true
+  },
+  {
+    "owner": "ac4cefb9aebe4804d95758e685976738",
+    "slot": "teamModes[0].teams[1]",
+    "title": "Config_3D_Fighter_T1",
+    "v_characters": "2",
+    "v_teamName": "Player 2",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  },
+  {
+    "owner": "a2ccf44f26f118f4393b4ea73b4ababa",
+    "slot": "teamModes[0].teams[0]",
+    "title": "Config_3D_Fighter_T2",
+    "v_characters": "2",
+    "v_teamName": "Player 1",
+    "v_teamType": "Tag",
+    "v_charactersToggle": true
+  },
+  {
+    "owner": "a2ccf44f26f118f4393b4ea73b4ababa",
+    "slot": "teamModes[0].teams[1]",
+    "title": "Config_3D_Fighter_T2",
+    "v_characters": "2",
+    "v_teamName": "Player 2",
+    "v_teamType": "Tag",
+    "v_charactersToggle": false
+  }
+]

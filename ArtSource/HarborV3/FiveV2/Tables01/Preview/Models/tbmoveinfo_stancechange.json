@@ -1,0 +1,100 @@
+[
+  {
+    "owner": "2875ba2b82ba4414684bdca9090da7d4",
+    "slot": "stanceChanges[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "7650b9de3fc799149a362115ad435c3e",
+    "slot": "stanceChanges[0]",
+    "title": "Stand_Super_E12",
+    "v_castingFrame": 0,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "5e23e2522cdd0b6d32197a437ea387cd",
+    "slot": "stanceChanges[0]",
+    "title": "LanShan_59",
+    "v_castingFrame": 6,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "d706ac5111ccdbf1dae86e130ea53db2",
+    "slot": "stanceChanges[0]",
+    "title": "LanShan_60",
+    "v_castingFrame": 5,
+    "v_newStance": "Stance1"
+  },
+  {
+    "owner": "c4f0b13bf693184a63b3b1292af17172",
+    "slot": "stanceChanges[0]",
+    "title": "TingYu_59",
+    "v_castingFrame": 5,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "9fe4641c25be2a19782d187519668f8a",
+    "slot": "stanceChanges[0]",
+    "title": "TingYu_60",
+    "v_castingFrame": 4,
+    "v_newStance": "Stance1"
+  },
+  {
+    "owner": "d825bd543a0d61226be484c231065d5f",
+    "slot": "stanceChanges[0]",
+    "title": "ZhuOu_59",
+    "v_castingFrame": 5,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "435e776f14fe277e1bbe44b023a80aa9",
+    "slot": "stanceChanges[0]",
+    "title": "ZhuOu_60",
+    "v_castingFrame": 4,
+    "v_newStance": "Stance1"
+  },
+  {
+    "owner": "12c9b3b059e40237fbbaab77b178b662",
+    "slot": "stanceChanges[0]",
+    "title": "MoChao_59",
+    "v_castingFrame": 6,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "093efd4f4b0099319e3b90c286fa2d2a",
+    "slot": "stanceChanges[0]",
+    "title": "MoChao_60",
+    "v_castingFrame": 4,
+    "v_newStance": "Stance1"
+  },
+  {
+    "owner": "890b45c0e5b10bb4edb8f8b0f2311ac3",
+    "slot": "stanceChanges[0]",
+    "title": "ChiLun_59",
+    "v_castingFrame": 5,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "b1145ab4d98726752b00ee2f226bf6d6",
+    "slot": "stanceChanges[0]",
+    "title": "ChiLun_60",
+    "v_castingFrame": 4,
+    "v_newStance": "Stance1"
+  },
+  {
+    "owner": "662a41d1d1905b7084ea326b69f9e462",
+    "slot": "stanceChanges[0]",
+    "title": "ShuangPai_59",
+    "v_castingFrame": 5,
+    "v_newStance": "Stance2"
+  },
+  {
+    "owner": "123498842c8f16fd2401942b43dfd6dc",
+    "slot": "stanceChanges[0]",
+    "title": "ShuangPai_60",
+    "v_castingFrame": 4,
+    "v_newStance": "Stance1"
+  }
+]

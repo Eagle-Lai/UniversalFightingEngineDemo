@@ -1,0 +1,970 @@
+[
+  {
+    "owner": "76f06be464c4abe4481ca1c83aa8a675",
+    "slot": "soundEffects[0]",
+    "title": "Fireball_DF2",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "1b703d0a49b01f244a8999f925ee7a57",
+    "slot": "soundEffects[0]",
+    "title": "Stand_N1",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "12e6dfcaa24064744b647750078f2dc8",
+    "slot": "soundEffects[0]",
+    "title": "Stand_N2",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "54a0354c564f5e14182ad4d158414961",
+    "slot": "soundEffects[0]",
+    "title": "DashBack",
+    "v_castingFrame": 0,
+    "v_sounds": "e49eb8fd2bdc27b49905d2c8c91c5058:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "4299973af825880468a12dbb0638e424",
+    "slot": "soundEffects[0]",
+    "title": "DashForward",
+    "v_castingFrame": 0,
+    "v_sounds": "f4ae1dd5469058c4b85cea0472c780ae:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "d8c6f26a92c1051468eb9f2e5e54fb1e",
+    "slot": "soundEffects[0]",
+    "title": "HouyokuSen",
+    "v_castingFrame": 10,
+    "v_sounds": "5488786b19288f2449ee79f430633eaa:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a1dcede3ea039844a952770ab0eb3427",
+    "slot": "soundEffects[0]",
+    "title": "Hyakuretsukyaku",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a1dcede3ea039844a952770ab0eb3427",
+    "slot": "soundEffects[1]",
+    "title": "Hyakuretsukyaku",
+    "v_castingFrame": 9,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a1dcede3ea039844a952770ab0eb3427",
+    "slot": "soundEffects[2]",
+    "title": "Hyakuretsukyaku",
+    "v_castingFrame": 18,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a1dcede3ea039844a952770ab0eb3427",
+    "slot": "soundEffects[3]",
+    "title": "Hyakuretsukyaku",
+    "v_castingFrame": 27,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f5472965b5719af41a37659ad706b6e6",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "9eccffeb955f71f48a849935777a5910",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "cc6341b01b5d9444eb24dfdbbb0fd90e",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "45b37c7ec11226d419c8bd792ae68276",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "709b9a314dc3f4949aeb580ba9805450",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "d44a5e3cca20413419dbdc311f27085f",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f0a77471119367b42b4c2375dea36ce5",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "73e74a565e3202b4aae0dfa41fd89589",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a8eb6fa1cf94378458a2273f1be8a1e6",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "bdca09a5d2670f942b5a8d8592848ae4",
+    "slot": "soundEffects[0]",
+    "title": "Outro",
+    "v_castingFrame": 5,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "05ff3182617f65c41b342ebf9e4993c8",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "5ac39a179ba79e54c858bfc1b0f99f00",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "bdfd93bb315dbe94daf31baf773a2951",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "618f032560049d843943ce227a2433d2",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "10f89971393404e439529a4a8ce56e1a",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "93c9cc6d3ecc6444b88843ad12442065",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "8492b50cf14a460419e40836a91345fe",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingHeavy",
+    "v_castingFrame": 7,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6ce84abc9a49a294d88f6774141d8e68",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "cb7193b2c1b3e584b9365774fec5c4e5",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "39b2646b1ec5cbf41ac71a8cf5e80697",
+    "slot": "soundEffects[0]",
+    "title": "SpinningOrb",
+    "v_castingFrame": 0,
+    "v_sounds": "b5a3e342768b0d64d94a8d84656798d8:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "bae9635c3cc5d2041b80afe7dc1628a3",
+    "slot": "soundEffects[0]",
+    "title": "Assist_Enter_Super",
+    "v_castingFrame": 0,
+    "v_sounds": "f4ae1dd5469058c4b85cea0472c780ae:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "81c326b65dafe2f4d872e527080ac60f",
+    "slot": "soundEffects[0]",
+    "title": "DashBack",
+    "v_castingFrame": 0,
+    "v_sounds": "e49eb8fd2bdc27b49905d2c8c91c5058:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "1aab869987c969a46ac23a0b7b77200d",
+    "slot": "soundEffects[0]",
+    "title": "DashForward",
+    "v_castingFrame": 0,
+    "v_sounds": "f4ae1dd5469058c4b85cea0472c780ae:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "b27d4e6a2973c1a47a13969a087e1eff",
+    "slot": "soundEffects[0]",
+    "title": "DragonPunchHeavy",
+    "v_castingFrame": 10,
+    "v_sounds": "7098083a20689cf48ba766f8921b945f:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "fc9a298c598c2444a8c17295d747ee8f",
+    "slot": "soundEffects[0]",
+    "title": "DragonPunchLight",
+    "v_castingFrame": 10,
+    "v_sounds": "7098083a20689cf48ba766f8921b945f:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f19a4a004a16491468eae2f9f9f88a94",
+    "slot": "soundEffects[0]",
+    "title": "DragonPunchMedium",
+    "v_castingFrame": 10,
+    "v_sounds": "7098083a20689cf48ba766f8921b945f:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "cccdfa34dc64a614193a8ff42a3fc2c8",
+    "slot": "soundEffects[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "de8dde9577183694392943cef9177423:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6713053791658224b9ba2423839bb21e",
+    "slot": "soundEffects[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_sounds": "de8dde9577183694392943cef9177423:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "5444367db5d545d47868869e1a091fcd",
+    "slot": "soundEffects[0]",
+    "title": "FireBallMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "de8dde9577183694392943cef9177423:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "9cb851c27962c8b43870657dda5df7bd",
+    "slot": "soundEffects[0]",
+    "title": "Intro",
+    "v_castingFrame": 5,
+    "v_sounds": "430077dd4839f4b4d867c8907b05492f:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f30269e9de637b34fbf45bd2cbd84956",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "8dd79d0a977be244c8bd9b676e80ab2b",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "26e599fdf78444d4ba781afd2fa8db08",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "d3ebd5ef24f1d814597977202f3af354",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "335995f662513be4db2a80da321d11bb",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "99deee52ff346964d8eb2f2d75f6abc3",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "37ef3a67cfb6104478f9ab91b5706804",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "46fca648e5ee8d245b899c8d88f1ea65",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "dfb09fc449cbab64780b2da4b8545e05",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "8c986580fbdc05e41b5171055f8baf72",
+    "slot": "soundEffects[0]",
+    "title": "MetsuShoryuken",
+    "v_castingFrame": 10,
+    "v_sounds": "7098083a20689cf48ba766f8921b945f:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "db8d4bad01e6c7244938c0ca6f7283bb",
+    "slot": "soundEffects[0]",
+    "title": "Outro",
+    "v_castingFrame": 5,
+    "v_sounds": "44a3d107d9991c2418abf6be4b4b52a3:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a421cbfbf03bd364fa9167deacb5cf15",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "4d80ab1cc8febbb4fa580177e6a1370a",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "ea6726902b0fe4043a93cb0944fc410e",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6877ee9e773effa4680248b55c2c0963",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "5043e374edf5c6a4bbcaeb689edc7834",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6a49f38ab0f4b23428bb0d5a8662904f",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6566a5cb98f31ae429bba765eef44729",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "d3f176657e651e543bc4b8dd16c2291e",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "2200eb3c44e8d124e95f20d6a4e1a005",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingMedium",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "a1c40a7517d836b45ad094cf9a454b8a",
+    "slot": "soundEffects[0]",
+    "title": "Shinryuken",
+    "v_castingFrame": 10,
+    "v_sounds": "7098083a20689cf48ba766f8921b945f:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "2b4b56608d8720643870bf5279451a68",
+    "slot": "soundEffects[0]",
+    "title": "DashForward",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "44d4c4fbbdc1ca74384ec8d2d4d10b81",
+    "slot": "soundEffects[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "b5a3e342768b0d64d94a8d84656798d8:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "61605bd8baf05b041a05edd5c2b6c2a3",
+    "slot": "soundEffects[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_sounds": "b5a3e342768b0d64d94a8d84656798d8:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "323c6b97238aecf4183ea690a681635a",
+    "slot": "soundEffects[0]",
+    "title": "Focus Cancel",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6cfc554ea6f2528478dfd85323195161",
+    "slot": "soundEffects[0]",
+    "title": "Focus Heavy",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "8ae06852014426949b468a9b05751863",
+    "slot": "soundEffects[0]",
+    "title": "Focus Light",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f178f5162818cb7468ec0586fcc70e7f",
+    "slot": "soundEffects[0]",
+    "title": "Focus Medium",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "afaa09e1dbb5b294eaf784105d66e5e7",
+    "slot": "soundEffects[0]",
+    "title": "Focus Start",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "8667ca4bafc543442a48a19c694ec7cf",
+    "slot": "soundEffects[0]",
+    "title": "Focus Unblockable",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "bafe500d7b7fded49b6d700b41b05fcd",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingHeavy",
+    "v_castingFrame": 1,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "e181327f5f2e27e45abdbd912ae82758",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "5de776f961c4bd44386c4a3132766cfb",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "606f9b5f2f9e5314e953190dfab8352c",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "304fc07e190e22248901f8df3867899e",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "ed8fe64afd430fb40a6208419e3df4f8",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingLight",
+    "v_castingFrame": 1,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "3a6b1321720e6ed4e8dd777e899fff59",
+    "slot": "soundEffects[0]",
+    "title": "Launcher",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "e2d55f65ba33fce4eac62f440f5d167d",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "4b0dbcf91e7567c4aa66c97d4f0f5805",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "50091ccf7790fc041b1348f8f47f9056",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "8d9defa77c9024c439672d309bea025a",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "4b9d5ea5671119d4880ef55ab362d82f",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "67aeb1212cc4a2a49ab0ae2c36977bf9",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingLight",
+    "v_castingFrame": 1,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "808b3b857bf898d41a8ead81672776c8",
+    "slot": "soundEffects[0]",
+    "title": "SuperJump",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "9da1125128da97b47932ea434a93bdff",
+    "slot": "soundEffects[0]",
+    "title": "ThrowAttempt",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "74687a7937f1d714094d7b5f00e31ee2",
+    "slot": "soundEffects[0]",
+    "title": "ThrowConfirm",
+    "v_castingFrame": 9,
+    "v_sounds": "014fe048fbde5514ab5109f2c255e6b2:8300000|35f1dd65e43abe84cb8f1fe9d6f8ec52:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "94a4d4b8ab5fe574e8e294b5159b86ee",
+    "slot": "soundEffects[0]",
+    "title": "ThrowTech",
+    "v_castingFrame": 0,
+    "v_sounds": "ec67bb8032e3c1f47acde929b6092fff:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "5bae5c2d681fa5847a12e18677e8a6c0",
+    "slot": "soundEffects[0]",
+    "title": "WallLauncher",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "0969ff37bc7b1a949aeccdb96b1a982e",
+    "slot": "soundEffects[0]",
+    "title": "FireBall",
+    "v_castingFrame": 0,
+    "v_sounds": "b5a3e342768b0d64d94a8d84656798d8:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "08a36eaa6abf8274abdd472a99152506",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "3a8053516c0a0c146805395c6fbccf75",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "ff01e5d848489ee4fb97ea97a0635f7b",
+    "slot": "soundEffects[0]",
+    "title": "Launcher",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f94a98649bc7242419bb92f095012626",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "2d701c40286c80a41a1d439f96e591c2",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "e615ebed3ebb6ce4188b368278862ad4",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "c5fae89b67a5d1249acffcd327a61b7b",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingLight",
+    "v_castingFrame": 1,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "e95c84c0c7f531c46b8fd333bcdeee04",
+    "slot": "soundEffects[0]",
+    "title": "SuperJump",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "b123aec90cdb91e4d80e2c3bc25a5ab1",
+    "slot": "soundEffects[0]",
+    "title": "WallLauncher",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "bf4d5ea6f89ba214c87b46bce6e05009",
+    "slot": "soundEffects[0]",
+    "title": "DashDown",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "2171904bde388784d8d0d909f4b5c973",
+    "slot": "soundEffects[0]",
+    "title": "DashForward",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "68a07c0baff1e9e41a2bf55152e794c1",
+    "slot": "soundEffects[0]",
+    "title": "DashUp",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "5401bdd6e2ed45c459f17a12787badd1",
+    "slot": "soundEffects[0]",
+    "title": "FireBallHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "b5a3e342768b0d64d94a8d84656798d8:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "aec7d37e93b33d3488040e4a7e8c3e75",
+    "slot": "soundEffects[0]",
+    "title": "FireBallLight",
+    "v_castingFrame": 0,
+    "v_sounds": "b5a3e342768b0d64d94a8d84656798d8:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "3321897cd8945a64885e8d4610d17bb1",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingHeavy",
+    "v_castingFrame": 1,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "86cc86a7e2626394d9a97c2606e3019c",
+    "slot": "soundEffects[0]",
+    "title": "KickCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "6911d28c0b85ae6418772c8bfc6001ab",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "9af1219f2414c5d40bf9e763179f200e",
+    "slot": "soundEffects[0]",
+    "title": "KickJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "696b24eeca9743d48a4aa9c262caad85",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "d7324b644ee5e51418336a77de290d18",
+    "slot": "soundEffects[0]",
+    "title": "KickStandingLight",
+    "v_castingFrame": 1,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "11ffaae33260a6042a2df930fecf6197",
+    "slot": "soundEffects[0]",
+    "title": "Launcher",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "f9a9f94df1ef4a94c8b099673cf22aa5",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "17cc4a15f75882a45b84bd45cf27f2ee",
+    "slot": "soundEffects[0]",
+    "title": "PunchCrouchingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "3146a9dfeeff1e149bf6995023ff832b",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "8dd29f9e691ceef48b4c95bead8c2c87:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "307e2e8aa5c571e4ba63c61cb141b212",
+    "slot": "soundEffects[0]",
+    "title": "PunchJumpingLight",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "cdf3993a53b1d414a932fbcf398f3ac9",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingHeavy",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "d481f21fb71e0044898072c47f488e6b",
+    "slot": "soundEffects[0]",
+    "title": "PunchStandingLight",
+    "v_castingFrame": 1,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "b4dd02980f06e4d40ac31662469d85d7",
+    "slot": "soundEffects[0]",
+    "title": "SuperJump",
+    "v_castingFrame": 0,
+    "v_sounds": "~null",
+    "v_soundEffectsToggle": false
+  },
+  {
+    "owner": "28c45fb400c0f924c915882bc538214c",
+    "slot": "soundEffects[0]",
+    "title": "ThrowAttempt",
+    "v_castingFrame": 0,
+    "v_sounds": "c1fc60cc54dfe0c42bad64d9a9046926:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "72d5a2a4642c6e44f97fa8a9b3888cf7",
+    "slot": "soundEffects[0]",
+    "title": "ThrowConfirm",
+    "v_castingFrame": 9,
+    "v_sounds": "014fe048fbde5514ab5109f2c255e6b2:8300000|35f1dd65e43abe84cb8f1fe9d6f8ec52:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "583ae5b96719a854a954564d09932083",
+    "slot": "soundEffects[0]",
+    "title": "ThrowTech",
+    "v_castingFrame": 0,
+    "v_sounds": "ec67bb8032e3c1f47acde929b6092fff:8300000",
+    "v_soundEffectsToggle": true
+  },
+  {
+    "owner": "92097f3fb0fae3b41bccf8ec736a4c93",
+    "slot": "soundEffects[0]",
+    "title": "WallLauncher",
+    "v_castingFrame": 0,
+    "v_sounds": "4d403211f8809934dab7d665b461b0e4:8300000",
+    "v_soundEffectsToggle": false
+  }
+]
