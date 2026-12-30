@@ -1,0 +1,41 @@
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework19/Before/02_AShan.ma line 106752: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.07 �롣
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework19/02_AShan.ma line 107851: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.059 �롣
+RESULT 02_AShan 7.48810330719607e-06
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework19/Before/Rig.ma line 154558: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.29 �롣
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework19/Rig.ma line 155769: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.28 �롣
+WEIGHT Rig arm_L 3.3881317890172014e-21
+WEIGHT Rig arm_R 6.776263578034403e-21
+WEIGHT Rig trousers_L 0.0
+WEIGHT Rig trousers_R 0.0
+RESULT Rig 7.48810330719607e-06
+DRIVER J_elbowCushion_L_translateY -27.753163266773385
+DRIVER J_elbowCushion_L_translateZ 0.0
+DRIVER J_kneeCushion_L_translateY -40.265194902099424
+DRIVER J_kneeCushion_L_translateZ 1.8689787933870852
+DRIVER J_elbowCushion_R_translateY -27.753163266773385
+DRIVER J_elbowCushion_R_translateZ 0.0
+DRIVER J_kneeCushion_R_translateY -40.265194902099424
+DRIVER J_kneeCushion_R_translateZ 1.8689787933870852
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework19/Before/Motion.ma line 511573: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.65 �롣
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: ָ����Ȩ����Ҫ���й�һ���޸ġ�
+����: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/Animation/02_AShan/Rework19/Motion.ma line 528321: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.66 �롣
+WEIGHT Motion arm_L 3.3881317890172014e-21
+WEIGHT Motion arm_R 6.776263578034403e-21
+WEIGHT Motion trousers_L 0.0
+WEIGHT Motion trousers_R 0.0
+RESULT Motion 1.4047970381625419e-05
+Logfile: "C:\Users\78296\Documents\maya\FBX\Logs\2020.3.6\maya2025exp.log"
+Logfile: "C:\Users\78296\Documents\maya\FBX\Logs\2020.3.6\maya2025exp.log"
