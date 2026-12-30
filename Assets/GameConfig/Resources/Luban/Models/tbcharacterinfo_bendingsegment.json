@@ -102,5 +102,83 @@
     "v_maxAngleDifference": "30",
     "v_maxBendingAngle": "60",
     "v_responsiveness": "4"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "headLook.segments[0]",
+    "title": "LanShan",
+    "v_firstTransform": "~null",
+    "v_lastTransform": "~null",
+    "v_bodyPart": "head",
+    "v_thresholdAngleDifference": "0",
+    "v_bendingMultiplier": "0.5",
+    "v_maxAngleDifference": "30",
+    "v_maxBendingAngle": "60",
+    "v_responsiveness": "4"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "headLook.segments[0]",
+    "title": "TingYu",
+    "v_firstTransform": "~null",
+    "v_lastTransform": "~null",
+    "v_bodyPart": "head",
+    "v_thresholdAngleDifference": "0",
+    "v_bendingMultiplier": "0.5",
+    "v_maxAngleDifference": "30",
+    "v_maxBendingAngle": "60",
+    "v_responsiveness": "4"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "headLook.segments[0]",
+    "title": "ZhuOu",
+    "v_firstTransform": "~null",
+    "v_lastTransform": "~null",
+    "v_bodyPart": "head",
+    "v_thresholdAngleDifference": "0",
+    "v_bendingMultiplier": "0.5",
+    "v_maxAngleDifference": "30",
+    "v_maxBendingAngle": "60",
+    "v_responsiveness": "4"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "headLook.segments[0]",
+    "title": "MoChao",
+    "v_firstTransform": "~null",
+    "v_lastTransform": "~null",
+    "v_bodyPart": "head",
+    "v_thresholdAngleDifference": "0",
+    "v_bendingMultiplier": "0.5",
+    "v_maxAngleDifference": "30",
+    "v_maxBendingAngle": "60",
+    "v_responsiveness": "4"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "headLook.segments[0]",
+    "title": "ChiLun",
+    "v_firstTransform": "~null",
+    "v_lastTransform": "~null",
+    "v_bodyPart": "head",
+    "v_thresholdAngleDifference": "0",
+    "v_bendingMultiplier": "0.5",
+    "v_maxAngleDifference": "30",
+    "v_maxBendingAngle": "60",
+    "v_responsiveness": "4"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "headLook.segments[0]",
+    "title": "ShuangPai",
+    "v_firstTransform": "~null",
+    "v_lastTransform": "~null",
+    "v_bodyPart": "head",
+    "v_thresholdAngleDifference": "0",
+    "v_bendingMultiplier": "0.5",
+    "v_maxAngleDifference": "30",
+    "v_maxBendingAngle": "60",
+    "v_responsiveness": "4"
   }
 ]

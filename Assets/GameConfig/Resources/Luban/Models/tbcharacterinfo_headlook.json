@@ -106,5 +106,77 @@
     "v_effect": "1",
     "v_overrideAnimation": true,
     "v_disableOnHit": true
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "headLook",
+    "title": "LanShan",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "headLook",
+    "title": "TingYu",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "headLook",
+    "title": "ZhuOu",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "headLook",
+    "title": "MoChao",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "headLook",
+    "title": "ChiLun",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "headLook",
+    "title": "ShuangPai",
+    "v_enabled": false,
+    "v_segments": "1",
+    "v_nonAffectedJoints": "2",
+    "v_target": "head",
+    "v_effect": "1",
+    "v_overrideAnimation": true,
+    "v_disableOnHit": true
   }
 ]

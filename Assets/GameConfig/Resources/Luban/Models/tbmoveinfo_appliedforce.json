@@ -669,5 +669,137 @@
     "v_affectAssists": false,
     "v_affectCharacter": true,
     "v__force": "-20,0,0"
+  },
+  {
+    "owner": "112ffb92c393c9d346a094a52a046f50",
+    "slot": "appliedForces[0]",
+    "title": "LanShan_19",
+    "v_castingFrame": 3,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "12,0,0"
+  },
+  {
+    "owner": "4cf531ae0083bd3dc286abe20b06d2e1",
+    "slot": "appliedForces[0]",
+    "title": "LanShan_20",
+    "v_castingFrame": 4,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "-11,0,0"
+  },
+  {
+    "owner": "dddf91960c22ba8e32a4a48ccb9add64",
+    "slot": "appliedForces[0]",
+    "title": "TingYu_19",
+    "v_castingFrame": 2,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "12,0,0"
+  },
+  {
+    "owner": "6e6bd09d9942858ae66d9436a2532f26",
+    "slot": "appliedForces[0]",
+    "title": "TingYu_20",
+    "v_castingFrame": 3,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "-11,0,0"
+  },
+  {
+    "owner": "0e2710efc5c0255d67a8da7e9a6d779c",
+    "slot": "appliedForces[0]",
+    "title": "ZhuOu_19",
+    "v_castingFrame": 2,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "12,0,0"
+  },
+  {
+    "owner": "a5ba599ed02323d776e2821e602765cb",
+    "slot": "appliedForces[0]",
+    "title": "ZhuOu_20",
+    "v_castingFrame": 2,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "-11,0,0"
+  },
+  {
+    "owner": "190fe3b52bb40f8d53baab76cdaba5c8",
+    "slot": "appliedForces[0]",
+    "title": "MoChao_19",
+    "v_castingFrame": 3,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "12,0,0"
+  },
+  {
+    "owner": "e261c2ad2476fc5cc83718b6dca1f3c2",
+    "slot": "appliedForces[0]",
+    "title": "MoChao_20",
+    "v_castingFrame": 3,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "-11,0,0"
+  },
+  {
+    "owner": "e211208393f8c77ff42ddcd512a29869",
+    "slot": "appliedForces[0]",
+    "title": "ChiLun_19",
+    "v_castingFrame": 2,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "12,0,0"
+  },
+  {
+    "owner": "b1177cbc5b5c2ce5c716e28814b36fdb",
+    "slot": "appliedForces[0]",
+    "title": "ChiLun_20",
+    "v_castingFrame": 2,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "-11,0,0"
+  },
+  {
+    "owner": "88e064544c5102516bffe0a8cc283db6",
+    "slot": "appliedForces[0]",
+    "title": "ShuangPai_19",
+    "v_castingFrame": 2,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "12,0,0"
+  },
+  {
+    "owner": "53f354cf8f05adc886a87ce844b52adb",
+    "slot": "appliedForces[0]",
+    "title": "ShuangPai_20",
+    "v_castingFrame": 3,
+    "v_resetPreviousVertical": false,
+    "v_resetPreviousHorizontal": false,
+    "v_affectAssists": false,
+    "v_affectCharacter": true,
+    "v__force": "-11,0,0"
   }
 ]

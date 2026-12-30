@@ -118,5 +118,605 @@
     "v_deltaValueType": "Percentage",
     "v_targetGauge": "Gauge1",
     "v_valueRequired": "100"
+  },
+  {
+    "owner": "f13d7ab877f92f8e9d2c490b91c39f92",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_79",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "af722f9f944937a48f249a0483948271",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_80",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "adc1cf4e111ef47a6db8994969d71cc9",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_81",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "cd65b8894be4b513ac02d9ff97e734ec",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_82",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "3ad47efa054b3013695c9397f748f2f7",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_83",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "71fb4b6706ac360ec8af319d45f8acd0",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_84",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "7bf3b73ec2c19bcd677c65790a13e50b",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_85",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "bf1757b5304b52bc669c6e4830b8de51",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_86",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "fb986c1a751cc169d7aed3dbf23031e9",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_87",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "e56ba155ea1756a72cadd0b1851652e9",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "LanShan_88",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "af8fc5a53016bcdddc09e35485e1d387",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_87",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "6434772f06ec4c8b93c82676cf6bdb97",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_79",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "f2633fd0cd6c892713a93b7f085474b1",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_80",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "6cc1ad0ac5a8c6887dc4f507ebe70f77",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_81",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "7abc5dc93e3946cba2219a8578014e79",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_82",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "52244397e86aa94dde9acec004145525",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_83",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "239dbb9a345984675a4ac4077f492913",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_84",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "3bcb3db0cef4a9c67759cc57d285e022",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_85",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "2fb43e49450ac5a4ef63ea8696692298",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_86",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "4b6e9082063267a25bb16ee86db574a1",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "TingYu_88",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "392cf9c40b3fc0d35a34d7cdac4d7763",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_87",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "a6e41636227601eb77ce20478e120343",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_79",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "39e0e9409a8042c5acf0a704a296a4da",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_80",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "7823012e289c67cd544802f9b8a5092c",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_81",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "499d8f2648b921962b16c4df881a8c10",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_82",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "a3f502d92f0d97c4df9a32bcdfd74113",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_83",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "877e3516622c34ec9cb60aa85e452fcd",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_84",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "574801c8283f0c459036ed07afc24b01",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_85",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "ff20d69a54620ce0fa041e7652fd5a04",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_86",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "c067c0125fe6da7ef097040b29c25d00",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ZhuOu_88",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "55ee1ac9d4196fb60e3419364edefac8",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_79",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "e02671b48feb065b13d4a1a83e5b0ae0",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_80",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "0d75b7d4964dd929a4e180f83a1b955d",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_81",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "231ee47d66c9449e2de2dd7bf7bc726d",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_82",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "b45a691e2353224c1cfc93a6718429e3",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_83",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "bd06204d2487ca03d7807531fed9319e",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_84",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "5d6590cf489e2c2a3e1fc2b90cb842ee",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_85",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "bf9e9e928cb57ed97e30a4d392b91322",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_86",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "d9a68e79991bd4bcc7304394b650c57a",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_87",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "449bcc5e63c2591e0ff988e7ed55c17f",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "MoChao_88",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "cd800aa178b5d329947f1c3b734a0692",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_87",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "6d5bbe08c05ef08206c14e41368531d0",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_79",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "28d94dd657f48ec5760864b954a0b504",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_80",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "ee55ce680824add31d9d23df523cd544",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_81",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "4b474a77377408f1dcb70fe870602972",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_82",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "21711709a9c037af872dcc8cb5e72791",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_83",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "2c8d00c400c2dc0cb24b962ad3e5f6d1",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_84",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "1fc168c4d3fa9bf45467c523e69257be",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_85",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "5aefe2f5887689c64ff168c0d169b9b6",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_86",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "62cd7b084c79174c4d9f977f59f9e920",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ChiLun_88",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "858f80f8d2247718308ad8a8fd1dc2df",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_87",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
+  },
+  {
+    "owner": "005e6c7519b968ef32f8b8fae5dde822",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_79",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "e0bf67ec209ed7994e5948c21de72079",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_80",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "898b9f19bd4876cb78fe27802437e97d",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_81",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "488107f4de377c8793f4f683f753c5a0",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_82",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "25"
+  },
+  {
+    "owner": "b6f3ede1e1b081f8d6e649ad0365b720",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_83",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "986ccf33c3d30eca3d946f46daa5bc60",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_84",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "ccae3702214102c35dd504b87f0febf9",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_85",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "6d1ded6c434fb93d6ed0e5dc8d28988b",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_86",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "50"
+  },
+  {
+    "owner": "b50ecb5a78df88497f0b6df372ea3a48",
+    "slot": "selfConditions.meterRequirements[0]",
+    "title": "ShuangPai_88",
+    "v_targetValueType": "GaugePoints",
+    "v_requirementCondition": "GreaterOrEqualTo",
+    "v_deltaValueType": "Points",
+    "v_targetGauge": "Gauge1",
+    "v_valueRequired": "100"
   }
 ]

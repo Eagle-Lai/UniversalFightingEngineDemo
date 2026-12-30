@@ -106,5 +106,77 @@
     "v_disableCrouch": false,
     "v_jumpButton": "Button6",
     "v_crouchButton": "Button3"
+  },
+  {
+    "owner": "5c9415e51e706a68a85e6473390c6e39",
+    "slot": "customControls",
+    "title": "LanShan",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "0490a74cec140a262fdc2a09544e5167",
+    "slot": "customControls",
+    "title": "TingYu",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "55036ec3d9c443a3c028e0b1acf1b0fe",
+    "slot": "customControls",
+    "title": "ZhuOu",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "c5adba96253ab4068f70a376a2a70587",
+    "slot": "customControls",
+    "title": "MoChao",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "910730d0c79b6c0bc6583d33b15371eb",
+    "slot": "customControls",
+    "title": "ChiLun",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
+  },
+  {
+    "owner": "3c17ceb21253af00ec78d95d2703b6e5",
+    "slot": "customControls",
+    "title": "ShuangPai",
+    "v_overrideControlFreak": false,
+    "v_controlFreak2Prefab": "~null",
+    "v_zAxisMovement": false,
+    "v_disableJump": false,
+    "v_disableCrouch": false,
+    "v_jumpButton": "Up",
+    "v_crouchButton": "Down"
   }
 ]

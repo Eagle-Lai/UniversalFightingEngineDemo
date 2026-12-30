@@ -7,7 +7,7 @@
     "v_canCharactersFightAgainstThemselves": true,
     "v_defaultStory": "1",
     "v_selectableCharactersInStoryMode": "1|0|2|3|4|5",
-    "v_selectableCharactersInVersusMode": "0|1|2|3|4|5",
+    "v_selectableCharactersInVersusMode": "0|1|2|3|4|5|6|7|8|9|10|11",
     "v_characterStories": "1"
   },
   {
