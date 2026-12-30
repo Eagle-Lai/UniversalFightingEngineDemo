@@ -1,0 +1,67 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>雾港夜赛 · 五人动作审片</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1380;background:#12191f;color:#edf2ef;font:15px/1.65 "Microsoft YaHei",sans-serif;padding:28px}a{color:#8de3d2;margin-right:14px}header,nav,.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}small{color:#96aeb5;letter-spacing:2px}h1,h2,p{margin:6px 0 12px}h1{font-size:27px}h2{font-size:21px}nav{margin:16px 0}button,input,select{color:inherit;background:#263640;border:1px solid #40535f;padding:8px 13px;border-radius:6px;cursor:pointer;font:inherit}button:hover,.on{background:#84dfc9;color:#102e31}main{display:grid;grid-template-columns:280px 1fr;gap:20px}aside,section,details{background:#1a252e;padding:16px;border-radius:12px;min-width:0}aside input{width:100%}#list{height:650px;overflow:auto}#list button{width:100%;text-align:left;display:flex;justify-content:space-between;border:0;margin:3px 0}#list span{opacity:.7}article{position:relative;aspect-ratio:1.85;background:linear-gradient(#91a6b5,#f3f3ec 87.5%,#b7c5c6 87.6%,#9fb0b3);border-radius:6px;overflow:hidden}canvas{position:absolute;width:100%;height:100%}#badge{position:absolute;top:14px;left:14px;font-size:13px;background:#122330db;padding:5px 10px;border-radius:5px}#scrub{width:100%;padding:0;accent-color:#88dac7}#info{color:#c0d2d6}#frame{color:#ffd187}details{margin:18px 0}summary{cursor:pointer;color:#ffc887}img{width:100%;margin:12px 0}#clips{flex:1}#claims{border-left:3px solid #f0b55e;padding-left:12px;color:#d7dede}#angle{width:115px} @media(max-width:850px){body{padding:10px}main{display:flex;flex-direction:column-reverse}#list{height:240px}button,select{padding:6px}section{padding:10px}}
+</style>
+<header><div><small>HARBOR NIGHT  /  V2  ·  MAYA 2025  /  60 FPS</small><h1>雾港夜赛　动作审片</h1></div><div><a href="ledger.csv">逐招表</a><a href="Review05.csv">复测数据</a><a href="routes.csv">144 场景</a><a href="pairs.csv">受投双向表</a></div></header>
+<p id=claims>离线动作初稿 · 五人各 210 段，原七人各 20 段新增受投。FBX 已回读，正式 UFE 对局未测。受投仅显示受方，未校准双方接触。</p>
+<nav id=nav></nav><main><aside><input id=find placeholder="搜索编号、招名或动作"><p id=count></p><div id=list></div></aside>
+<section><div class=flex><h2 id=clips></h2><a id=all>缩略总图</a><a id=ma>Maya 源文件</a><a id=fbx>动作 FBX</a></div>
+<article><canvas id=stage width=1200 height=648></canvas><canvas id=lines width=1200 height=648></canvas><div id=badge></div></article>
+<input type=range id=scrub min=1 value=1><div class=flex><button id=play>播放</button><button id=prev>前帧</button><button id=next>后帧</button><b id=frame></b><select id=speed><option value=".25">¼ 速</option><option value=".5" selected>½ 速</option><option value="1">原速</option></select><button id=mirror>镜像</button><button id=bones>骨架</button>视角<input id=angle type=range min=-180 max=180 value=-66></div>
+<p id=marks class=flex></p><div id=info></div></section></main>
+<details open><summary>制作记录与复测边界</summary><p>五人沿用工程旧网格与贴图，在 Maya 重新分件、调整比例、增加装具并建立 FK 绑定。网页按 FBX 回读矩阵做线性蒙皮，Maya 文件为双四元数蒙皮，深屈外观会有区别。青色骨架为自身左侧，橙色为右侧。切换镜像仅翻转审片画面。</p>
+<p>当前只做了关节与脚底的离线筛查。校高采用逐帧调整骨盆高度，可能出现悬空、滑步和身体起伏。最大位移用于定位快变帧，含主动位移。还需逐招检查装备穿插、触地、双人接触与镜像，未进行真人、手机或联网测试。</p><div id=sources></div></details>
+<details id=gallery><summary>模型、深屈对照与首批关键姿势</summary><div id=photos></div></details>
+<script>
+const [names,book,roles,paths,tracks]=DATAHERE
+const $=id=>document.getElementById(id),bytes=x=>Uint8Array.from(atob(x),s=>s.charCodeAt(0))
+let id=0,m,f=1,run=false,flip=1,bones=false,cache={},xyz,then=0,gl=$('stage').getContext('webgl2',{alpha:true,antialias:true}),ctx=$('lines').getContext('2d'),program
+function compile(type,s){let a=gl.createShader(type);gl.shaderSource(a,s);gl.compileShader(a);if(!gl.getShaderParameter(a,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(a));gl.attachShader(program,a)}
+if(gl){
+program=gl.createProgram()
+compile(gl.VERTEX_SHADER,`#version 300 es
+layout(location=0)in vec3 p;layout(location=1)in vec3 normal;layout(location=2)in vec3 bw;layout(location=3)in vec2 uv;layout(location=4)in vec3 dye;
+uniform mat4 mats[64];uniform vec4 cam;out vec3 N;out vec2 U;out vec3 D;
+void main(){mat4 M=mats[int(bw.x)]*bw.z+mats[int(bw.y)]*(1.-bw.z);vec3 v=(M*vec4(p,1)).xyz;v.z-=cam.w;N=mat3(M)*normal;U=vec2(uv.x,1.-uv.y);D=dye;gl_Position=vec4(cam.z*(cam.x*v.x-cam.y*v.z)/240.,(v.y-97.2)/129.6,-(cam.y*v.x+cam.x*v.z)/640.,1.);}`)
+compile(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;in vec3 N;in vec2 U;in vec3 D;uniform sampler2D tex;out vec4 color;
+void main(){vec3 n=normalize(N);vec3 base=D.x<0.?texture(tex,U).rgb:pow(D,vec3(.45));float light=.69+.45*max(0.,dot(n,vec3(-.48,.70,.53)))+.15*max(0.,dot(n,vec3(.86,.45,-.22)));color=vec4(base*light+.09*pow(max(0.,dot(n,vec3(-.58,.48,.65))),32.),1.);}`)
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);gl.enable(gl.DEPTH_TEST)
+}
+function put(i,n,v,t){
+ let img=new Image();img.onload=()=>{let vao=gl.createVertexArray();gl.bindVertexArray(vao);let b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);let data=bytes(v);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW)
+ ;[3,3,3,2,3].forEach((a,j)=>{gl.enableVertexAttribArray(j);gl.vertexAttribPointer(j,a,gl.FLOAT,false,56,[0,12,24,36,44][j])})
+ let tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);gl.generateMipmap(gl.TEXTURE_2D)
+ cache[i]={n,vao,tex,len:data.length/56,t:new Int16Array(bytes(t).buffer)};draw()};img.src='Web04/'+roles[i]+'.png'
+}
+function draw(){
+ let angle=+$('angle').value*Math.PI/180,c=Math.cos(angle),s=Math.sin(angle),t=m.start+f-2,obj=cache[id],a=xyz.subarray(t*57,t*57+57),shift=Math.max(-180,Math.min(180,a[2]/10*.6))
+ if(gl)gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+ if(obj){let ar=new Float32Array(obj.n*16)
+ for(let j=0;j<obj.n;j++){for(let k=0;k<12;k++)ar[j*16+Math.floor(k/3)*4+k%3]=obj.t[(t*obj.n+j)*12+k]/(k<9?30000:40);ar[j*16+15]=1}
+ gl.uniformMatrix4fv(gl.getUniformLocation(program,'mats[0]'),false,ar);gl.uniform4f(gl.getUniformLocation(program,'cam'),c,s,flip,shift);gl.bindTexture(gl.TEXTURE_2D,obj.tex);gl.bindVertexArray(obj.vao);gl.drawArrays(gl.TRIANGLES,0,obj.len)}
+ ctx.clearRect(0,0,1200,648)
+ if(bones||!obj){let p=j=>[600+flip*.25*(c*a[j*3]-s*(a[j*3+2]-10*shift)),567-.25*a[j*3+1]]
+ for(let [seq,col] of [[[0,1,2,3,4],'#243444'],[[2,5,6,7],'#008d8c'],[[0,8,9,10,11],'#008d8c'],[[2,12,13,14],'#d15d1b'],[[0,15,16,17,18],'#d15d1b']]){
+ ctx.strokeStyle=col;ctx.lineWidth=8;ctx.lineCap='round';ctx.beginPath();seq.forEach(j=>ctx.lineTo(...p(j)));ctx.stroke();for(let j of seq){ctx.fillStyle=col;ctx.beginPath();ctx.arc(...p(j),j===4?19:7,0,7);ctx.fill()}}}
+ $('badge').textContent=(obj?'FBX 网格预览':'FBX 骨架')+' · '+names[id]+' / '+m.id
+ $('frame').textContent='F'+f+' / '+m.total+'　源 '+(m.start+f-1);$('scrub').value=f
+}
+function seek(v){run=false;$('play').textContent='播放';f=Math.max(1,Math.min(m.total,v));draw()}
+function select(r){m=r;$('scrub').max=m.total;$('clips').textContent=names[id]+'　'+m.id+'　'+m.name;$('info').textContent=[m.input,m.kind,m.body,m.landing,m.follow,'单帧最大位移 '+m.peak+' cm'+(m.low==null?'':'　最低点 '+m.low+' cm')].filter(Boolean).join('　·　');$('marks').replaceChildren()
+ for(let j of m.at)button('时点 F'+j,()=>seek(j),$('marks'));button('位移峰值 F'+m.peakFrame,()=>seek(m.peakFrame),$('marks'));seek(m.at[0]||1);filter()}
+function button(label,fn,parent){let e=document.createElement('button');e.textContent=label;e.onclick=fn;parent.append(e);return e}
+function filter(){let list=$('list'),q=$('find').value.trim().toLowerCase();let top=list.scrollTop;list.replaceChildren()
+ for(let r of book[id])if([r.id,r.name,r.body].join(' ').toLowerCase().includes(q)){let el=button(r.id+'　'+r.name,()=>select(r),list);if(m===r)el.className='on';let a=document.createElement('span');a.textContent=r.total+'f';el.append(a)}
+ $('count').textContent=list.childElementCount+' / '+book[id].length+' 段';list.scrollTop=top}
+function choose(i){id=i;xyz=new Int16Array(bytes(tracks[i]).buffer);$('find').value='';$('ma').href=paths[i]+'.ma';$('fbx').href=paths[i].replace('Bake05/','UnityMotion05/')+'.fbx'
+ for(let [j,b] of [...$('nav').children].entries())b.className=i===j?'on':''
+ $('all').href='Browser05/'+i+'.jpg';let r=roles[i];$('gallery').hidden=!r;$('photos').innerHTML=r?['Views03','Stress04','Keys02','Last01'].map((a,j)=>'<p>'+['静态与线框','左为初测，右为权重调整后','首批动作局部时点','88 终结技 · 六次接触与起收'][j]+'</p><a href="'+a+'/'+r+'.jpg"><img loading=lazy src="'+a+'/'+r+'.jpg"></a>').join(''):''
+ $('sources').innerHTML=r?'<a href="Rig04/'+r+'.ma">控制绑定</a><a href="Rig04/'+r+'.fbx">模型 FBX</a><a href="Model03/'+r+'.ma">分件模型</a><a href="Keys02/'+r+'.ma">首批短场景</a>':'原七人受投按已有受投曲线重新定时。对手、场景和判定均未加载。'
+ select(book[i].find(m=>m.id===['41','35','','38','45','41'][i])||book[i][0])
+ if(gl&&r&&!(i in cache)){cache[i]=null;let el=document.createElement('script');el.src='Web05/'+r+'.js';document.body.append(el)}}
+names.forEach((n,j)=>button(n,()=>choose(j),$('nav')));$('find').oninput=filter;$('scrub').oninput=e=>seek(+e.target.value);$('prev').onclick=()=>seek(f-1);$('next').onclick=()=>seek(f+1);$('angle').oninput=draw;$('mirror').onclick=()=>{flip*=-1;draw()};$('bones').onclick=()=>{bones=!bones;draw()}
+$('play').onclick=()=>{run=!run;then=performance.now();$('play').textContent=run?'暂停':'播放'}
+function tick(now){if(run){let step=1000/60/+$('speed').value,dt=Math.floor((now-then)/step);if(dt>0){then+=dt*step;f=1+(f-1+dt)%m.total;draw()}}requestAnimationFrame(tick)}
+choose(3);requestAnimationFrame(tick)
+</script></html>

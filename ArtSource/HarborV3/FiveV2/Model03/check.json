@@ -1,0 +1,97 @@
+[
+ {
+  "name": "ChenZhong",
+  "bbox": [
+   -70.00147247314453,
+   0.0,
+   -23.640060424804688,
+   70.00147247314453,
+   202.0,
+   26.11651611328125
+  ],
+  "meshes": 48,
+  "tris": 38450,
+  "uv": 70085,
+  "faults": {
+   "nonManifoldEdges": 0,
+   "nonManifoldVertices": 0,
+   "laminaFaces": 0
+  }
+ },
+ {
+  "name": "LuShu",
+  "bbox": [
+   -69.58846282958984,
+   0.0,
+   -23.96554946899414,
+   69.68505859375,
+   190.0,
+   15.700249671936035
+  ],
+  "meshes": 41,
+  "tris": 24376,
+  "uv": 46928,
+  "faults": {
+   "nonManifoldEdges": 0,
+   "nonManifoldVertices": 0,
+   "laminaFaces": 0
+  }
+ },
+ {
+  "name": "FeiZhe",
+  "bbox": [
+   -95.53256225585938,
+   0.0,
+   -15.05720043182373,
+   95.3910903930664,
+   177.0,
+   21.128429412841797
+  ],
+  "meshes": 44,
+  "tris": 28640,
+  "uv": 55290,
+  "faults": {
+   "nonManifoldEdges": 0,
+   "nonManifoldVertices": 0,
+   "laminaFaces": 0
+  }
+ },
+ {
+  "name": "ZhuoYa",
+  "bbox": [
+   -93.61692810058594,
+   0.0,
+   -88.71649932861328,
+   93.5008773803711,
+   196.0,
+   18.14303970336914
+  ],
+  "meshes": 52,
+  "tris": 28178,
+  "uv": 50967,
+  "faults": {
+   "nonManifoldEdges": 0,
+   "nonManifoldVertices": 0,
+   "laminaFaces": 0
+  }
+ },
+ {
+  "name": "TaoXi",
+  "bbox": [
+   -83.41715240478516,
+   0.0,
+   -17.256839752197266,
+   83.422119140625,
+   168.0,
+   10.9866304397583
+  ],
+  "meshes": 44,
+  "tris": 34978,
+  "uv": 67770,
+  "faults": {
+   "nonManifoldEdges": 0,
+   "nonManifoldVertices": 0,
+   "laminaFaces": 0
+  }
+ }
+]
