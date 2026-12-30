@@ -1,0 +1,180 @@
+{
+  "Rig.ma": {
+    "unit": "cm",
+    "up": "y",
+    "timeUnit": "ntsc",
+    "meshes": 68,
+    "skin": 68,
+    "bones": 83,
+    "keys": 0,
+    "cycles": [],
+    "texture": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Lights.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "absolutePaths": 0,
+    "relocated": true,
+    "vertices": 34808,
+    "maxInfluences": 2,
+    "sumError": 0,
+    "invalid": 0,
+    "crossSide": 0,
+    "weightDelta": 0,
+    "defects": {
+      "nonManifoldEdges": 0,
+      "nonManifoldVertices": 0,
+      "laminaFaces": 0,
+      "invalidEdges": 0,
+      "invalidVertices": 0
+    },
+    "triangles": 66382,
+    "uvRange": [
+      0.002197265625,
+      0.997802734375
+    ],
+    "rootDelta": 7.62939453125e-06,
+    "switchAtBind": 0.0,
+    "fkDisplacement": 26.49163595362693,
+    "restore": 0.0,
+    "height": 173.9979705810547,
+    "jointMatrixDelta": 0.0,
+    "frames": 1,
+    "maxPointDelta": 0.0,
+    "worstFrame": 1
+  },
+  "Skin.fbx": {
+    "unit": "cm",
+    "up": "y",
+    "timeUnit": "ntsc",
+    "meshes": 68,
+    "skin": 68,
+    "bones": 83,
+    "keys": 0,
+    "cycles": [],
+    "texture": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "absolutePaths": 0,
+    "relocated": true,
+    "vertices": 34808,
+    "maxInfluences": 2,
+    "sumError": 9.992007221626409e-16,
+    "invalid": 0,
+    "crossSide": 0,
+    "weightDelta": 5.551115123125783e-16,
+    "height": 173.99796829544061,
+    "jointMatrixDelta": 4.250922728488149e-06,
+    "frames": 1,
+    "maxPointDelta": 7.688768146799611e-06,
+    "worstFrame": 1
+  },
+  "Motion.ma": {
+    "unit": "cm",
+    "up": "y",
+    "timeUnit": "ntsc",
+    "meshes": 68,
+    "skin": 68,
+    "bones": 83,
+    "keys": 160,
+    "cycles": [],
+    "texture": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Lights.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "absolutePaths": 0,
+    "relocated": true,
+    "vertices": 34808,
+    "maxInfluences": 2,
+    "sumError": 0,
+    "invalid": 0,
+    "crossSide": 0,
+    "weightDelta": 0,
+    "height": 173.9979705810547,
+    "28": [
+      [
+        -18.738429713817087,
+        128.37155319599927,
+        63.70109369073353
+      ],
+      [
+        -18.738429713817116,
+        128.3715531959992,
+        71.70295955662397
+      ]
+    ],
+    "30": [
+      [
+        -21.678525003122537,
+        132.8710109113479,
+        48.799771089854524
+      ],
+      [
+        -20.64327590987851,
+        136.83440535255517,
+        55.67360707524489
+      ]
+    ],
+    "jointMatrixDelta": 0.0,
+    "frames": 121,
+    "maxPointDelta": 0.0,
+    "worstFrame": 1
+  },
+  "Baked.fbx": {
+    "unit": "cm",
+    "up": "y",
+    "timeUnit": "ntsc",
+    "meshes": 68,
+    "skin": 68,
+    "bones": 83,
+    "keys": 175,
+    "cycles": [],
+    "texture": [
+      "02_AShan_BaseColor.png",
+      "02_AShan_Normal.png",
+      "02_AShan_ORM.png"
+    ],
+    "absolutePaths": 0,
+    "relocated": true,
+    "vertices": 34808,
+    "maxInfluences": 2,
+    "sumError": 9.992007221626409e-16,
+    "invalid": 0,
+    "crossSide": 0,
+    "weightDelta": 5.551115123125783e-16,
+    "height": 173.99797592483537,
+    "28": [
+      [
+        -18.738429744516846,
+        128.37153873832216,
+        63.701093454273746
+      ],
+      [
+        -18.73842995147394,
+        128.3715365169957,
+        71.70295947215979
+      ]
+    ],
+    "30": [
+      [
+        -21.6785237697392,
+        132.8710094278141,
+        48.7997694007002
+      ],
+      [
+        -20.643274428301616,
+        136.83440381240476,
+        55.67360555829465
+      ]
+    ],
+    "jointMatrixDelta": 3.318310263722424e-05,
+    "frames": 121,
+    "maxPointDelta": 4.055078816503391e-05,
+    "worstFrame": 55
+  }
+}

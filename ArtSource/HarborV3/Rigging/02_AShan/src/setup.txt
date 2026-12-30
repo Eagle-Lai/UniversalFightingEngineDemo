@@ -1,0 +1,75 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/", k="02_AShan", f=dir+k;
+string report="ArtSource/HarborV3/Rigging/02_AShan/";
+if(EditorApplication.isPlayingOrWillChangePlaymode)return "busy";
+var orig=SceneManager.GetActiveScene();
+var sh=AssetDatabase.LoadAssetAtPath<Shader>(dir+"AShanReview.shader");
+if(!sh || ShaderUtil.ShaderHasError(sh))return "shader failure";
+var mat=AssetDatabase.LoadAssetAtPath<Material>(f+".mat");
+if(!mat){mat=new Material(sh);AssetDatabase.CreateAsset(mat,f+".mat");}
+foreach(var label in new[]{"BaseColor","ORM","Lights"})mat.SetTexture(label=="BaseColor"?"_MainTex":"_"+label,AssetDatabase.LoadAssetAtPath<Texture2D>(f+"_"+label+".png"));
+mat.SetTexture("_DetailNormal",AssetDatabase.LoadAssetAtPath<Texture2D>(f+"_Normal.png"));EditorUtility.SetDirty(mat);AssetDatabase.SaveAssetIfDirty(mat);
+var clip=AssetDatabase.LoadAllAssetsAtPath(f+"_Motion.fbx").OfType<AnimationClip>().First(x=>x.name=="AShan_Stress");
+var ctrl=AssetDatabase.LoadAssetAtPath<AnimatorController>(f+".controller");
+if(!ctrl)ctrl=AnimatorController.CreateAnimatorControllerAtPathWithClip(f+".controller",clip);
+var stage=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Additive);
+try{
+ SceneManager.SetActiveScene(stage);
+ var go=Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>(f+".fbx"));go.name=k;
+ var a=go.GetComponent<Animator>()??go.AddComponent<Animator>();
+ a.avatar=AssetDatabase.LoadAllAssetsAtPath(f+".fbx").OfType<Avatar>().First();a.runtimeAnimatorController=ctrl;
+ a.applyRootMotion=false;a.cullingMode=AnimatorCullingMode.AlwaysAnimate;
+ var rs=go.GetComponentsInChildren<SkinnedMeshRenderer>(true);
+ var nodes=rs.SelectMany(r=>r.bones).Distinct().ToArray();
+ var combined=new Mesh(){name="AShan_Runtime"};
+ var V=new List<Vector3>();var N=new List<Vector3>();var T=new List<Vector4>();var U=new List<Vector2>();
+ var W=new List<BoneWeight>();var I=new List<int>();var ranges=new List<string>();
+ foreach(var r in rs){
+  var m=r.sharedMesh;var xf=go.transform.worldToLocalMatrix*r.transform.localToWorldMatrix;
+  var remap=r.bones.Select(b=>Array.IndexOf(nodes,b)).ToArray();
+  var offset=V.Count;
+  if(xf.determinant<0)throw new Exception("reflected mesh "+r.name);
+  ranges.Add(r.name+","+offset+","+m.vertexCount);
+  V.AddRange(m.vertices.Select(p=>xf.MultiplyPoint3x4(p)));
+  N.AddRange(m.normals.Select(p=>xf.inverse.transpose.MultiplyVector(p).normalized));
+  foreach(var t in m.tangents){var q=xf.MultiplyVector(new Vector3(t.x,t.y,t.z)).normalized;T.Add(new Vector4(q.x,q.y,q.z,t.w));}
+  U.AddRange(m.uv);I.AddRange(m.triangles.Select(j=>j+offset));
+  foreach(var w in m.boneWeights){
+   var q=w;q.boneIndex0=remap[w.boneIndex0];q.boneIndex1=w.weight1>0?remap[w.boneIndex1]:0;
+   q.boneIndex2=w.weight2>0?remap[w.boneIndex2]:0;q.boneIndex3=w.weight3>0?remap[w.boneIndex3]:0;
+   W.Add(q);
+  }
+ }
+ if(V.Count!=W.Count || T.Count!=W.Count || V.Count>=65535 || V.Count==0)throw new Exception("mesh streams");
+ File.WriteAllLines(report+"Ranges.csv",ranges);
+ combined.SetVertices(V);combined.SetNormals(N);combined.SetTangents(T);combined.SetUVs(0,U);
+ combined.SetTriangles(I,0);combined.bindposes=nodes.Select(b=>b.worldToLocalMatrix*go.transform.localToWorldMatrix).ToArray();
+ combined.boneWeights=W.ToArray();combined.RecalculateBounds();
+ var meshPath=f+"_Runtime.asset";var prev=AssetDatabase.LoadAssetAtPath<Mesh>(meshPath);
+ if(prev){EditorUtility.CopySerialized(combined,prev);Object.DestroyImmediate(combined);combined=prev;EditorUtility.SetDirty(prev);AssetDatabase.SaveAssetIfDirty(prev);}
+ else AssetDatabase.CreateAsset(combined,meshPath);
+ var serialized=new SerializedObject(combined);
+ var readable=serialized.FindProperty("m_IsReadable");
+ if(readable!=null){readable.boolValue=false;serialized.ApplyModifiedPropertiesWithoutUndo();EditorUtility.SetDirty(combined);AssetDatabase.SaveAssetIfDirty(combined);}
+ foreach(var r in rs)Object.DestroyImmediate(r);
+ var whole=go.AddComponent<SkinnedMeshRenderer>();whole.sharedMesh=combined;whole.sharedMaterial=mat;whole.bones=nodes;
+ whole.rootBone=go.transform;whole.quality=SkinQuality.Bone2;
+ whole.localBounds=new Bounds(new Vector3(0,.955f,.39f),new Vector3(1.19f,2.12f,1.78f));whole.updateWhenOffscreen=false;
+ whole.shadowCastingMode=UnityEngine.Rendering.ShadowCastingMode.Off;whole.receiveShadows=false;
+ a.cullingMode=AnimatorCullingMode.CullUpdateTransforms;
+ var info=$"valid={a.avatar.isValid} meshes={rs.Length}->1 bones={nodes.Length} verts={V.Count} tris={I.Count/3}";
+ var prefab=PrefabUtility.SaveAsPrefabAsset(go,f+".prefab");Object.DestroyImmediate(go);
+ var test=(GameObject)PrefabUtility.InstantiatePrefab(prefab,stage);
+ var cam=new GameObject("AShan Camera").AddComponent<Camera>();cam.tag="MainCamera";
+ var target=new Vector3(0,.92f,.15f);cam.transform.position=target+new Vector3(-3,.45f,4);
+ cam.transform.LookAt(target);cam.orthographic=true;cam.orthographicSize=1.1f;cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.17f,.205f,.26f);cam.nearClipPlane=.1f;cam.farClipPlane=16;
+ if(!EditorSceneManager.SaveScene(stage,dir+"AShanReview.unity"))return "save failed";
+ return info;
+}finally{SceneManager.SetActiveScene(orig);EditorSceneManager.CloseScene(stage,true);}
+
+
+
+

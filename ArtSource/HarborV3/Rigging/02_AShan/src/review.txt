@@ -1,0 +1,45 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/", k="02_AShan", f=dir+k;
+string report="ArtSource/HarborV3/Rigging/02_AShan/";
+if(EditorApplication.isPlaying)return "busy";
+var orig=SceneManager.GetActiveScene();
+var stage=EditorSceneManager.OpenScene(dir+"AShanReview.unity",OpenSceneMode.Additive);
+var rows=new List<string>();
+try{
+ SceneManager.SetActiveScene(stage);
+ var cam=stage.GetRootGameObjects().Select(o=>o.GetComponent<Camera>()).First(c=>c);
+ var mine=stage.GetRootGameObjects().First(o=>o.name==k);mine.SetActive(false);
+ var rt=RenderTexture.GetTemporary(840,1200,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.Default,4);
+ var old=RenderTexture.active;var tex=new Texture2D(840,1200,TextureFormat.RGB24,false);
+ try{
+ cam.targetTexture=rt;cam.orthographicSize=1.14f;cam.transform.position=new Vector3(-2,1.04f,5);cam.transform.LookAt(new Vector3(0,1.04f,0));
+ foreach(string key in new[]{k,"06_LanShan","07_TingYu","08_ZhuOu","09_MoChao","10_ChiLun","11_ShuangPai"}){
+ var o=key==k?mine:Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/New_Model/HarborV3/"+key+"/"+key+".prefab"));
+ o.SetActive(true);foreach(var tf in o.GetComponentsInChildren<Transform>(true))tf.gameObject.layer=30;cam.cullingMask=1<<30;
+ var rs=o.GetComponentsInChildren<SkinnedMeshRenderer>();
+ var ms=rs.Select(r=>r.sharedMesh).ToArray();
+ var ts=rs.Select(r=>r.sharedMaterial.mainTexture).Distinct().ToArray();
+ var a=o.GetComponentInChildren<Animator>();
+ var verts=0;var uv=0;var tangents=0;var normals=0;var issues=0;var peak=0;
+ foreach(var m in ms){
+ using(var data=UnityEditor.MeshUtility.AcquireReadOnlyMeshData(m)){
+ var q=data[0];verts+=q.vertexCount;
+ if(q.HasVertexAttribute(UnityEngine.Rendering.VertexAttribute.TexCoord0))uv+=q.vertexCount;
+ if(q.HasVertexAttribute(UnityEngine.Rendering.VertexAttribute.Tangent))tangents+=q.vertexCount;
+ if(q.HasVertexAttribute(UnityEngine.Rendering.VertexAttribute.Normal))normals+=q.vertexCount;
+ }
+ }
+ var fb="Assets/New_Model/HarborV3/"+key+"/"+key;
+ var orm=AssetDatabase.LoadAssetAtPath<Texture2D>(fb+"_ORM.png");
+ rows.Add(string.Join("|",key,rs.Length,verts,ms.Sum(m=>(long)m.GetIndexCount(0))/3,uv,normals,tangents,rs.Select(r=>r.sharedMaterial).Distinct().Count(),ts.First().width,ts.First().graphicsFormat,orm.width,orm.graphicsFormat,o.GetComponentsInChildren<Transform>().Count(b=>b.name.StartsWith("J_")),a.avatar.isValid,rs.Sum(r=>r.bones.Count(b=>!b)),ms.Sum(m=>UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(m))));
+ cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,840,1200),0,0);tex.Apply();
+ File.WriteAllBytes(report+"Unity_"+key+".png",tex.EncodeToPNG());
+ if(o!=mine)Object.DestroyImmediate(o);else mine.SetActive(false);
+ }
+ }finally{cam.targetTexture=null;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.DestroyImmediate(tex);}
+ File.WriteAllLines(report+"UnitySpecs.txt",rows);return rows.ToArray();
+}finally{SceneManager.SetActiveScene(orig);EditorSceneManager.CloseScene(stage,true);}
+

@@ -1,0 +1,6 @@
+GPU=Intel(R) Arc(TM) 130T GPU (16GB) activeTarget=Android colorSpace=Linear quality=TwoBones skin=Bone2
+readable=False vertexCount=40571 triangles=66382 renderers=1 submeshes=1 materials=1 bones=70 meshRuntimeBytes=7943184
+_MainTex 2048x2048 RGBA_ASTC4X4_SRGB mip=12 bytes=11185544
+_ORM 2048x2048 RGBA_ASTC6X6_UNorm mip=12 bytes=4996104
+_Lights 512x512 RGBA_ASTC8X8_UNorm mip=10 bytes=175528
+_DetailNormal 2048x2048 RGBA_ASTC6X6_UNorm mip=12 bytes=4996104

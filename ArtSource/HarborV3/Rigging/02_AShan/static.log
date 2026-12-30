@@ -1,0 +1,6 @@
+����: file: D:/UniversalFightingEngineDemo/Temp/AShan2025/relocate/02_AShan.ma line 102136: ����ʹ���ˡ�scene����־����˺�����ѡ���ڵ㡣
+�ļ���ȡ����ʱ��Ϊ  0.077 �롣
+Logfile: "D:\UniversalFightingEngineDemo\Temp\AShan2025\FBX\Logs\2020.3.6\maya2025exp.log"
+Logfile: "D:\UniversalFightingEngineDemo\Temp\AShan2025\FBX\Logs\2020.3.6\maya2025imp.log"
+�ļ���ȡ����ʱ��Ϊ  1 �롣
+{'MA': {'meshes': 68, 'vertices': 34808, 'quads': 31703, 'tris': 66382, 'uv': 40571, 'normalErrors': 0, 'invalidTangent': 0, 'locators': 53, 'textures': ['02_AShan_BaseColor.png', '02_AShan_Lights.png', '02_AShan_Normal.png', '02_AShan_ORM.png'], 'relativeFiles': True}, 'FBX': {'meshes': 68, 'vertices': 34808, 'quads': 31703, 'tris': 66382, 'uv': 40571, 'normalErrors': 0, 'invalidTangent': 0, 'locators': 0, 'textures': ['02_AShan_BaseColor.png', '02_AShan_Normal.png', '02_AShan_ORM.png'], 'relativeFiles': True}}

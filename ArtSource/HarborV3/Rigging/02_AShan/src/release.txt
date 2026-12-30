@@ -1,0 +1,19 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/", k="02_AShan", f=dir+k;
+string report="ArtSource/HarborV3/Rigging/02_AShan/";
+if(!Application.isPlaying||SceneManager.GetActiveScene().name!="AShanReview")return "wrong";
+var a=GameObject.Find(k).GetComponent<Animator>();var h=a.GetCurrentAnimatorStateInfo(0).fullPathHash;
+a.Play(h,0,27/120f);a.Update(0);
+var lamp=GameObject.Find("J_lamp_R").transform;var beam=GameObject.Find("J_beam_R").transform;
+var origin=lamp.position;var axis=(beam.position-origin).normalized;
+var test=new GameObject("AShan_F8_Probe");test.transform.position=origin;
+try{
+ a.Play(h,0,29/120f);a.Update(0);
+ float delta=Vector3.Distance(test.transform.position,origin);
+ float recoil=Vector3.Dot(origin-lamp.position,axis);
+ var s=$"Probe only, world-space origin {origin:F6}, forward {axis:F6}, F10 independent displacement {delta:F8} m, lamp recoil {recoil:F6} m";
+ File.WriteAllText(report+"Release.txt",s);return s;
+}finally{Object.Destroy(test);}

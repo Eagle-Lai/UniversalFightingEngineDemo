@@ -1,0 +1,9 @@
+source=unity-console
+count=1
+[UnityMcp] Bridge connected
+UnityEngine.Debug:Log (object)
+UnityMcp.McpTcpClient:TryConnectOnce () (at ./Library/PackageCache/com.singtaa.unity-mcp@91fa118e1c27/Editor/Core/TcpClient.cs:314)
+UnityMcp.McpTcpClient:Loop () (at ./Library/PackageCache/com.singtaa.unity-mcp@91fa118e1c27/Editor/Core/TcpClient.cs:200)
+System.Threading.ThreadHelper:ThreadStart ()
+
+

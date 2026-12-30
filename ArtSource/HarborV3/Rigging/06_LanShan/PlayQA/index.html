@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雾港夜赛 · Unity Play 复验</title>
+<style>body{margin:auto;padding:4vw;max-width:1220px;background:#0c1924;color:#d4e3ed;font:16px/1.75 'Microsoft YaHei',sans-serif}article,header{background:#1a2c3f;padding:2vw;border-radius:16px;margin-bottom:22px}img{display:block;width:100%;border-radius:10px}a,b{color:#7de3ce}a{margin-right:14px}h1,h2{line-height:1.3;color:white}small{color:#8ec8dd}summary{cursor:pointer}p{max-width:84ch}</style>
+<header><small>HARBOR V3　/　UNITY 2022.3.62f2c1</small><h1>六人动作与装备复验</h1>
+<p>原工程的 HarborV3_Review 场景进入 Play 后，六个 Animator 自然循环。用 Unity MCP 逐帧驱动同一组 Animator，从 355 个蒙皮渲染器采集变形网格。下图用主相机每秒采样 15 次，共 4 秒。</p>
+<img src="Play.webp"><p>每人 121 帧，30 fps。图集从左到右依次为第 11、21、31、41、51 帧和第 61、71、81、91、101 帧。点击图集可放大。</p>
+<p>首尾误差取对应顶点在模型空间的最远距离，右脚漂移取整只支撑靴相对首帧的最大位移。部件误差取各网格包围盒与 Maya 对应帧的最大分量差。骨骼 CSV 记录相对首帧的局部转角、局部位移、世界位移与相邻帧转角。角度采用四元数最短夹角。</p>
+<p>部件接触按三角面交叉统计。肩袖、裤座分层和夹笔属于装配重叠。复验覆盖所列部件和测试动作，不能排除任意新姿势的自碰撞。CLI 在同版本独立工程副本复查资产，未测试真机或 UFE 对战。</p>
+<a href="../index.html">绑定总览</a><a href="Batch.txt">CLI 记录</a><a href="#n0">缆山</a><a href="#n1">听雨</a><a href="#n2">逐鸥</a><a href="#n3">墨潮</a><a href="#n4">驰轮</a><a href="#n5">双拍</a></header><article id="n0"><small>06　/　85 骨骼　·　61 蒙皮网格　·　26 组接触检查</small><h2>缆山</h2><p>绞盘相对起始姿态的最大转角为 176.5°。可见放绳、落锚和回收。复查了腕缆、胡须与象牙。</p>
+ <a href="06_LanShan.png"><img loading="lazy" src="06_LanShan.png"></a>
+ <p>首尾误差 0.000781 cm　·　右脚漂移 0.000449 cm　·　最大部件误差 0.000620 cm</p><a href="06_LanShan.json">逐帧数据</a><a href="06_LanShan.csv">骨骼数据</a><a href="../../06_LanShan/README.md">绑定说明</a></article><article id="n1"><small>07　/　78 骨骼　·　64 蒙皮网格　·　41 组接触检查</small><h2>听雨</h2><p>七根伞骨分别转过 60°，腰灯摆动约 19.8°，发饰转过 10°。肩披随肩抬起，局部仍有拉伸。</p>
+ <a href="07_TingYu.png"><img loading="lazy" src="07_TingYu.png"></a>
+ <p>首尾误差 0.000961 cm　·　右脚漂移 0.000431 cm　·　最大部件误差 0.000880 cm</p><a href="07_TingYu.json">逐帧数据</a><a href="07_TingYu.csv">骨骼数据</a><a href="../../07_TingYu/README.md">绑定说明</a></article><article id="n2"><small>08　/　74 骨骼　·　61 蒙皮网格　·　24 组接触检查</small><h2>逐鸥</h2><p>左右各三段肩翼均有约 42.2° 的角度变化。左翼缺口随翼片，救援钩和两侧跟片分别变化 15°、19°。</p>
+ <a href="08_ZhuOu.png"><img loading="lazy" src="08_ZhuOu.png"></a>
+ <p>首尾误差 0.000994 cm　·　右脚漂移 0.000395 cm　·　最大部件误差 0.000870 cm</p><a href="08_ZhuOu.json">逐帧数据</a><a href="08_ZhuOu.csv">骨骼数据</a><a href="../../08_ZhuOu/README.md">绑定说明</a></article><article id="n3"><small>09　/　80 骨骼　·　55 蒙皮网格　·　23 组接触检查</small><h2>墨潮</h2><p>托盘及枢轴同步前移 5.8 cm，调整回收高度。四根触须和夹笔跟随，背卷展开位移约 36.7 cm。笔与触须保留夹持接触。</p>
+ <a href="09_MoChao.png"><img loading="lazy" src="09_MoChao.png"></a>
+ <p>首尾误差 0.000988 cm　·　右脚漂移 0.000471 cm　·　最大部件误差 0.000850 cm</p><p><b>加密复验</b>　每秒 120 次，含首尾共 481 个时刻，6 组部件。单组相交三角面配对数峰值从 260 降到 0。计数表示相交面配对数量，与穿入深度无关。</p>
+  <details><summary>展开修正前后近景　·　第 1、2、11、21、31 帧</summary><p>修正前</p><img loading="lazy" src="before09_MoChao.png"><p>修正后</p><img loading="lazy" src="detail09_MoChao.png"></details><a href="09_MoChao.json">逐帧数据</a><a href="09_MoChao.csv">骨骼数据</a><a href="../../09_MoChao/README.md">绑定说明</a></article><article id="n4"><small>10　/　76 骨骼　·　60 蒙皮网格　·　17 组接触检查</small><h2>驰轮</h2><p>左肘制动杆带动拉线，右肘轮毂转动，鞋跟轮与制动片有独立旋转。四片散热片均转过 31°。</p>
+ <a href="10_ChiLun.png"><img loading="lazy" src="10_ChiLun.png"></a>
+ <p>首尾误差 0.001147 cm　·　右脚漂移 0.000605 cm　·　最大部件误差 0.000860 cm</p><a href="10_ChiLun.json">逐帧数据</a><a href="10_ChiLun.csv">骨骼数据</a><a href="../../10_ChiLun/README.md">绑定说明</a></article><article id="n5"><small>11　/　75 骨骼　·　54 蒙皮网格　·　28 组接触检查</small><h2>双拍</h2><p>错开双鼓抛接轨迹和格挡高度，修正蓝鼓起抛及落手的护腕间隙。完成两次换手，腕带留在原手，三穗和马尾随动作摆动。</p>
+ <a href="11_ShuangPai.png"><img loading="lazy" src="11_ShuangPai.png"></a>
+ <p>首尾误差 0.001130 cm　·　右脚漂移 0.000480 cm　·　最大部件误差 0.000970 cm</p><p><b>加密复验</b>　每秒 120 次，含首尾共 481 个时刻，13 组部件。单组相交三角面配对数峰值从 619 降到 0。计数表示相交面配对数量，与穿入深度无关。</p>
+  <details><summary>展开修正前后近景　·　第 22、62、80、89、91 帧</summary><p>修正前</p><img loading="lazy" src="before11_ShuangPai.png"><p>修正后</p><img loading="lazy" src="detail11_ShuangPai.png"></details><a href="11_ShuangPai.json">逐帧数据</a><a href="11_ShuangPai.csv">骨骼数据</a><a href="../../11_ShuangPai/README.md">绑定说明</a></article></html>

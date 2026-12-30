@@ -1,0 +1,43 @@
+{
+  "before": {
+    "peakStepCm": 40.57089,
+    "anchorRestBottomCm": 84.43076,
+    "armL_shortestEdgeRatio": 0.0322,
+    "wrongFpsFbxDeltaCm": 96.26167414739795
+  },
+  "after": {
+    "peakStepCm": 8.52581,
+    "anchorRestBottomCm": 82.35292,
+    "peakTriangleCrossings": {
+      "anchor_flukes | trousers_L": 0,
+      "anchor_flukes | trousers_R": 0,
+      "arm_L | jacket": 108,
+      "arm_R | jacket": 107,
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "trousers_L | pants_seat": 126,
+      "trousers_R | pants_seat": 124,
+      "tusk_L | cable_cuff_L": 0,
+      "tusk_L | glove_L": 0,
+      "tusk_L | jacket": 0,
+      "tusk_R | cable_cuff_R": 0,
+      "tusk_R | glove_R": 0,
+      "tusk_R | jacket": 0,
+      "whisker_L | cable_cuff_L": 0,
+      "whisker_L | glove_L": 0,
+      "whisker_L | jacket": 0,
+      "whisker_R | cable_cuff_R": 0,
+      "whisker_R | glove_R": 0,
+      "whisker_R | jacket": 0
+    },
+    "armL_shortestEdgeRatio": 0.4715,
+    "matchedFpsFbxDeltaCm": 6.118781864638561e-05
+  },
+  "utilityTest": {
+    "resetDeltaCm": 0.0,
+    "restoreDeltaCm": 0.0,
+    "clusters": 61
+  }
+}

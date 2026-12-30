@@ -1,0 +1,8 @@
+REVIEW_OK 06_LanShan 06_LanShan_RigTest 30 4 61
+REVIEW_OK 07_TingYu 07_TingYu_RigTest 30 4 64
+REVIEW_OK 08_ZhuOu 08_ZhuOu_RigTest 30 4 61
+REVIEW_OK 09_MoChao 09_MoChao_RigTest 30 4 55
+REVIEW_OK 10_ChiLun 10_ChiLun_RigTest 30 4 60
+REVIEW_OK 11_ShuangPai 11_ShuangPai_RigTest 30 4 54
+REVIEW_TOTAL 355
+Exiting batchmode successfully now!

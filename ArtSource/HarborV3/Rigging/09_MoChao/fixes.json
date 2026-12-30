@@ -1,0 +1,77 @@
+{
+ "before": {
+  "peakStepCm": 4.77933,
+  "peakTriangleCrossings": {
+   "arm_L | cape_front": 0,
+   "arm_L | jacket": 92,
+   "arm_R | cape_front": 0,
+   "arm_R | jacket": 95,
+   "chart | arm_L": 0,
+   "chart | arm_R": 0,
+   "chart | cape_back": 49,
+   "chart | trousers_L": 0,
+   "chart | trousers_R": 0,
+   "disc_L | arm_L": 44,
+   "disc_L | arm_R": 0,
+   "disc_L | jacket": 0,
+   "disc_L | octopus_mantle": 0,
+   "glove_L | jacket": 0,
+   "glove_L | trousers_L": 0,
+   "glove_R | jacket": 0,
+   "glove_R | trousers_R": 0,
+   "pen_R | tendril_outer_R": 138,
+   "trousers_L | pants_seat": 124,
+   "trousers_R | pants_seat": 129
+  }
+ },
+ "after": {
+  "peakStepCm": 6.53495,
+  "peakTriangleCrossings": {
+   "arm_L | cape_front": 0,
+   "arm_L | jacket": 92,
+   "arm_R | cape_front": 0,
+   "arm_R | jacket": 95,
+   "chart | arm_L": 0,
+   "chart | arm_R": 0,
+   "chart | cape_back": 0,
+   "chart | trousers_L": 0,
+   "chart | trousers_R": 0,
+   "disc_L | arm_L": 0,
+   "disc_L | arm_R": 0,
+   "disc_L | jacket": 0,
+   "disc_L | octopus_mantle": 0,
+   "glove_L | jacket": 0,
+   "glove_L | trousers_L": 0,
+   "glove_R | jacket": 0,
+   "glove_R | trousers_R": 0,
+   "pen_R | tendril_outer_R": 138,
+   "trousers_L | pants_seat": 124,
+   "trousers_R | pants_seat": 129
+  }
+ },
+ "utilityTest": {
+  "resetDeltaCm": 0.0,
+  "restoreDeltaCm": 0.0,
+  "clusters": 55
+ },
+ "play": {
+  "beforePeak": {
+   "disc_L / arm_L": 44,
+   "disc_L / arm_R": 0,
+   "disc_L / bracer_L": 260,
+   "disc_L / bracer_R": 0,
+   "disc_L / jacket": 0,
+   "disc_L / octopus_mantle": 0
+  },
+  "afterPeak": {
+   "disc_L / arm_L": 0,
+   "disc_L / arm_R": 0,
+   "disc_L / bracer_L": 0,
+   "disc_L / bracer_R": 0,
+   "disc_L / jacket": 0,
+   "disc_L / octopus_mantle": 0
+  },
+  "samples": 481,
+  "rate": 120
+ }
+}

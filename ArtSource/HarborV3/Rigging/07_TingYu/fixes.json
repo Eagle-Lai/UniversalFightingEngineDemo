@@ -1,0 +1,67 @@
+{
+  "before": {
+    "peakStepCm": 5.55745,
+    "peakTriangleCrossings": {
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "parasol_fabric_01_L | face": 0,
+      "parasol_fabric_01_L | hair_bun": 0,
+      "parasol_fabric_02_L | face": 0,
+      "parasol_fabric_02_L | hair_bun": 0,
+      "parasol_fabric_03_L | face": 0,
+      "parasol_fabric_03_L | hair_bun": 0,
+      "parasol_fabric_04_L | face": 0,
+      "parasol_fabric_04_L | hair_bun": 0,
+      "parasol_fabric_05_L | face": 0,
+      "parasol_fabric_05_L | hair_bun": 0,
+      "parasol_fabric_06_L | face": 0,
+      "parasol_fabric_06_L | hair_bun": 0,
+      "parasol_fabric_07_L | face": 0,
+      "parasol_fabric_07_L | hair_bun": 0,
+      "parasol_handle_L | glove_L": 88,
+      "trousers_L | pants_seat": 171,
+      "trousers_R | pants_seat": 151,
+      "upper_arm_L | cape_yoke": 69,
+      "upper_arm_L | jacket": 120,
+      "upper_arm_R | cape_yoke": 73,
+      "upper_arm_R | jacket": 122
+    }
+  },
+  "after": {
+    "peakStepCm": 6.17956,
+    "peakTriangleCrossings": {
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "parasol_fabric_01_L | face": 0,
+      "parasol_fabric_01_L | hair_bun": 0,
+      "parasol_fabric_02_L | face": 0,
+      "parasol_fabric_02_L | hair_bun": 0,
+      "parasol_fabric_03_L | face": 0,
+      "parasol_fabric_03_L | hair_bun": 0,
+      "parasol_fabric_04_L | face": 0,
+      "parasol_fabric_04_L | hair_bun": 0,
+      "parasol_fabric_05_L | face": 0,
+      "parasol_fabric_05_L | hair_bun": 0,
+      "parasol_fabric_06_L | face": 0,
+      "parasol_fabric_06_L | hair_bun": 0,
+      "parasol_fabric_07_L | face": 0,
+      "parasol_fabric_07_L | hair_bun": 0,
+      "parasol_handle_L | glove_L": 0,
+      "trousers_L | pants_seat": 171,
+      "trousers_R | pants_seat": 151,
+      "upper_arm_L | cape_yoke": 0,
+      "upper_arm_L | jacket": 120,
+      "upper_arm_R | cape_yoke": 0,
+      "upper_arm_R | jacket": 122
+    }
+  },
+  "utilityTest": {
+    "resetDeltaCm": 0.0,
+    "restoreDeltaCm": 0.0,
+    "clusters": 64
+  }
+}

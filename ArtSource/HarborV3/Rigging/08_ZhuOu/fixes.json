@@ -1,0 +1,69 @@
+{
+  "before": {
+    "peakStepCm": 7.14721,
+    "eyeRegionVertices": [
+      0,
+      0
+    ],
+    "peakTriangleCrossings": {
+      "arm_L | jacket": 114,
+      "arm_R | jacket": 92,
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "heel_fin_L | trousers_L": 96,
+      "heel_fin_R | trousers_R": 94,
+      "trousers_L | pants_seat": 172,
+      "trousers_R | pants_seat": 168,
+      "wing01_L | arm_L": 0,
+      "wing01_L | jacket": 0,
+      "wing01_R | arm_R": 0,
+      "wing01_R | jacket": 0,
+      "wing02_L | arm_L": 0,
+      "wing02_L | jacket": 0,
+      "wing02_R | arm_R": 0,
+      "wing02_R | jacket": 0,
+      "wing03_L | arm_L": 0,
+      "wing03_L | jacket": 0,
+      "wing03_R | arm_R": 0,
+      "wing03_R | jacket": 0
+    }
+  },
+  "after": {
+    "peakStepCm": 7.68653,
+    "eyeRegionVertices": [
+      1365,
+      1364
+    ],
+    "peakTriangleCrossings": {
+      "arm_L | jacket": 114,
+      "arm_R | jacket": 92,
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "heel_fin_L | trousers_L": 0,
+      "heel_fin_R | trousers_R": 0,
+      "trousers_L | pants_seat": 172,
+      "trousers_R | pants_seat": 168,
+      "wing01_L | arm_L": 0,
+      "wing01_L | jacket": 0,
+      "wing01_R | arm_R": 0,
+      "wing01_R | jacket": 0,
+      "wing02_L | arm_L": 0,
+      "wing02_L | jacket": 0,
+      "wing02_R | arm_R": 0,
+      "wing02_R | jacket": 0,
+      "wing03_L | arm_L": 0,
+      "wing03_L | jacket": 0,
+      "wing03_R | arm_R": 0,
+      "wing03_R | jacket": 0
+    }
+  },
+  "utilityTest": {
+    "resetDeltaCm": 0.0,
+    "restoreDeltaCm": 0.0,
+    "clusters": 61
+  }
+}

@@ -1,0 +1,26 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/", k="02_AShan", f=dir+k;
+string report="ArtSource/HarborV3/Rigging/02_AShan/";
+if(EditorApplication.isPlayingOrWillChangePlaymode) return "busy";
+foreach(string file in Directory.GetFiles(dir).Where(x=>!x.EndsWith(".meta"))) AssetDatabase.ImportAsset(file,ImportAssetOptions.ForceSynchronousImport);
+foreach(var suffix in new[]{"BaseColor","Lights","ORM","Normal"}){
+ var ti=(TextureImporter)AssetImporter.GetAtPath(f+"_"+suffix+".png");
+ ti.sRGBTexture=suffix=="BaseColor";ti.maxTextureSize=suffix=="Lights"?512:2048;if(suffix=="Normal")ti.textureType=TextureImporterType.NormalMap;var android=ti.GetPlatformTextureSettings("Android");android.name="Android";android.overridden=true;android.maxTextureSize=ti.maxTextureSize;android.format=suffix=="BaseColor"?TextureImporterFormat.ASTC_4x4:(suffix=="Lights"?TextureImporterFormat.ASTC_8x8:TextureImporterFormat.ASTC_6x6);ti.SetPlatformTextureSettings(android);ti.textureCompression=TextureImporterCompression.CompressedHQ;ti.mipmapEnabled=true;ti.SaveAndReimport();
+}
+foreach(var path in new[]{f+".fbx",f+"_Motion.fbx"}){
+ var imp=(ModelImporter)AssetImporter.GetAtPath(path);
+ imp.materialImportMode=ModelImporterMaterialImportMode.None;
+ imp.animationType=ModelImporterAnimationType.Generic;imp.avatarSetup=ModelImporterAvatarSetup.CreateFromThisModel;
+ imp.animationCompression=ModelImporterAnimationCompression.Off;
+ imp.importNormals=ModelImporterNormals.Import;imp.importTangents=ModelImporterTangents.CalculateMikk;
+ imp.importAnimation=path.Contains("Motion");imp.isReadable=false;
+ imp.SaveAndReimport();
+ if(imp.importAnimation){
+ var clips=imp.defaultClipAnimations;foreach(var c in clips){c.name="AShan_Stress";c.loopTime=true;c.firstFrame=1;c.lastFrame=121;}
+ imp.clipAnimations=clips;imp.SaveAndReimport();}
+}
+return AssetDatabase.LoadAllAssetsAtPath(f+"_Motion.fbx").OfType<AnimationClip>().Select(x=>x.name+" "+x.length).ToArray();
+

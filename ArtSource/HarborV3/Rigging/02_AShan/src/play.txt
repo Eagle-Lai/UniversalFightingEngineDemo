@@ -1,0 +1,49 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/", k="02_AShan", f=dir+k;
+string report="ArtSource/HarborV3/Rigging/02_AShan/";
+if(!Application.isPlaying || SceneManager.GetActiveScene().name!="AShanReview")return "wrong state";
+var go=GameObject.Find(k);var a=go.GetComponent<Animator>();var cam=Camera.main;
+var state=a.GetCurrentAnimatorStateInfo(0);
+var ranges=File.ReadAllLines(report+"Ranges.csv").Select(line=>line.Split(',')).ToDictionary(x=>x[0],x=>new[]{int.Parse(x[1]),int.Parse(x[2])});
+var left=ranges["C02_sole_L"];var right=ranges["C02_sole_R"];
+var parts=go.GetComponentsInChildren<SkinnedMeshRenderer>();
+var ts=go.GetComponentsInChildren<Transform>().ToDictionary(o=>o.name,o=>o);
+var old=RenderTexture.active;var rt=RenderTexture.GetTemporary(1152,1296,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.Default,4);
+var tex=new Texture2D(rt.width,rt.height,TextureFormat.RGB24,false);
+var mesh=new Mesh();var points=new List<Vector3>();var rows=new List<string>();
+int outside=0,missing=0;var startPos=cam.transform.position;var startRot=cam.transform.rotation;var zoom=cam.orthographicSize;
+using var raw=new BinaryWriter(File.Create("Temp/AShan2025/whole.bin"));var elapsed=System.Diagnostics.Stopwatch.StartNew();long ticks=0;
+try{
+ cam.targetTexture=rt;
+ void Shot(string n,Vector3 focus,float distance,float az){
+ cam.orthographicSize=distance;
+ cam.transform.position=focus+Quaternion.Euler(0,az,0)*new Vector3(0,.18f,5);cam.transform.LookAt(focus);
+ cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0);tex.Apply();File.WriteAllBytes(report+n+".png",tex.EncodeToPNG());}
+ for(int i=1;i<=121;i++){
+ var before=elapsed.ElapsedTicks;
+ a.Play(state.fullPathHash,0,(i-1)/120f);a.Update(0);
+ ticks+=elapsed.ElapsedTicks-before;
+ var min=Vector3.one*100;var max=Vector3.one*(-100);float l=10,r=10;
+ foreach(var part in parts){
+ if(!part.sharedMesh||!part.sharedMaterial||part.bones.Any(b=>!b)){missing++;continue;}
+ part.BakeMesh(mesh);mesh.GetVertices(points);var tr=part.transform.localToWorldMatrix;var bb=part.bounds;bb.Expand(.002f);
+ for(int j=0;j<points.Count;j++){var point=points[j];
+ var p=tr.MultiplyPoint3x4(point);
+ raw.Write(p.x);raw.Write(p.y);raw.Write(p.z);if(!bb.Contains(p))outside++;
+ min=Vector3.Min(min,p);max=Vector3.Max(max,p);
+ if(j>=left[0]&&j<left[0]+left[1])l=Mathf.Min(l,p.y);if(j>=right[0]&&j<right[0]+right[1])r=Mathf.Min(r,p.y);
+ }}
+ Vector3 lamp=ts["J_lamp_R"].position,beam=ts["J_beam_R"].position;
+ rows.Add(string.Join(",",i,min.x,min.y,min.z,max.x,max.y,max.z,l,r,lamp.x,lamp.y,lamp.z,beam.x,beam.y,beam.z));
+ }
+ File.WriteAllLines(report+"Play.csv",rows);
+ var status=$"progress={state.normalizedTime} avatar={a.avatar.isValid} init={a.isInitialized} parts={parts.Length} missing={missing} outside={outside} animatorSeekUpdateMs={ticks*1000.0/System.Diagnostics.Stopwatch.Frequency/121} GPU={SystemInfo.graphicsDeviceName} space={QualitySettings.activeColorSpace}";
+ File.WriteAllText(report+"Play.txt",status);return status+" "+rows[0]+" "+rows[27];
+}finally{
+ cam.targetTexture=null;cam.transform.SetPositionAndRotation(startPos,startRot);cam.orthographicSize=zoom;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);Object.Destroy(mesh);}
+
+
+

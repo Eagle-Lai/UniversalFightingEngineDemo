@@ -1,0 +1,1 @@
+Probe only, world-space origin (0.187384, 1.283715, 0.637011), forward (0.000000, 0.000000, 1.000000), F10 independent displacement 0.00000000 m, lamp recoil 0.149013 m

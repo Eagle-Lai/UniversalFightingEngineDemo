@@ -1,0 +1,1 @@
+progress=2.120845 avatar=True init=True parts=1 missing=0 outside=207 animatorSeekUpdateMs=0.121699173553719 GPU=Intel(R) Arc(TM) 130T GPU (16GB) space=Linear

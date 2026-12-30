@@ -1,0 +1,18 @@
+using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
+using UnityEngine.SceneManagement;
+using System.IO;
+string dir="Assets/New_Model/HarborV3/02_AShan/", k="02_AShan", f=dir+k;
+string report="ArtSource/HarborV3/Rigging/02_AShan/";
+if(!Application.isPlaying || SceneManager.GetActiveScene().name!="AShanReview")return "wrong";
+var r=GameObject.Find(k).GetComponent<SkinnedMeshRenderer>();
+var m=r.sharedMesh;var mat=r.sharedMaterial;
+var rows=new List<string>();
+rows.Add($"GPU={SystemInfo.graphicsDeviceName} activeTarget={EditorUserBuildSettings.activeBuildTarget} colorSpace={QualitySettings.activeColorSpace} quality={QualitySettings.skinWeights} skin={r.quality}");
+rows.Add($"readable={m.isReadable} vertexCount={m.vertexCount} triangles={m.GetIndexCount(0)/3} renderers={r.GetComponentsInChildren<SkinnedMeshRenderer>().Length} submeshes={m.subMeshCount} materials={r.sharedMaterials.Length} bones={r.bones.Length} meshRuntimeBytes={UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(m)}");
+foreach(string id in mat.GetTexturePropertyNames()){
+ var t=mat.GetTexture(id) as Texture2D;
+ if(t)rows.Add($"{id} {t.width}x{t.height} {t.graphicsFormat} mip={t.mipmapCount} bytes={UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong(t)}");
+}
+File.WriteAllLines(report+"Mobile.txt",rows);
+return rows.ToArray();

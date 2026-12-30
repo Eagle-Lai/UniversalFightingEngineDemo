@@ -1,0 +1,51 @@
+{
+  "before": {
+    "peakStepCm": 22.03117,
+    "wheelFloorGapCm": [
+      0.27520251274108887,
+      0.2878875136375427
+    ],
+    "peakTriangleCrossings": {
+      "arm_L | jacket": 133,
+      "arm_R | jacket": 94,
+      "brake_L | arm_L": 14,
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "rotor_L | jacket": 0,
+      "rotor_L | trousers_L": 0,
+      "rotor_R | jacket": 0,
+      "rotor_R | trousers_R": 0,
+      "trousers_L | pants_seat": 118,
+      "trousers_R | pants_seat": 118
+    }
+  },
+  "after": {
+    "peakStepCm": 11.73955,
+    "wheelFloorGapCm": [
+      0.0012579323956742883,
+      0.01451482716947794
+    ],
+    "peakTriangleCrossings": {
+      "arm_L | jacket": 90,
+      "arm_R | jacket": 88,
+      "brake_L | arm_L": 0,
+      "glove_L | jacket": 0,
+      "glove_L | trousers_L": 0,
+      "glove_R | jacket": 0,
+      "glove_R | trousers_R": 0,
+      "rotor_L | jacket": 0,
+      "rotor_L | trousers_L": 0,
+      "rotor_R | jacket": 0,
+      "rotor_R | trousers_R": 0,
+      "trousers_L | pants_seat": 118,
+      "trousers_R | pants_seat": 118
+    }
+  },
+  "utilityTest": {
+    "resetDeltaCm": 0.0,
+    "restoreDeltaCm": 0.0,
+    "clusters": 60
+  }
+}
