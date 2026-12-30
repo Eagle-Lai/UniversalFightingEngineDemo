@@ -1,0 +1,14 @@
+Qt WebEngine seems to be initialized from a plugin. Please set Qt::AA_ShareOpenGLContexts using QCoreApplication::setAttribute and QSGRendererInterface::OpenGLRhi using QQuickWindow::setGraphicsApi before constructing QGuiApplication.
+警告: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/FiveV2/Rig04/ChenZhong.ma line 89353: 场景元数据不受被引用文件支持。
+文件读取所用时间为  0.16 秒。
+警告: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/FiveV2/Rig04/ChenZhong.ma line 89353: 场景元数据不受被引用文件支持。
+文件读取所用时间为  0.17 秒。
+警告: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/FiveV2/Bake05/ChenZhong.ma line 58716: 由于使用了“scene”标志，因此忽略了选定节点。
+警告: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/FiveV2/Rig04/ChenZhong.ma line 89353: 场景元数据不受被引用文件支持。
+读取 2 个文件所用时间为  0.27 秒。
+Logfile: "D:\UniversalFightingEngineDemo\ArtSource\HarborV3\FiveV2\prefs0\FBX\Logs\2020.3.6\maya2025exp.log"
+Logfile: "D:\UniversalFightingEngineDemo\ArtSource\HarborV3\FiveV2\prefs0\FBX\Logs\2020.3.6\maya2025imp.log"
+文件读取所用时间为  1 秒。
+警告: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/FiveV2/Bake05/ChenZhong.ma line 58716: 由于使用了“scene”标志，因此忽略了选定节点。
+警告: file: D:/UniversalFightingEngineDemo/ArtSource/HarborV3/FiveV2/Rig04/ChenZhong.ma line 89353: 场景元数据不受被引用文件支持。
+读取 2 个文件所用时间为  0.25 秒。
