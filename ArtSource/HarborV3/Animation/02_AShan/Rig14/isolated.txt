@@ -1,0 +1,25 @@
+using System.IO;
+var d=Object.FindObjectOfType<AShanMotionDesk>();d.testing=true;
+var root=d.actor.transform;var sk=root.GetComponent<SkinnedMeshRenderer>();
+var holder=new GameObject("Elbow isolated inspection");holder.transform.SetParent(root,false);
+var m=holder.AddComponent<MeshFilter>();var rs=holder.AddComponent<MeshRenderer>();rs.sharedMaterial=sk.sharedMaterial;
+var cam=d.lens;var rt=RenderTexture.GetTemporary(480,480,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.Default,4);
+var tex=new Texture2D(480,480,TextureFormat.RGB24,false);var old=RenderTexture.active;
+var mesh=new Mesh();
+try{
+ d.mode=0;d.reverse=false;cam.targetTexture=rt;
+ foreach(var id in new[]{"AS00","BS00","36","88","40"}){
+ d.index=Array.FindIndex(d.rows,x=>x.id==id);d.frame=id=="36"?10:id=="88"?40:id=="40"?10:1;d.Draw();
+ sk.BakeMesh(mesh);var tri=mesh.triangles;sk.enabled=false;
+ foreach(var s in new[]{"_R","_L"}){
+ int lo=s=="_R"?1600:700;
+ mesh.triangles=Enumerable.Range(0,tri.Length/3).Where(i=>tri[3*i]>=lo&&tri[3*i]<lo+900).SelectMany(i=>new[]{tri[3*i],tri[3*i+1],tri[3*i+2]}).ToArray();m.sharedMesh=mesh;mesh.RecalculateBounds();
+ Vector3 At(string k)=>root.GetComponentsInChildren<Transform>().First(t=>t.name=="J_"+k+s).position;
+ var e=At("elbow");var u=(e-At("shoulder")).normalized;var v=(At("wrist")-e).normalized;var up=(v-u).normalized;var z=Vector3.Cross(u,v).normalized;
+ foreach(int az in new[]{0,45,135}){
+ cam.orthographicSize=.24f;var focus=e+up*.09f;cam.transform.position=focus-Quaternion.AngleAxis(az,up)*z*3;
+ cam.transform.LookAt(focus,up);cam.Render();RenderTexture.active=rt;tex.ReadPixels(new Rect(0,0,480,480),0,0);tex.Apply();
+ File.WriteAllBytes("ArtSource/HarborV3/Animation/02_AShan/Rig14/JointPlay/Arm"+id+s+"_"+az+".jpg",tex.EncodeToJPG(96));}
+ }sk.enabled=true;
+ }return 30;
+}finally{sk.enabled=true;holder.SetActive(false);Object.Destroy(holder);Object.Destroy(mesh);cam.targetTexture=null;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);Object.Destroy(tex);d.testing=false;d.Draw();}
