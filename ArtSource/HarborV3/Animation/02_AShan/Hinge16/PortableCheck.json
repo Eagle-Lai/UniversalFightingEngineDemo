@@ -1,0 +1,34 @@
+{
+ "02_AShan.ma": {
+  "exportBones": 0,
+  "solverJoints": 0,
+  "skins": 0,
+  "keys": 0,
+  "textures": 4,
+  "unresolved": []
+ },
+ "Rig.ma": {
+  "exportBones": 87,
+  "solverJoints": 12,
+  "skins": 68,
+  "keys": 0,
+  "textures": 4,
+  "unresolved": []
+ },
+ "Motion.ma": {
+  "exportBones": 87,
+  "solverJoints": 0,
+  "skins": 68,
+  "keys": 1496295,
+  "textures": 4,
+  "unresolved": []
+ },
+ "Review16.ma": {
+  "exportBones": 87,
+  "solverJoints": 0,
+  "skins": 68,
+  "keys": 63162,
+  "textures": 4,
+  "unresolved": []
+ }
+}
