@@ -1,0 +1,89 @@
+{
+ "before": {
+  "peakStepCm": 15.68952,
+  "peakTriangleCrossings": {
+   "arm_L | jacket": 82,
+   "arm_R | jacket": 97,
+   "blue_drum_L | face": 265,
+   "blue_drum_L | jacket": 0,
+   "glove_L | jacket": 0,
+   "glove_L | trousers_L": 0,
+   "glove_R | jacket": 0,
+   "glove_R | trousers_R": 0,
+   "red_drum_R | blue_drum_L": 2838,
+   "red_drum_R | face": 2792,
+   "red_drum_R | jacket": 0,
+   "tassel_L | trousers_L": 0,
+   "tassel_L | trousers_R": 0,
+   "tassel_R | trousers_L": 0,
+   "tassel_R | trousers_R": 0,
+   "tassel_mid | trousers_L": 0,
+   "tassel_mid | trousers_R": 0,
+   "trousers_L | pants_seat": 20,
+   "trousers_R | pants_seat": 20
+  }
+ },
+ "after": {
+  "peakStepCm": 14.86502,
+  "peakTriangleCrossings": {
+   "arm_L | jacket": 82,
+   "arm_R | jacket": 117,
+   "blue_drum_L | face": 0,
+   "blue_drum_L | jacket": 0,
+   "glove_L | jacket": 0,
+   "glove_L | trousers_L": 0,
+   "glove_R | jacket": 0,
+   "glove_R | trousers_R": 0,
+   "red_drum_R | blue_drum_L": 0,
+   "red_drum_R | face": 0,
+   "red_drum_R | jacket": 0,
+   "tassel_L | trousers_L": 0,
+   "tassel_L | trousers_R": 0,
+   "tassel_R | trousers_L": 0,
+   "tassel_R | trousers_R": 0,
+   "tassel_mid | trousers_L": 0,
+   "tassel_mid | trousers_R": 0,
+   "trousers_L | pants_seat": 20,
+   "trousers_R | pants_seat": 20
+  }
+ },
+ "utilityTest": {
+  "resetDeltaCm": 0.0,
+  "restoreDeltaCm": 0.0,
+  "clusters": 54
+ },
+ "play": {
+  "beforePeak": {
+   "red_drum_R / arm_L": 532,
+   "red_drum_R / arm_R": 0,
+   "red_drum_R / bracer_L": 496,
+   "red_drum_R / bracer_R": 0,
+   "red_drum_R / face": 0,
+   "red_drum_R / jacket": 0,
+   "blue_drum_L / arm_L": 276,
+   "blue_drum_L / arm_R": 246,
+   "blue_drum_L / bracer_L": 619,
+   "blue_drum_L / bracer_R": 568,
+   "blue_drum_L / face": 0,
+   "blue_drum_L / jacket": 0,
+   "red_drum_R / blue_drum_L": 0
+  },
+  "afterPeak": {
+   "red_drum_R / arm_L": 0,
+   "red_drum_R / arm_R": 0,
+   "red_drum_R / bracer_L": 0,
+   "red_drum_R / bracer_R": 0,
+   "red_drum_R / face": 0,
+   "red_drum_R / jacket": 0,
+   "blue_drum_L / arm_L": 0,
+   "blue_drum_L / arm_R": 0,
+   "blue_drum_L / bracer_L": 0,
+   "blue_drum_L / bracer_R": 0,
+   "blue_drum_L / face": 0,
+   "blue_drum_L / jacket": 0,
+   "red_drum_R / blue_drum_L": 0
+  },
+  "samples": 481,
+  "rate": 120
+ }
+}
